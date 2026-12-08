@@ -9,7 +9,7 @@
     <meta name="theme-color" content="#151515" />
     <link rel="icon" href="./images/wine-glass-oil.png?v=20261208-green" type="image/png" />
     <title>马天尼DAILY</title>
-    <link rel="stylesheet" href="./styles.css?v=20261208-profile-dialog" />
+    <link rel="stylesheet" href="./styles.css?v=20261208-source-filter" />
   </head>
   <body>
     <div class="site-shell">
@@ -108,6 +108,10 @@
         <p id="issue-load-status" class="issue-load-status" role="status"></p>
         <p id="result-label" class="sr-only" role="status"></p>
         <p id="favorites-status" class="sr-only" role="status"></p>
+        <div class="source-filter-bar" id="source-filter-bar" hidden>
+          <p>来源 <strong id="selected-source"></strong></p>
+          <button class="source-filter-clear" id="source-filter-clear" type="button" aria-label="清除来源筛选">清除</button>
+        </div>
         <nav class="topic-filter" id="topic-filter" aria-label="栏目主题" hidden></nav>
         <div class="section-stack" id="section-stack"></div>
         <section class="favorites-panel" id="favorites-panel" aria-labelledby="favorites-title" hidden>
@@ -142,6 +146,6 @@
     <script src="./accounts.js?v=20261208-account-sync-1" data-account-api="https://martini-daily-account-api.pages.dev"></script>
     <script src="./profile.js?v=20261208-profile-dialog"></script>
     <script src="./visit.js?v=20261208-visit-session"></script>
-    <script src="./app.js?v=20261208-visit-session-account"></script>
+    <script src="./app.js?v=20261208-source-filter"></script>
   </body>
 </html>
