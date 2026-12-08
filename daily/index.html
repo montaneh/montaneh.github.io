@@ -9,7 +9,7 @@
     <meta name="theme-color" content="#151515" />
     <link rel="icon" href="./images/wine-glass-oil.png?v=20261208-green" type="image/png" />
     <title>马天尼DAILY</title>
-    <link rel="stylesheet" href="./styles.css?v=20261208-no-site-tracking" />
+    <link rel="stylesheet" href="./styles.css?v=20261208-account-no-site-tracking" />
   </head>
   <body>
     <div class="site-shell">
@@ -27,6 +27,8 @@
             <span class="brand-note-cn">科技、脑意识、声音、与身体感知的每日切片</span>
           </p>
         </header>
+
+        <button class="profile-trigger profile-trigger-desktop" type="button" data-profile-trigger>登录</button>
 
         <form class="search-box" id="search-form" role="search">
           <label for="site-search">搜索</label>
@@ -78,10 +80,13 @@
             <span class="brand-glass"><img src="./images/wine-glass-oil.png?v=20261208-green" width="28" height="28" alt="" /></span>
             <span class="brand-wordmark"><span class="brand-name">马天尼</span><span class="brand-daily" lang="en">DAILY</span></span>
           </a>
-          <button class="button menu-button" id="menu-button" type="button" aria-controls="sidebar" aria-expanded="false">
-            <span></span><span></span>
-            <span class="sr-only">打开菜单</span>
-          </button>
+          <div class="mobile-bar-actions">
+            <button class="profile-trigger profile-trigger-icon" type="button" data-profile-trigger>登录</button>
+            <button class="button menu-button" id="menu-button" type="button" aria-controls="sidebar" aria-expanded="false">
+              <span></span><span></span>
+              <span class="sr-only">打开菜单</span>
+            </button>
+          </div>
         </header>
 
         <section class="issue-hero" aria-labelledby="issue-title">
@@ -107,6 +112,11 @@
         <div class="section-stack" id="section-stack"></div>
         <section class="favorites-panel" id="favorites-panel" aria-labelledby="favorites-title" hidden>
           <h1 class="favorites-heading" id="favorites-title" tabindex="-1">精选</h1>
+          <div id="favorites-account-actions" class="favorites-account-actions" hidden>
+            <button class="button" id="favorites-login" type="button" hidden>使用 GitHub 登录</button>
+            <button class="button" id="favorites-import" type="button" hidden>导入此浏览器的收藏</button>
+            <p id="favorites-import-status" class="favorites-import-status" role="status"></p>
+          </div>
           <p class="favorites-empty" id="favorites-empty" role="status"></p>
           <div class="article-list" id="favorite-list"></div>
         </section>
@@ -129,7 +139,9 @@
 
     <script src="./data.js?v=20261208-archive-store"></script>
     <script src="./favorites.js?v=20261208-favorites"></script>
+    <script src="./accounts.js?v=20261208-account-sync-1" data-account-api="https://martini-daily-account-api.pages.dev"></script>
+    <script src="./profile.js?v=20261208-account-sync-1"></script>
     <script src="./visit.js?v=20261208-visit-session"></script>
-    <script src="./app.js?v=20261208-visit-session"></script>
+    <script src="./app.js?v=20261208-visit-session-account"></script>
   </body>
 </html>
