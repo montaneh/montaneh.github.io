@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://montaneh.github.io/daily/sitemap.xml
