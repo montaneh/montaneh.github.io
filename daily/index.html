@@ -8,7 +8,7 @@
     <meta name="theme-color" content="#151515" />
     <link rel="icon" href="./images/wine-glass-oil.png?v=20261208-green" type="image/png" />
     <title>马天尼DAILY</title>
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=20261208-archive-store" />
   </head>
   <body>
     <div class="site-shell">
@@ -49,6 +49,7 @@
             <button class="button archive-toggle" id="archive-toggle" type="button" aria-expanded="false" aria-controls="archive-list" lang="en">show more</button>
             <a class="button" id="archive-all" href="/martini-daily/archive.html?from=daily" hidden>查看全部</a>
           </div>
+          <p id="archive-load-status" class="archive-load-status" role="status"></p>
           <nav class="archive-list" id="archive-list" aria-label="日期归档"></nav>
         </section>
 
@@ -83,11 +84,12 @@
             <p id="issue-summary"></p>
           </div>
           <nav class="issue-nav" aria-label="期刊日期切换">
-            <button class="button" id="prev-issue" type="button" aria-label="上一期">上一期</button>
-            <button class="button" id="next-issue" type="button" aria-label="下一期">下一期</button>
+            <button class="button" id="prev-issue" type="button" aria-label="上一期" disabled>上一期</button>
+            <button class="button" id="next-issue" type="button" aria-label="下一期" disabled>下一期</button>
           </nav>
         </section>
 
+        <p id="issue-load-status" class="issue-load-status" role="status"></p>
         <p id="result-label" class="sr-only" role="status"></p>
         <div class="content-toolbar">
           <button class="button filter-trigger" id="mobile-filter" type="button">筛选与归档</button>
@@ -112,7 +114,7 @@
       </main>
     </div>
 
-    <script src="./data.js"></script>
-    <script src="./app.js"></script>
+    <script src="./data.js?v=20261208-archive-store"></script>
+    <script src="./app.js?v=20261208-archive-store"></script>
   </body>
 </html>
