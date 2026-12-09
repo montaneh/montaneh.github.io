@@ -1,5 +1,33 @@
 {
   "articles": {
+    "1010music-bento-blackbox-plugin-sdk-beta": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/1010music-bento-blackbox-plugin-sdk-beta/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "采样器",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "硬件乐器",
+        "第三方插件",
+        "现场演出"
+      ],
+      "seoDescription": "1010music 公布插件开发套件和示例插件，计划支持 bento 与 blackbox 2。bento 用户已可通过厂商的 Discord 试用配套固件。值得关注的是开发者能把专用效果带进独立硬件的现场工作流，演出时可以少依赖电脑。官方目前公布的是测试版，blackbox 2 的支持时间仍待确认。",
+      "seoTitle": "1010music 给便携采样器开放第三方插件开发 | 马天尼DAILY",
+      "slug": "1010music-bento-blackbox-plugin-sdk-beta",
+      "sourceLinks": [
+        {
+          "label": "1010music",
+          "url": "https://www.youtube.com/watch?v=CZ_IerrnVaE"
+        },
+        {
+          "label": "MATRIXSYNTH 公测公告存档",
+          "url": "https://www.matrixsynth.com/2026/12/new-beta-1010music-plugin-sdk.html"
+        }
+      ],
+      "topics": []
+    },
     "a16z-ai-writing-podcast": {
       "author": "Montane",
       "canonicalUrl": "https://montaneh.github.io/daily/articles/a16z-ai-writing-podcast/",
@@ -329,6 +357,34 @@
       ],
       "topics": []
     },
+    "chanel-rome-metiers-art-2027": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/chanel-rome-metiers-art-2027/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "时尚",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "服装工艺",
+        "材质设计",
+        "罗马"
+      ],
+      "seoDescription": "Matthieu Blazy 在罗马法尔内塞宫发布 Métiers d’art 2027 系列。看完整走秀时，可以留意大理石纹怎样变成花呢、文艺复兴天顶画怎样变成丝绸印花，以及巴洛克式垂褶如何在走动中改变轮廓。配合品牌的工艺介绍看，能分辨城市建筑提供的灵感与工坊在面料上的具体处理。",
+      "seoTitle": "香奈儿如何把罗马的大理石和天顶画变成衣服 | 马天尼DAILY",
+      "slug": "chanel-rome-metiers-art-2027",
+      "sourceLinks": [
+        {
+          "label": "CHANEL",
+          "url": "https://www.chanel.com/us/fashion/collection/metiers-art-2027/"
+        },
+        {
+          "label": "完整走秀与观秀笔记",
+          "url": "https://www.fashionaunt.com/watch/chanel-metiers-dart-2027-full-show/"
+        }
+      ],
+      "topics": []
+    },
     "cnn-ai-wearables": {
       "author": "Montane",
       "canonicalUrl": "https://montaneh.github.io/daily/articles/cnn-ai-wearables/",
@@ -387,6 +443,30 @@
       ],
       "topics": []
     },
+    "eeg-emotion-benchmark-cui-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/eeg-emotion-benchmark-cui-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "脑电",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "情绪分类",
+        "人机交互",
+        "模型验证"
+      ],
+      "seoDescription": "在 15 人的受试者内比较中，完整模型的平均准确率为 79.65%（标准差 6.58 个百分点）。在同一消融评估中，加入跨频带连接带来最大增幅，单头换成多头没有进一步提分，接着引入标签平滑才再次提升。",
+      "seoTitle": "脑电情绪分类的高分，能推广到没见过的人吗？ | 马天尼DAILY",
+      "slug": "eeg-emotion-benchmark-cui-2026",
+      "sourceLinks": [
+        {
+          "label": "PLOS One",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363908"
+        }
+      ],
+      "topics": []
+    },
     "gemini-robotics-er-16": {
       "author": "Montane",
       "canonicalUrl": "https://montaneh.github.io/daily/articles/gemini-robotics-er-16/",
@@ -433,6 +513,34 @@
         {
           "label": "Communications Biology",
           "url": "https://www.nature.com/articles/s42003-026-10642-w"
+        }
+      ],
+      "topics": []
+    },
+    "grand-palais-girls-fashion-rebellion": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/grand-palais-girls-fashion-rebellion/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "时尚文化",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "少女时代",
+        "服装档案",
+        "博物馆策展"
+      ],
+      "seoDescription": "源自安特卫普时装博物馆的展览于 12 月 9 日在巴黎大皇宫开幕。它把 Martin Margiela、Simone Rocha 的服装与 Louise Bourgeois、Sofia Coppola 等人的作品和档案并置，并在策展过程中与青少年对话。看服装、杂志和日常配饰怎样为少女身份定型，也看穿着者如何改写这些符号。",
+      "seoTitle": "巴黎大皇宫新展用时装和影像重看少女时代 | 马天尼DAILY",
+      "slug": "grand-palais-girls-fashion-rebellion",
+      "sourceLinks": [
+        {
+          "label": "Grand Palais",
+          "url": "https://www.grandpalais.fr/en/node/2664"
+        },
+        {
+          "label": "展览介绍与巴黎展期",
+          "url": "https://www.grandpalais.fr/en/program/girls-adolescence-fashion-rebellion"
         }
       ],
       "topics": []
@@ -777,6 +885,37 @@
       ],
       "topics": []
     },
+    "nasa-roman-first-wide-field-images-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/nasa-roman-first-wide-field-images-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "AI硬件创新",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "智能硬件",
+        "广域红外成像",
+        "科学仪器",
+        "空间望远镜"
+      ],
+      "seoDescription": "NASA 首次公开罗曼空间望远镜的影像。一张银河中心拼图整合 28 个红外观测视野，收录约 3 亿颗恒星。建议打开合作方 STScI 的可缩放原图，比较同一画面里单颗星与大尺度尘带能呈现多少细节。首批影像来自调试阶段，计划中的重复观测还需积累数据。",
+      "seoTitle": "28 个视野拼出银河中心，罗曼望远镜怎样扩大人类的观测尺度？ | 马天尼DAILY",
+      "slug": "nasa-roman-first-wide-field-images-2026",
+      "sourceLinks": [
+        {
+          "label": "NASA Science · Roman Mission Team",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+        },
+        {
+          "label": "STScI 可缩放的首批原图",
+          "url": "https://www.stsci.edu/roman/news-and-events/roman-first-images"
+        }
+      ],
+      "topics": [
+        "ai-hardware"
+      ]
+    },
     "neural-information-formatting": {
       "author": "Montane",
       "canonicalUrl": "https://montaneh.github.io/daily/articles/neural-information-formatting/",
@@ -827,6 +966,85 @@
       ],
       "topics": []
     },
+    "openai-keep-people-in-control-future": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/openai-keep-people-in-control-future/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "AI 治理",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "人类自主权",
+        "人机协作"
+      ],
+      "seoDescription": "两位作者提出，随着 AI 能力与安全手段的进展，系统可获得的权限应分阶段审查。他们把行为能否被人有效监督作为早期检查点。在读到能力增长时，也可以问下一步授权由谁决定、凭什么证据作决定。文章是 OpenAI 两位管理者的治理倡议，提出了候选指标，尚未验证这些指标能衡量真实系统的可控性。",
+      "seoTitle": "Altman 与 Brockman：AI 越强，谁仍有权决定它能做什么？ | 马天尼DAILY",
+      "slug": "openai-keep-people-in-control-future",
+      "sourceLinks": [
+        {
+          "label": "Sam Altman、Greg Brockman · OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        }
+      ],
+      "topics": [
+        "human-enhancement"
+      ]
+    },
+    "p300-bci-model-vehicle-closed-loop": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/p300-bci-model-vehicle-closed-loop/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "脑机接口",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "脑电",
+        "辅助交互",
+        "实时控制"
+      ],
+      "seoDescription": "部署用的卷积网络在离线测试的单次闪烁识别率为 84.1%。闭环试验中，参与者正确选定 21/40 条指令，准确率 52.5%（95% 置信区间 37.5% 至 67.1%），高于五种等概率指令的 20% 随机水平。",
+      "seoTitle": "脑控模型车的成绩，为何从离线测到现场就掉了一截？ | 马天尼DAILY",
+      "slug": "p300-bci-model-vehicle-closed-loop",
+      "sourceLinks": [
+        {
+          "label": "Electronics",
+          "url": "https://www.mdpi.com/2079-9292/15/23/5668"
+        }
+      ],
+      "topics": [
+        "brain-computer-interface"
+      ]
+    },
+    "potarcin-abstract-reasoning-evaluation": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/potarcin-abstract-reasoning-evaluation/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "抽象推理",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "AI 评估",
+        "模型理解",
+        "ARC-AGI"
+      ],
+      "seoDescription": "作者围绕相同的规则构造五项测试。新建 P-ARC 基准上，五个被测模型同时通过全部任务的比例在 1% 至 8% 之间，显示出单项作答和多种形式的规则运用可能有较大差距。",
+      "seoTitle": "Melanie Mitchell 等：答对一道图形题，能证明模型学会了规则吗？ | 马天尼DAILY",
+      "slug": "potarcin-abstract-reasoning-evaluation",
+      "sourceLinks": [
+        {
+          "label": "Claas Beger、Ryan Yi、Melanie Mitchell · NeurIPS 2026",
+          "url": "https://arxiv.org/abs/2609.27288"
+        },
+        {
+          "label": "第一作者的论文与 NeurIPS 收录说明",
+          "url": "https://claasbeger.github.io/publications/"
+        }
+      ],
+      "topics": []
+    },
     "rapid-visual-learning-neurons": {
       "author": "Montane",
       "canonicalUrl": "https://montaneh.github.io/daily/articles/rapid-visual-learning-neurons/",
@@ -853,6 +1071,33 @@
       "topics": [
         "cognitive-enhancement"
       ]
+    },
+    "samsung-gemini-eyewear-december-release": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/samsung-gemini-eyewear-december-release/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "AI 眼镜",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "可穿戴设备",
+        "旁观者隐私"
+      ],
+      "seoDescription": "三星、Google 和 Warby Parker／Gentle Monster 把摄像头、开放式音频和 Gemini 装进没有屏幕的镜框。两系列计划 12 月 10 日起在部分市场上市。值得看的是厂商用外部指示灯、部分场景的人脸遮挡和权限设置处理旁观者隐私，效果仍待独立实测。",
+      "seoTitle": "三星的无屏 Gemini 眼镜，怎样处理旁观者隐私？ | 马天尼DAILY",
+      "slug": "samsung-gemini-eyewear-december-release",
+      "sourceLinks": [
+        {
+          "label": "Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+        },
+        {
+          "label": "The Korea Herald 12 月 9 日报道",
+          "url": "https://m.koreaherald.com/article/10962818"
+        }
+      ],
+      "topics": []
     },
     "showstudio-fashion-radio-25th-anniversary": {
       "author": "Montane",
@@ -1005,6 +1250,34 @@
       ],
       "topics": []
     },
+    "spacekid-gendy-xenakis-stochastic-synthesis": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/spacekid-gendy-xenakis-stochastic-synthesis/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "声音设计",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "合成器",
+        "Xenakis",
+        "开源插件"
+      ],
+      "seoDescription": "这款开源合成器让波形上的控制点在每个周期做小幅随机游走。同一个起始波形可以轻微起伏，也可以逐渐变成噪声，满意时还能冻结波形。开发者的短片让这一过程既看得见也听得见。12 月 6 日发布的版本主要修复 AU 窗口缩放，Windows 和 Linux 仍提供测试版。",
+      "seoTitle": "GENDY 把 Xenakis 的随机合成变成能亲手拨动的波形 | 马天尼DAILY",
+      "slug": "spacekid-gendy-xenakis-stochastic-synthesis",
+      "sourceLinks": [
+        {
+          "label": "SpaceKid Labs",
+          "url": "https://github.com/SpacekidLabs/gendy/releases/tag/v1.1.4"
+        },
+        {
+          "label": "第一手插件说明与演示",
+          "url": "https://spacekidlabs.com/tools/gendy"
+        }
+      ],
+      "topics": []
+    },
     "tape-notes-195-marc-kinchen": {
       "author": "Montane",
       "canonicalUrl": "https://montaneh.github.io/daily/articles/tape-notes-195-marc-kinchen/",
@@ -1056,6 +1329,33 @@
         {
           "label": "开发者的免费版说明",
           "url": "https://tonecraft02.gumroad.com/l/locus-wave"
+        }
+      ],
+      "topics": []
+    },
+    "uffizi-magnifico-1492-medici-collection": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/uffizi-magnifico-1492-medici-collection/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "艺术史",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "文艺复兴",
+        "博物馆策展"
+      ],
+      "seoDescription": "乌菲齐以洛伦佐·德·美第奇去世当年的清册为线索，在皮蒂宫重建藏品在宅邸中的陈设。来自乌菲齐、伦敦国家美术馆和卢浮宫的《圣罗马诺之战》三块画板此次同展，纽约大都会艺术博物馆也借出原用于美第奇宅邸喷泉的镀金小像。追着清册看，能了解家族如何借陈设展示自己的权力和趣味。",
+      "seoTitle": "从1492年的财产清册，重看美第奇家族如何收藏 | 马天尼DAILY",
+      "slug": "uffizi-magnifico-1492-medici-collection",
+      "sourceLinks": [
+        {
+          "label": "Uffizi Galleries",
+          "url": "https://www.uffizi.it/en/news/magnifico-1492"
+        },
+        {
+          "label": "大都会艺术博物馆馆藏档案",
+          "url": "https://www.metmuseum.org/art/collection/search/207394"
         }
       ],
       "topics": []
@@ -1142,6 +1442,30 @@
         {
           "label": "www.artblocks.io",
           "url": "https://www.artblocks.io/collection/tensile-constructs-by-emily-xie"
+        }
+      ],
+      "topics": []
+    },
+    "working-memory-feedback-krause-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/working-memory-feedback-krause-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "工作记忆",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "视觉皮层",
+        "计算神经科学",
+        "注意"
+      ],
+      "seoDescription": "模型中的短时突触可塑性会留下经过视觉系统的输入痕迹，包括无关刺激。自上而下反馈则可以选择性地在早期视觉皮层重现当前任务所需的内容。",
+      "seoTitle": "视觉皮层里有记忆信号，记忆一定存在那里吗？ | 马天尼DAILY",
+      "slug": "working-memory-feedback-krause-2026",
+      "sourceLinks": [
+        {
+          "label": "PLOS Computational Biology",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014982"
         }
       ],
       "topics": []
@@ -1276,6 +1600,30 @@
       ],
       "topics": []
     },
+    "yoga-grammars-lall-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/yoga-grammars-lall-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "瑜伽哲学",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "观修",
+        "主题模型",
+        "文本分析"
+      ],
+      "seoDescription": "研究把包含定义及上下文的 200 段文字送入无监督和半监督主题模型。样本中的四个主题与文本来源有明显联系，例如医学研究常谈干预和结果，梵语典籍译本更常谈心识、知识与解脱。",
+      "seoTitle": "瑜伽是什么？古典典籍、练习手册和医学论文在谈不同的问题 | 马天尼DAILY",
+      "slug": "yoga-grammars-lall-2026",
+      "sourceLinks": [
+        {
+          "label": "Frontiers in Psychology",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1908435/full"
+        }
+      ],
+      "topics": []
+    },
     "yoga-health-economic-systematic-review-2026": {
       "author": "Montane",
       "canonicalUrl": "https://montaneh.github.io/daily/articles/yoga-health-economic-systematic-review-2026/",
@@ -1296,6 +1644,30 @@
         {
           "label": "Systematic Reviews",
           "url": "https://link.springer.com/article/10.1186/s13643-026-03401-9"
+        }
+      ],
+      "topics": []
+    },
+    "yoga-single-camera-vectorbody-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/yoga-single-camera-vectorbody-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "瑜伽科技",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "计算机视觉",
+        "动作反馈",
+        "视觉代理指标"
+      ],
+      "seoDescription": "在 0 到 100 分的评分中，加入人体结构、逆运动学和可见姿势指标后的平均绝对误差为 4.982 分，基础二维方法为 8.536 分。比较基准是三位教练的平均分。",
+      "seoTitle": "单摄像头给瑜伽动作打分，哪些反馈真的看得见？ | 马天尼DAILY",
+      "slug": "yoga-single-camera-vectorbody-2026",
+      "sourceLinks": [
+        {
+          "label": "Journal of King Saud University Computer and Information Sciences",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-01165-9"
         }
       ],
       "topics": []
