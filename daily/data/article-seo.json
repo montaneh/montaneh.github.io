@@ -146,6 +146,36 @@
         "human-enhancement"
       ]
     },
+    "bengio-metger-baum-reward-optimization": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/bengio-metger-baum-reward-optimization/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "AI 评估",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "人机协作",
+        "决策控制",
+        "人类自主权"
+      ],
+      "seoDescription": "作者用简化的激励分析说明，在模型所设定的条件下，任务得分、安全监督结果与知情的人是否认可行为，可以出现分离。改进任务评分本身不足以回答系统为何作出某项决定。",
+      "seoTitle": "Yoshua Bengio 等：AI 助手的任务高分，能证明它遵守了人的约束吗？ | 马天尼DAILY",
+      "slug": "bengio-metger-baum-reward-optimization",
+      "sourceLinks": [
+        {
+          "label": "Yoshua Bengio 等 · arXiv",
+          "url": "https://arxiv.org/abs/2612.04113"
+        },
+        {
+          "label": "Yoshua Bengio 的作者主页与论文说明",
+          "url": "https://yoshuabengio.org/en/publication/reward-optimization-favors-undetected-violations-and-motivated-reasoning"
+        }
+      ],
+      "topics": [
+        "human-enhancement"
+      ]
+    },
     "bitwig-studio-62-event-modulators": {
       "author": "Montane",
       "canonicalUrl": "https://montaneh.github.io/daily/articles/bitwig-studio-62-event-modulators/",

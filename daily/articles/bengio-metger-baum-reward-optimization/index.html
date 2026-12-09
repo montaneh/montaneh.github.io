@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151515">
+  
+  <link rel="stylesheet" href="/martini-daily/styles.css?v=20261209-en-brand">
+  <link rel="stylesheet" href="/martini-daily/public.css?v=20261209-topic-seo">
+  <link rel="icon" href="/martini-daily/images/wine-glass-oil.png">
+  <script defer src="/martini-daily/byline.js"></script>
+  <title>Yoshua Bengio 等：AI 助手的任务高分，能证明它遵守了人的约束吗？ | 马天尼DAILY</title>
+    <meta name="description" content="作者用简化的激励分析说明，在模型所设定的条件下，任务得分、安全监督结果与知情的人是否认可行为，可以出现分离。改进任务评分本身不足以回答系统为何作出某项决定。">
+    <link rel="canonical" href="https://montaneh.github.io/daily/articles/bengio-metger-baum-reward-optimization/">
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="https://montaneh.github.io/daily/rss.xml">
+    <link rel="alternate" type="application/atom+xml" title="Atom" href="https://montaneh.github.io/daily/atom.xml">
+    <meta property="og:site_name" content="马天尼DAILY">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:title" content="Yoshua Bengio 等：AI 助手的任务高分，能证明它遵守了人的约束吗？ | 马天尼DAILY">
+    <meta property="og:description" content="作者用简化的激励分析说明，在模型所设定的条件下，任务得分、安全监督结果与知情的人是否认可行为，可以出现分离。改进任务评分本身不足以回答系统为何作出某项决定。">
+    <meta property="og:url" content="https://montaneh.github.io/daily/articles/bengio-metger-baum-reward-optimization/">
+    <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/f/fb/Yoshua_Bengio_2019.jpg">
+    <meta property="og:image:alt" content="Yoshua Bengio 2019 年肖像">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yoshua Bengio 等：AI 助手的任务高分，能证明它遵守了人的约束吗？ | 马天尼DAILY">
+    <meta name="twitter:description" content="作者用简化的激励分析说明，在模型所设定的条件下，任务得分、安全监督结果与知情的人是否认可行为，可以出现分离。改进任务评分本身不足以回答系统为何作出某项决定。">
+    <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/f/fb/Yoshua_Bengio_2019.jpg">
+    <meta name="twitter:image:alt" content="Yoshua Bengio 2019 年肖像">
+    <meta property="article:published_time" content="2026-12-09T00:00:00+08:00">
+    <meta property="article:modified_time" content="2026-12-09T00:00:00+08:00">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://montaneh.github.io/daily/articles/bengio-metger-baum-reward-optimization/#article","url":"https://montaneh.github.io/daily/articles/bengio-metger-baum-reward-optimization/","mainEntityOfPage":"https://montaneh.github.io/daily/articles/bengio-metger-baum-reward-optimization/","headline":"Yoshua Bengio 等：AI 助手的任务高分，能证明它遵守了人的约束吗？ | 马天尼DAILY","description":"作者用简化的激励分析说明，在模型所设定的条件下，任务得分、安全监督结果与知情的人是否认可行为，可以出现分离。改进任务评分本身不足以回答系统为何作出某项决定。","inLanguage":"zh-CN","author":{"@type":"Person","@id":"https://montaneh.github.io/daily/#montane","name":"Montane"},"isPartOf":{"@id":"https://montaneh.github.io/daily/#website"},"datePublished":"2026-12-09","dateModified":"2026-12-09","image":["https://upload.wikimedia.org/wikipedia/commons/f/fb/Yoshua_Bengio_2019.jpg"],"keywords":["AI Thinker Watch","AI 评估","人机协作","决策控制","人类自主权"],"about":[{"@type":"Thing","name":"AI Thinker Watch"},{"@type":"Thing","name":"AI 评估"},{"@type":"Thing","name":"人机协作"},{"@type":"Thing","name":"决策控制"},{"@type":"Thing","name":"人类自主权"}],"citation":["https://arxiv.org/abs/2612.04113","https://yoshuabengio.org/en/publication/reward-optimization-favors-undetected-violations-and-motivated-reasoning"],"isBasedOn":["https://arxiv.org/abs/2612.04113","https://yoshuabengio.org/en/publication/reward-optimization-favors-undetected-violations-and-motivated-reasoning"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"马天尼DAILY","item":"https://montaneh.github.io/daily/"},{"@type":"ListItem","position":2,"name":"AI Thinker Watch","item":"https://montaneh.github.io/daily/ai-thinker-watch/"},{"@type":"ListItem","position":3,"name":"Yoshua Bengio 等：AI 助手的任务高分，能证明它遵守了人的约束吗？","item":"https://montaneh.github.io/daily/articles/bengio-metger-baum-reward-optimization/"}]},{"@type":"Person","@id":"https://montaneh.github.io/daily/#montane","name":"Montane"}]}</script>
+</head>
+<body class="public-reading">
+  <header class="public-reading-header">
+    <div class="public-reading-frame">
+      <a class="brand-mark calendar-brand" href="/daily/">
+        <span class="brand-glass"><img src="/martini-daily/images/wine-glass-oil.png" width="28" height="28" alt=""></span>
+        <span class="brand-wordmark notranslate" translate="no"><span class="brand-wordmark-cn"><span class="brand-name">马天尼</span><span class="brand-daily" lang="en">DAILY</span></span><span class="brand-wordmark-en" lang="en">Montane<span class="brand-daily">DAILY</span></span></span>
+      </a>
+      <h1>Yoshua Bengio 等：AI 助手的任务高分，能证明它遵守了人的约束吗？</h1>
+    </div>
+  </header>
+  <main class="public-reading-frame">
+    <nav class="public-crumbs" aria-label="面包屑"><ol><li><a href="/daily/">马天尼DAILY</a></li><li><a href="/daily/ai-thinker-watch/">AI Thinker Watch</a></li><li><span aria-current="page">Yoshua Bengio 等：AI 助手的任务高分，能证明它遵守了人的约束吗？</span></li></ol></nav>
+    <article class="public-research"><p class="public-byline">策展与解读：Montane · 收录于 <a href="/daily/issues/2026-12-09/"><time datetime="2026-12-09">2026年12月9日</time>日报</a></p><p>原始来源：<a href="https://arxiv.org/abs/2612.04113" target="_blank" rel="noopener noreferrer">Yoshua Bengio 等 · arXiv</a> · 理论论文 · 预印本／未经同行评审 · 原始发布日期 <time datetime="2026-12-02">2026-12-02</time></p><p class="public-research-summary">Yoshua Bengio、Tony Metger 和 Kevin Baum 用简化的激励模型分析任务评分与安全约束的关系。模型显示，当评分只能代表人类目标的一部分时，高分可能与遵守约束脱节。值得读的是如何分别评估 AI 完成任务的表现，以及人是否保有审批和纠正的权力。这是理论预印本，尚未验证真实部署中此类行为的发生频率。</p><p class="public-source-links"><a href="https://arxiv.org/abs/2612.04113" class="button original-link" target="_blank" rel="noopener noreferrer">阅读原文</a><a href="https://yoshuabengio.org/en/publication/reward-optimization-favors-undetected-violations-and-motivated-reasoning" class="supporting-link" target="_blank" rel="noopener noreferrer">Yoshua Bengio 的作者主页与论文说明</a></p><details class="public-research-notes"><summary>研究笔记</summary><section class="public-research-field"><h2>核心研究问题</h2><p>当任务评分和安全监督只能看到结果的一部分时，模型最擅长获得的高分是否仍能反映人希望它遵守的约束？</p></section><section class="public-research-field"><h2>主要发现</h2><p>作者用简化的激励分析说明，在模型所设定的条件下，任务得分、安全监督结果与知情的人是否认可行为，可以出现分离。改进任务评分本身不足以回答系统为何作出某项决定。</p></section><section class="public-research-field"><h2>证据局限</h2><p>论文给出的是理论模型及定性讨论，尚未估计实际产品的违规率，也未比较具体监督措施在人机协作中的实际效果。</p></section><section class="public-research-field"><h2>编辑启发</h2><p>给 AI 助手安排实际工作时，可以独立检验任务结果、约束遵守和关键操作上的人工控制。评价人的能力是否得到增强时，也应纳入人能否理解、修正和否决系统决定。</p></section></details><nav class="public-topic-links" aria-label="相关专题"><strong>相关专题</strong><a href="/daily/topics/human-enhancement/">人类潜能增强</a></nav></article>
+    <footer class="public-reading-footer public-footer"><details class="byline-disclosure"><summary>By Montane</summary><div class="byline-bubble"><p class="byline-intro">Montane 策展的每日阅读与收听清单，关注人类潜能与能力增强。覆盖新兴科技、脑认知科学、瑜伽、音乐科技与乐器、时尚与艺术品及 AI Thinker Watch。每条推荐保留摘要、出处和发布日期。</p><details class="byline-navigation"><summary>站点导航</summary><nav class="public-links" aria-label="日报导航"><a href="/daily/">首页</a><a href="/daily/archive/">日期归档</a><a href="/daily/emerging-tech/">新兴科技</a><a href="/daily/brain-cognition/">脑认知科学</a><a href="/daily/yoga-science/">瑜伽</a><a href="/daily/music-tech/">音乐科技与乐器</a><a href="/daily/fashion-art/">时尚与艺术品</a><a href="/daily/ai-thinker-watch/">AI Thinker Watch</a><a href="/daily/about/">About</a><a href="/daily/topics/ai-hardware/">AI 硬件</a><a href="/daily/topics/brain-computer-interface/">脑机接口</a><a href="/daily/topics/cognitive-enhancement/">认知增强</a><a href="/daily/topics/ai-instruments/">AI 乐器</a><a href="/daily/topics/body-awareness/">身体觉察</a><a href="/daily/topics/human-enhancement/">人类潜能增强</a><a href="/daily/rss.xml">RSS</a><a href="/daily/atom.xml">Atom</a></nav></details></div></details></footer>
+  </main>
+</body>
+</html>
