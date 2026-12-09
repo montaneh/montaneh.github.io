@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151515">
+  <meta name="robots" content="noindex,follow">
+  <link rel="stylesheet" href="/martini-daily/styles.css?v=20261208-source-filter">
+  <link rel="stylesheet" href="/martini-daily/public.css?v=20261209-article-details">
+  <link rel="icon" href="/martini-daily/images/wine-glass-oil.png">
+  <title>波表合成怎么用单周期波形做出动态音色？ | 马天尼DAILY</title>
+    <meta name="description" content="合成器工程师 Bob Coover 和作曲人 Anthony Marinelli 解释音色如何在多个单周期波形之间渐变。可以从音频 11:08 听波形渐变，或跳到 30:05 听如何用实体控件做音色变化。">
+    <link rel="canonical" href="https://montaneh.github.io/daily/articles/sound-on-sound-wavetable-podcast/">
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="https://montaneh.github.io/daily/rss.xml">
+    <link rel="alternate" type="application/atom+xml" title="Atom" href="https://montaneh.github.io/daily/atom.xml">
+    <meta property="og:site_name" content="马天尼DAILY">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:title" content="波表合成怎么用单周期波形做出动态音色？ | 马天尼DAILY">
+    <meta property="og:description" content="合成器工程师 Bob Coover 和作曲人 Anthony Marinelli 解释音色如何在多个单周期波形之间渐变。可以从音频 11:08 听波形渐变，或跳到 30:05 听如何用实体控件做音色变化。">
+    <meta property="og:url" content="https://montaneh.github.io/daily/articles/sound-on-sound-wavetable-podcast/">
+    <meta property="og:image" content="https://montaneh.github.io/martini-daily/images/wine-glass-oil.png">
+    <meta property="og:image:alt" content="马天尼DAILY">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="波表合成怎么用单周期波形做出动态音色？ | 马天尼DAILY">
+    <meta name="twitter:description" content="合成器工程师 Bob Coover 和作曲人 Anthony Marinelli 解释音色如何在多个单周期波形之间渐变。可以从音频 11:08 听波形渐变，或跳到 30:05 听如何用实体控件做音色变化。">
+    <meta name="twitter:image" content="https://montaneh.github.io/martini-daily/images/wine-glass-oil.png">
+    <meta name="twitter:image:alt" content="马天尼DAILY">
+    <meta property="article:published_time" content="2026-12-08T00:00:00+08:00">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://montaneh.github.io/daily/articles/sound-on-sound-wavetable-podcast/#article","url":"https://montaneh.github.io/daily/articles/sound-on-sound-wavetable-podcast/","mainEntityOfPage":"https://montaneh.github.io/daily/articles/sound-on-sound-wavetable-podcast/","headline":"波表合成怎么用单周期波形做出动态音色？ | 马天尼DAILY","description":"合成器工程师 Bob Coover 和作曲人 Anthony Marinelli 解释音色如何在多个单周期波形之间渐变。可以从音频 11:08 听波形渐变，或跳到 30:05 听如何用实体控件做音色变化。","inLanguage":"zh-CN","author":{"@type":"Person","@id":"https://montaneh.github.io/daily/#montane","name":"Montane"},"isPartOf":{"@id":"https://montaneh.github.io/daily/#website"},"datePublished":"2026-12-08","keywords":["音乐科技与乐器","播客","波表合成","单周期波形","合成器","声音设计"],"about":[{"@type":"Thing","name":"音乐科技与乐器"},{"@type":"Thing","name":"播客"},{"@type":"Thing","name":"波表合成"},{"@type":"Thing","name":"单周期波形"},{"@type":"Thing","name":"合成器"},{"@type":"Thing","name":"声音设计"}],"citation":["https://www.soundonsound.com/techniques/wavetable-synthesis-sos-podcast"],"isBasedOn":["https://www.soundonsound.com/techniques/wavetable-synthesis-sos-podcast"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"马天尼DAILY","item":"https://montaneh.github.io/daily/"},{"@type":"ListItem","position":2,"name":"音乐科技与乐器","item":"https://montaneh.github.io/daily/music-tech/"},{"@type":"ListItem","position":3,"name":"波表合成怎么用单周期波形做出动态音色？","item":"https://montaneh.github.io/daily/articles/sound-on-sound-wavetable-podcast/"}]},{"@type":"Person","@id":"https://montaneh.github.io/daily/#montane","name":"Montane"}]}</script>
+</head>
+<body class="public-reading public-detail-page">
+  <header class="public-reading-header">
+    <div class="public-reading-frame">
+      <a class="brand-mark calendar-brand" href="/daily/" aria-label="马天尼DAILY 首页">
+        <span class="brand-glass"><img src="/martini-daily/images/wine-glass-oil.png" width="28" height="28" alt=""></span>
+        <span class="brand-wordmark"><span class="brand-name">马天尼</span><span class="brand-daily" lang="en">DAILY</span></span>
+      </a>
+      <a href="/daily/issues/2026-12-08/#article-sound-on-sound-wavetable-podcast" class="public-detail-return">← 返回本期</a>
+    </div>
+  </header>
+  <main class="public-reading-frame">
+    <nav class="public-crumbs" aria-label="面包屑"><ol><li><a href="/daily/">马天尼DAILY</a></li><li><a href="/daily/music-tech/">音乐科技与乐器</a></li><li><span aria-current="page">波表合成怎么用单周期波形做出动态音色？</span></li></ol></nav>
+    <article class="public-reader-detail" data-article-id="sound-on-sound-wavetable-podcast"><div class="public-detail-grid"><div class="public-detail-copy"><header class="public-detail-header"><p class="public-detail-meta"><a href="https://www.soundonsound.com/techniques/wavetable-synthesis-sos-podcast" class="source-name" target="_blank" rel="noopener noreferrer">Sound On Sound Electronic Music</a> <span>播客 · 长听</span> <span>原始发布日期 <time datetime="2026-09-04">2026-09-04</time></span></p><h1>波表合成怎么用单周期波形做出动态音色？</h1><p class="public-detail-summary public-detail-lede">合成器工程师 Bob Coover 和作曲人 Anthony Marinelli 解释音色如何在多个单周期波形之间渐变。可以从音频 11:08 听波形渐变，或跳到 30:05 听如何用实体控件做音色变化。</p><p class="public-byline">策展与摘要：Montane · 收录于 <a href="/daily/issues/2026-12-08/">2026年12月8日日报</a> · 日报期次 <time datetime="2026-12-08">2026-12-08</time></p></header><p class="podcast-details">Julian Rodgers 对谈 Bob Coover 与 Anthony Marinelli · 45 分钟</p><div class="tag-list" aria-label="关键词"><span>播客</span><span>波表合成</span><span>单周期波形</span><span>合成器</span><span>声音设计</span></div><p class="public-source-links"><a href="https://www.soundonsound.com/techniques/wavetable-synthesis-sos-podcast" class="button original-link" target="_blank" rel="noopener noreferrer">阅读原文</a><a href="https://share.transistor.fm/e/abe3463b" class="supporting-link" target="_blank" rel="noopener noreferrer">收听本集</a></p></div><figure class="public-detail-figure"><iframe class="public-detail-player" src="https://www.youtube-nocookie.com/embed/kRe9hGWqdMM" title="Sound On Sound 波表合成单集的官方视频封面" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>Sound On Sound · 官方视频封面</figcaption></figure></div></article>
+    <footer class="public-reading-footer public-footer"><details class="byline-disclosure"><summary>By Montane</summary><div class="byline-bubble"><p class="byline-intro">Montane 策展的每日阅读与收听清单。关注新兴科技、脑认知科学、瑜伽、音乐科技与乐器、时尚与艺术品。每条推荐保留摘要、出处和发布日期。</p><details class="byline-navigation"><summary>站点导航</summary><nav class="public-links" aria-label="日报导航"><a href="/daily/">首页</a><a href="/daily/archive/">日期归档</a><a href="/daily/emerging-tech/">新兴科技</a><a href="/daily/brain-cognition/">脑认知科学</a><a href="/daily/yoga-science/">瑜伽</a><a href="/daily/music-tech/">音乐科技与乐器</a><a href="/daily/fashion-art/">时尚与艺术品</a><a href="/daily/rss.xml">RSS</a><a href="/daily/atom.xml">Atom</a></nav></details></div></details></footer>
+  </main>
+</body>
+</html>
