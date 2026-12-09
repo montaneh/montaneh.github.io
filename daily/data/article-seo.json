@@ -1,0 +1,1345 @@
+{
+  "articles": {
+    "a16z-ai-writing-podcast": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/a16z-ai-writing-podcast/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "AI 写作",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "训练数据",
+        "误判"
+      ],
+      "seoDescription": "Pangram 联合创始人 Max Spero 解释检测工具如何综合全文的弱信号，以及训练数据污染如何影响判断。学校和出版机构需要怎样权衡误判的代价，是这集最值得听的部分。a16z 是 Pangram 的投资方。",
+      "seoTitle": "识别 AI 写作为什么容易误判？ | 马天尼DAILY",
+      "slug": "a16z-ai-writing-podcast",
+      "sourceLinks": [
+        {
+          "label": "The a16z Show",
+          "url": "https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/"
+        },
+        {
+          "label": "a16z 投资披露",
+          "url": "https://a16z.com/announcement/investing-in-pangram/"
+        }
+      ],
+      "topics": []
+    },
+    "ai-electronic-instruments": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/ai-electronic-instruments/",
+      "dateModified": "2026-12-06",
+      "datePublished": "2026-12-06",
+      "language": "zh-CN",
+      "primaryKeyword": "固件",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "合成器",
+        "AI 编程",
+        "Elektron"
+      ],
+      "seoDescription": "MusicRadar 采访 Elektron 等从业者，讨论生成式工具如何降低固件改造门槛，让爱好者能更快扩展硬件能力。报道也提醒兼容性、项目损坏与厂商支持边界仍是现实风险。",
+      "seoTitle": "AI 正在改变电子乐器固件与社区开发的边界 | 马天尼DAILY",
+      "slug": "ai-electronic-instruments",
+      "sourceLinks": [
+        {
+          "label": "MusicRadar",
+          "url": "https://www.musicradar.com/music-tech/300-nerds-with-claude-are-going-to-outcompete-any-synth-manufacturer-on-the-market-the-ai-revolution-is-coming-for-your-electronic-instruments"
+        }
+      ],
+      "topics": [
+        "ai-instruments"
+      ]
+    },
+    "arthur-hnatek-undertow": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/arthur-hnatek-undertow/",
+      "dateModified": "2026-12-07",
+      "datePublished": "2026-12-07",
+      "language": "zh-CN",
+      "primaryKeyword": "AI乐器",
+      "searchIntent": "practical",
+      "secondaryKeywords": [
+        "Ableton Live",
+        "鼓",
+        "采样器",
+        "AI 音乐"
+      ],
+      "seoDescription": "鼓手 Arthur Hnatek 讨论如何用 Ableton Live、硬件采样器与自训练 AI，把即兴鼓演奏转化为电子音乐素材。他的核心不是“让 AI 代写”，而是围绕身体节奏搭建可重复表演的制作系统。",
+      "seoTitle": "从现场鼓击到左场 Techno：把制作变成一次演奏 | 马天尼DAILY",
+      "slug": "arthur-hnatek-undertow",
+      "sourceLinks": [
+        {
+          "label": "MusicRadar",
+          "url": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai"
+        }
+      ],
+      "topics": [
+        "ai-instruments",
+        "human-enhancement"
+      ]
+    },
+    "atlas-product-youtube": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/atlas-product-youtube/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "AI硬件创新",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "智能硬件",
+        "人形机器人",
+        "CES",
+        "Atlas"
+      ],
+      "seoDescription": "Boston Dynamics 在官方 YouTube 频道发布量产版 Atlas 的功能短片。同日发布的 CES 公告介绍了工业应用定位，以及向现代汽车和 Google DeepMind 交付的计划。",
+      "seoTitle": "波士顿动力发布 Atlas 量产版功能演示 | 马天尼DAILY",
+      "slug": "atlas-product-youtube",
+      "sourceLinks": [
+        {
+          "label": "Boston Dynamics · YouTube",
+          "url": "https://www.youtube.com/watch?v=rrUHZKlrxms"
+        },
+        {
+          "label": "官网公告",
+          "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+        }
+      ],
+      "topics": [
+        "ai-hardware"
+      ]
+    },
+    "auditory-scenes-acoustic-regularity-plos-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/auditory-scenes-acoustic-regularity-plos-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "听觉",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "声音感知",
+        "听皮层",
+        "动物研究"
+      ],
+      "seoDescription": "在受控实验中，当小鼠有更多时间接触背景声，或背景声在不同频段的变化更同步时，动物表现出更好的目标检测成绩，听觉皮层对叫声的神经表示也更清晰。",
+      "seoTitle": "背景声越有规律，越容易听出目标声音吗？ | 马天尼DAILY",
+      "slug": "auditory-scenes-acoustic-regularity-plos-2026",
+      "sourceLinks": [
+        {
+          "label": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004082"
+        },
+        {
+          "label": "doi.org",
+          "url": "https://doi.org/10.1371/journal.pbio.3004082.g004"
+        },
+        {
+          "label": "journals.plos.org",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004082#pbio.3004082.g005"
+        }
+      ],
+      "topics": [
+        "human-enhancement"
+      ]
+    },
+    "bitwig-studio-62-event-modulators": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/bitwig-studio-62-event-modulators/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "Bitwig",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "DAW",
+        "调制",
+        "测试版"
+      ],
+      "seoDescription": "在 Bitwig 6.2 测试版里，把滤波调制挂到一个音尾，再把音符挪晚一拍。听那点亮色是随音符走更自然，还是更适合留在原拍。用项目副本试，旧版无法打开测试版保存的工程。",
+      "seoTitle": "Bitwig Studio 6.2 测试版，让单个音符也能做调制 | 马天尼DAILY",
+      "slug": "bitwig-studio-62-event-modulators",
+      "sourceLinks": [
+        {
+          "label": "Bitwig",
+          "url": "https://downloads.bitwig.com/6.2%20Beta%201/Release-Notes-6.2-Beta-1.html"
+        },
+        {
+          "label": "功能介绍",
+          "url": "https://www.bitwig.com/whats-new/"
+        }
+      ],
+      "topics": []
+    },
+    "book-being-you-anil-seth": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/book-being-you-anil-seth/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "意识",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "知觉",
+        "自我",
+        "预测加工"
+      ],
+      "seoDescription": "适合对知觉、身体感与自我意识好奇的读者。Seth 从大脑怎样用感觉信号校正预测讲起，再讨论身体如何参与塑造自我体验。可以顺着书里的实验例子，看看证据能支持哪些解释，还有哪些问题仍待回答。",
+      "seoTitle": "Being You | 马天尼DAILY",
+      "slug": "book-being-you-anil-seth",
+      "sourceLinks": [
+        {
+          "label": "Dutton",
+          "url": "https://www.penguinrandomhouse.com/books/566315/being-you-by-anil-seth/"
+        }
+      ],
+      "topics": []
+    },
+    "book-how-we-learn-dehaene": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/book-how-we-learn-dehaene/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "认知增强",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "学习",
+        "注意力",
+        "反馈",
+        "记忆巩固"
+      ],
+      "seoDescription": "Dehaene 把主动预测和反馈连起来。看合成器教程时，先猜旋钮会怎样改变声音，再动手听。隔天换一段素材，关掉教程重做，留意哪些步骤还能独立完成。",
+      "seoTitle": "How We Learn | 马天尼DAILY",
+      "slug": "book-how-we-learn-dehaene",
+      "sourceLinks": [
+        {
+          "label": "Penguin Books",
+          "url": "https://www.penguinrandomhouse.com/books/579922/how-we-learn-by-stanislas-dehaene/"
+        },
+        {
+          "label": "www.college-de-france.fr",
+          "url": "https://www.college-de-france.fr/en/agenda/lecture/cognitive-foundations-of-school-learning/active-engagement-curiosity-and-error-correction"
+        },
+        {
+          "label": "www.college-de-france.fr",
+          "url": "https://www.college-de-france.fr/en/agenda/lecture/cognitive-foundations-of-school-learning/attention-and-executive-control"
+        },
+        {
+          "label": "www.college-de-france.fr",
+          "url": "https://www.college-de-france.fr/en/agenda/lecture/cognitive-foundations-of-school-learning/learning-consolidation-and-the-importance-of-sleep"
+        }
+      ],
+      "topics": [
+        "cognitive-enhancement",
+        "human-enhancement"
+      ]
+    },
+    "book-seven-sins-of-memory": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/book-seven-sins-of-memory/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "记忆",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "遗忘",
+        "认知偏差"
+      ],
+      "seoDescription": "两个人都记得同一句决定，却记得是在不同场合说的。Schacter 把这类记错出处的现象叫作误归因。复盘时可以先各自写下记忆和出处，再一起查原始记录，留住讨论前各自的版本。",
+      "seoTitle": "The Seven Sins of Memory | 马天尼DAILY",
+      "slug": "book-seven-sins-of-memory",
+      "sourceLinks": [
+        {
+          "label": "Mariner Books",
+          "url": "https://www.harpercollins.com/products/the-seven-sins-of-memory-updated-edition-daniel-l-schacter"
+        },
+        {
+          "label": "版本信息",
+          "url": "https://mitpressbookstore.mit.edu/book/9780358325680"
+        },
+        {
+          "label": "pmc.ncbi.nlm.nih.gov",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8285452/"
+        }
+      ],
+      "topics": [
+        "cognitive-enhancement"
+      ]
+    },
+    "brain-inspired-computation-podcast": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/brain-inspired-computation-podcast/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "计算神经科学",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "科学哲学",
+        "感知",
+        "情绪"
+      ],
+      "seoDescription": "两位神经科学家和一位科学哲学家讨论「计算」能否解释从感知到情绪的脑活动。听三人如何定义计算，也就能理解为什么他们会提出不同的研究问题。",
+      "seoTitle": "大脑是计算机器吗？三位研究者的交锋 | 马天尼DAILY",
+      "slug": "brain-inspired-computation-podcast",
+      "sourceLinks": [
+        {
+          "label": "Brain Inspired #251",
+          "url": "https://braininspired.co/podcast/251/"
+        },
+        {
+          "label": "节目文字稿",
+          "url": "https://www.thetransmitter.org/brain-inspired/brains-arent-computational-machines-so-what-are-they/"
+        }
+      ],
+      "topics": []
+    },
+    "cnn-ai-wearables": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/cnn-ai-wearables/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "AI硬件创新",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "智能眼镜",
+        "可穿戴",
+        "隐私"
+      ],
+      "seoDescription": "CNN 科技编辑 Lisa Eadicicco 试用 Ray-Ban Meta 眼镜、Bee Pioneer 腕带和 Plaud NotePin S。她分享免掏手机查询地标的便利，也谈到录音设备需要取得对方同意，以及日常使用中的社交阻力。",
+      "seoTitle": "CNN 试用三款 AI 穿戴设备，谈便利与录音同意 | 马天尼DAILY",
+      "slug": "cnn-ai-wearables",
+      "sourceLinks": [
+        {
+          "label": "CNN · Connect the World",
+          "url": "https://transcripts.cnn.com/show/ctw/date/2026-07-27/segment/02"
+        }
+      ],
+      "topics": [
+        "ai-hardware"
+      ]
+    },
+    "decision-value-and-difficulty-plos-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/decision-value-and-difficulty-plos-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "决策",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "颅内记录",
+        "风险选择",
+        "前额叶"
+      ],
+      "seoDescription": "25 名药物难治性癫痫患者完成接受或拒绝赌局的任务。两类变量都与分布式高伽马活动有关，主观价值在外侧前额叶的编码更持久，选择难度在前岛叶和颞中回的编码幅度更突出。",
+      "seoTitle": "大脑怎样区分「值不值得」和「难不难选」？ | 马天尼DAILY",
+      "slug": "decision-value-and-difficulty-plos-2026",
+      "sourceLinks": [
+        {
+          "label": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004111"
+        },
+        {
+          "label": "doi.org",
+          "url": "https://doi.org/10.1371/journal.pbio.3004111.g001"
+        },
+        {
+          "label": "journals.plos.org",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004111#pbio.3004111.g001"
+        }
+      ],
+      "topics": []
+    },
+    "gemini-robotics-er-16": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/gemini-robotics-er-16/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "AI硬件创新",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "机器人",
+        "具身智能",
+        "智能硬件"
+      ],
+      "seoDescription": "机器人读一次表盘不难演示。遇到反光时，能不能换角度复核、看不清时会不会停下，才决定它能承担哪一段巡检。官方演示还回答不了这个问题。",
+      "seoTitle": "Gemini Robotics-ER 1.6：让机器人读懂仪表与多视角现场 | 马天尼DAILY",
+      "slug": "gemini-robotics-er-16",
+      "sourceLinks": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-robotics-er-1-6/"
+        }
+      ],
+      "topics": [
+        "ai-hardware"
+      ]
+    },
+    "generative-ai-cognitive-neuroscience": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/generative-ai-cognitive-neuroscience/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-06",
+      "language": "zh-CN",
+      "primaryKeyword": "生成式 AI",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "神经几何",
+        "方法论",
+        "认知科学"
+      ],
+      "seoDescription": "这篇观点文章提出，把认知操作表述为神经状态之间的可检验映射，再让生成模型预测新任务或情境下的变化。该方法旨在把不同认知操作是否共享机制变成可对比的假设。",
+      "seoTitle": "生成式 AI 能否把认知神经科学从相关图谱推向机制解释？ | 马天尼DAILY",
+      "slug": "generative-ai-cognitive-neuroscience",
+      "sourceLinks": [
+        {
+          "label": "Communications Biology",
+          "url": "https://www.nature.com/articles/s42003-026-10642-w"
+        }
+      ],
+      "topics": []
+    },
+    "gum-general-midi": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/gum-general-midi/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "虚拟乐器",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "插件",
+        "General MIDI",
+        "声音设计"
+      ],
+      "seoDescription": "Crow Hill 推出的 GUM 把经典 General MIDI 的 128 音色结构做成现代插件，并提供免费与付费版本。它更像一次标准化音色库的当代复兴：既保留熟悉的乐器映射，也加入多采样、动态层与逐月扩展。",
+      "seoTitle": "GUM 用 128 件虚拟乐器重新想象 General MIDI | 马天尼DAILY",
+      "slug": "gum-general-midi",
+      "sourceLinks": [
+        {
+          "label": "MusicRadar",
+          "url": "https://www.musicradar.com/music-tech/with-128-instruments-in-one-free-plugin-gum-is-bringing-general-midi-back-from-the-dead"
+        }
+      ],
+      "topics": []
+    },
+    "inspiration-grid-eva-gamayun-double": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/inspiration-grid-eva-gamayun-double/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "绘画",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "超现实主义",
+        "肖像",
+        "绘画过程"
+      ],
+      "seoDescription": "《Double》用粉色和薄荷绿分出两张脸，又让它们共用一段轮廓和下方交扣的手。Eva Gamayun 把作品与接纳自己不愿面对的一面联系起来，顺着轮廓看过去，分开和重合都发生在同一条线上。",
+      "seoTitle": "Eva Gamayun 用两张重叠的脸画出内在的双重性 | 马天尼DAILY",
+      "slug": "inspiration-grid-eva-gamayun-double",
+      "sourceLinks": [
+        {
+          "label": "Inspiration Grid",
+          "url": "https://theinspirationgrid.com/surreal-acrylic-on-canvas-paintings-by-eva-gamayun/"
+        },
+        {
+          "label": "Eva Gamayun 的《Double》作品页",
+          "url": "https://evagamayun.artstation.com/projects/48kxY2"
+        },
+        {
+          "label": "evagamayun.com",
+          "url": "https://evagamayun.com/double/"
+        },
+        {
+          "label": "www.youtube.com",
+          "url": "https://www.youtube.com/watch?v=mr6aI-AfJKQ"
+        }
+      ],
+      "topics": []
+    },
+    "inspiration-grid-invisible-creature-nasa-posters": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/inspiration-grid-invisible-creature-nasa-posters/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "平面设计",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "海报",
+        "NASA",
+        "太空视觉文化"
+      ],
+      "seoDescription": "《The Grand Tour》把旅行者 2 号飞掠的四颗行星排成观光站点。彩带把视线一路往前带，底部的登机提示再把这条轨迹变成一趟仿佛可以订票的旅行。引力助推也就成了海报上的卖点。",
+      "seoTitle": "Invisible Creature 把旅行者号航线画成复古太空海报 | 马天尼DAILY",
+      "slug": "inspiration-grid-invisible-creature-nasa-posters",
+      "sourceLinks": [
+        {
+          "label": "Inspiration Grid",
+          "url": "https://theinspirationgrid.com/nasa-posters-by-invisible-creature/"
+        },
+        {
+          "label": "设计工作室的项目档案",
+          "url": "https://invisiblecreature.com/projects/nasa-visions"
+        },
+        {
+          "label": "science.nasa.gov",
+          "url": "https://science.nasa.gov/mission/voyager/voyager-2/"
+        },
+        {
+          "label": "science.nasa.gov",
+          "url": "https://science.nasa.gov/resource/the-grand-tour-visions-of-the-future-poster/"
+        },
+        {
+          "label": "www.jpl.nasa.gov",
+          "url": "https://www.jpl.nasa.gov/galleries/visions-of-the-future/"
+        }
+      ],
+      "topics": []
+    },
+    "inspiration-grid-line-lucas-etcheverry": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/inspiration-grid-line-lucas-etcheverry/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "像素艺术",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "动画",
+        "视觉叙事",
+        "赛车"
+      ],
+      "seoDescription": "《LINE》用黑白呈现车手 Niki 的事故记忆，再用彩色把他送回赛道。重看颜色出现的那一刻，同样的加速已经有了两层悬念：这圈能不能更快，车手还敢不敢再踩油门。",
+      "seoTitle": "《LINE》里，像素动画怎样拍出赛车的速度感？ | 马天尼DAILY",
+      "slug": "inspiration-grid-line-lucas-etcheverry",
+      "sourceLinks": [
+        {
+          "label": "Inspiration Grid",
+          "url": "https://theinspirationgrid.com/line-a-pixel-art-short-film-by-lucas-etcheverry/"
+        },
+        {
+          "label": "创作者的制作笔记",
+          "url": "https://www.behance.net/gallery/202320937/LINE_-pixel-art-short-film"
+        }
+      ],
+      "topics": []
+    },
+    "korg-sq-1-mkii-step-sequencer": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/korg-sq-1-mkii-step-sequencer/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "步进音序器",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "模块合成器",
+        "MIDI"
+      ],
+      "seoDescription": "让鼓机管时钟，SQ-1 mkII 的 A 跑低音、B 跑高音。下一句只把低音升两个半音，听留在原位的高音怎样改变和声。MIDI 转 CV/GATE 仅在序列停止时可用。",
+      "seoTitle": "KORG SQ‑1 mkII 让两轨硬件音序能在演奏中移调 | 马天尼DAILY",
+      "slug": "korg-sq-1-mkii-step-sequencer",
+      "sourceLinks": [
+        {
+          "label": "KORG",
+          "url": "https://www.korg.com/us/products/dj/sq_1_mk2/"
+        },
+        {
+          "label": "附日期的发布稿",
+          "url": "https://www.recordingmag.com/news/korg-introduces-the-sq-1-mkii-step-sequencer-with-midi-in-transpose-custom-scale-and-usb-c/"
+        }
+      ],
+      "topics": []
+    },
+    "lululemon-summer-series": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/lululemon-summer-series/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "瑜伽商业",
+      "searchIntent": "commercial",
+      "secondaryKeywords": [
+        "品牌",
+        "社区课程"
+      ],
+      "seoDescription": "lululemon 的北美 Summer Series 涵盖瑜伽、普拉提和塑形课程。品牌新闻稿称，活动共提供五万个免费名额，并由合作教练带课。这是一个瑜伽服饰品牌通过线下活动经营社群的案例。",
+      "seoTitle": "lululemon 用社区课程拓展品牌触达 | 马天尼DAILY",
+      "slug": "lululemon-summer-series",
+      "sourceLinks": [
+        {
+          "label": "lululemon · Fitt Insider",
+          "url": "https://insider.fitt.co/press-release/lululemon-summer-series-50000-free-yoga-pilates-spots-one-incredible-summer/"
+        },
+        {
+          "label": "品牌活动页",
+          "url": "https://shop.lululemon.com/story/summer-series"
+        }
+      ],
+      "topics": []
+    },
+    "met-extraordinary-fashion": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/met-extraordinary-fashion/",
+      "dateModified": "2026-12-06",
+      "datePublished": "2026-12-06",
+      "language": "zh-CN",
+      "primaryKeyword": "服装",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "材料实验",
+        "再利用",
+        "展览"
+      ],
+      "seoDescription": "大都会艺术博物馆公布服装学院 2027 年春季展，以“熟悉形式”和“普通材料”为线索，观察设计师如何通过比例、结构、回收与再利用，让日常衣物和物件获得新的文化含义。",
+      "seoTitle": "extraORDINARY：从牛仔裤、纸张与金属重看日常服饰 | 马天尼DAILY",
+      "slug": "met-extraordinary-fashion",
+      "sourceLinks": [
+        {
+          "label": "The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/press-releases/extraordinary"
+        }
+      ],
+      "topics": []
+    },
+    "met-immaterial-stone-podcast": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/met-immaterial-stone-podcast/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "艺术品修复",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "大理石",
+        "雕塑",
+        "文艺复兴"
+      ],
+      "seoDescription": "《亚当》摔碎后，修复团队先按地砖记录碎片的位置，后来又试验不同销钉受力时哪里先坏。前一个动作留下了现场的线索，后一个动作在为下一次受力做选择，让可替换的部分尽可能先承担损伤。",
+      "seoTitle": "《亚当》摔碎后，大都会博物馆如何用十二年修好它？ | 马天尼DAILY",
+      "slug": "met-immaterial-stone-podcast",
+      "sourceLinks": [
+        {
+          "label": "Immaterial · The Met",
+          "url": "https://www.metmuseum.org/perspectives/immaterial-stone"
+        },
+        {
+          "label": "resources.metmuseum.org",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Treatment_of_Adam_Metropolitan_Museum_Journal_v_49_2014.pdf#page=33"
+        },
+        {
+          "label": "resources.metmuseum.org",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Treatment_of_Adam_Metropolitan_Museum_Journal_v_49_2014.pdf#page=32"
+        },
+        {
+          "label": "www.metmuseum.org",
+          "url": "https://www.metmuseum.org/art/collection/search/197822"
+        }
+      ],
+      "topics": []
+    },
+    "moma-bold-is-better": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/moma-bold-is-better/",
+      "dateModified": "2026-12-07",
+      "datePublished": "2026-12-07",
+      "language": "zh-CN",
+      "primaryKeyword": "设计史",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "后现代",
+        "材料",
+        "时尚"
+      ],
+      "seoDescription": "MoMA 公布一场涵盖家具、灯具、平面、纺织、时尚、影像、科技与工艺的设计展。近 150 件作品将后现代叙事、消费文化与材料实验并置，观察两段关键十年如何塑造当代设计语言。",
+      "seoTitle": "Bold Is Better 重看 1980—90 年代设计的叙事与材料实验 | 马天尼DAILY",
+      "slug": "moma-bold-is-better",
+      "sourceLinks": [
+        {
+          "label": "The Museum of Modern Art",
+          "url": "https://press.moma.org/wp-content/uploads/2026/11/Press-Release_Bold-Is-Better_Announcement_2026-11-16.pdf"
+        }
+      ],
+      "topics": []
+    },
+    "moma-malvestir": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/moma-malvestir/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "时尚",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "当代艺术",
+        "身份",
+        "纺织"
+      ],
+      "seoDescription": "MoMA PS1 公布 2027 年展览 Malvestir，汇集来自美洲的二十位艺术家与设计师，以服装、摄影、绘画、雕塑、影像和纺织构成跨媒介对话，讨论品味、劳动、身体政治与身份。",
+      "seoTitle": "Malvestir：用时尚语言挑战身份的商品化 | 马天尼DAILY",
+      "slug": "moma-malvestir",
+      "sourceLinks": [
+        {
+          "label": "MoMA PS1",
+          "url": "https://press.moma.org/exhibition/malvestir/"
+        }
+      ],
+      "topics": []
+    },
+    "multimodal-bci-communication": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/multimodal-bci-communication/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-06",
+      "language": "zh-CN",
+      "primaryKeyword": "脑机接口",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "语言解码",
+        "手势",
+        "神经假体"
+      ],
+      "seoDescription": "两名参与者在受控任务中使用高密度皮层电图记录。只用单一动作情境训练的模型在同时进行两项任务时泛化受限；纳入并行任务数据有助于同时解码。",
+      "seoTitle": "同一套皮层植入信号可同时解码语言与手势 | 马天尼DAILY",
+      "slug": "multimodal-bci-communication",
+      "sourceLinks": [
+        {
+          "label": "Nature Neuroscience",
+          "url": "https://www.nature.com/articles/s41593-026-02446-2"
+        }
+      ],
+      "topics": [
+        "brain-computer-interface",
+        "human-enhancement"
+      ]
+    },
+    "nano-banana-3-layered-editing": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/nano-banana-3-layered-editing/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "生成式 AI",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "图像编辑",
+        "创作工具"
+      ],
+      "seoDescription": "把帽子从生成图移走，后面那片山是模型补出来的。做海报时，补得自然就够用。照片如果要用来记录事实，就得分清哪块来自原图。",
+      "seoTitle": "Nano Banana 3 把生成图拆成可逐项编辑的图层 | 马天尼DAILY",
+      "slug": "nano-banana-3-layered-editing",
+      "sourceLinks": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+      ],
+      "topics": []
+    },
+    "neural-information-formatting": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/neural-information-formatting/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "神经编码",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "前额叶",
+        "视觉",
+        "决策"
+      ],
+      "seoDescription": "两处神经元群体都携带运动和奖励信息。MT 的群体活动较容易分离这两类信号，背外侧前额叶的表示则更多随奖励情境而改变。",
+      "seoTitle": "不同脑区可能以不同“格式”编码同一类信息 | 马天尼DAILY",
+      "slug": "neural-information-formatting",
+      "sourceLinks": [
+        {
+          "label": "Nature Neuroscience",
+          "url": "https://www.nature.com/articles/s41593-026-02514-7"
+        }
+      ],
+      "topics": []
+    },
+    "openai-gpt54-x": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/openai-gpt54-x/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "大模型",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "GPT-5.4"
+      ],
+      "seoDescription": "OpenAI 在 X 宣布向 ChatGPT 推出 GPT-5.4 Thinking 和 Pro，并在 API 与 Codex 提供 GPT-5.4。官网同步介绍模型在推理、编程和工具使用方面的改进，相关测试数据由发布方提供。",
+      "seoTitle": "OpenAI 公布 GPT-5.4 的上线范围 | 马天尼DAILY",
+      "slug": "openai-gpt54-x",
+      "sourceLinks": [
+        {
+          "label": "OpenAI @OpenAI · X",
+          "url": "https://x.com/OpenAI/status/2029620619743219811"
+        },
+        {
+          "label": "官网公告",
+          "url": "https://openai.com/index/introducing-gpt-5-4/"
+        }
+      ],
+      "topics": []
+    },
+    "rapid-visual-learning-neurons": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/rapid-visual-learning-neurons/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-07",
+      "language": "zh-CN",
+      "primaryKeyword": "认知增强",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "知觉学习",
+        "单神经元",
+        "视觉识别",
+        "记忆"
+      ],
+      "seoDescription": "研究记录了 13 名受试者的 1,104 个神经元。学会辨认黑白图像后，枕叶皮层和内侧颞叶的神经元反应都发生变化；处理学习后图像的时序也与处理清晰原图不同。",
+      "seoTitle": "单次快速学习如何重塑人类视觉识别 | 马天尼DAILY",
+      "slug": "rapid-visual-learning-neurons",
+      "sourceLinks": [
+        {
+          "label": "Nature Neuroscience",
+          "url": "https://www.nature.com/articles/s41593-026-02496-6"
+        }
+      ],
+      "topics": [
+        "cognitive-enhancement"
+      ]
+    },
+    "showstudio-fashion-radio-25th-anniversary": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/showstudio-fashion-radio-25th-anniversary/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "时尚播客",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "时尚影像",
+        "Nick Knight",
+        "幕后制作"
+      ],
+      "seoDescription": "《Monster Ball》的巡演插片要把观众的注意力接回 Gaga 的舞台。到了 Charli XCX 的拍摄案例，一台旧烟机提供现场的烟雾，虚拟场景再把视线带进另一个空间。",
+      "seoTitle": "从 Lady Gaga 到 Charli XCX，SHOWstudio 的 25 年影像回顾 | 马天尼DAILY",
+      "slug": "showstudio-fashion-radio-25th-anniversary",
+      "sourceLinks": [
+        {
+          "label": "SHOWstudio · Fashion Radio",
+          "url": "https://podcasts.apple.com/gb/podcast/s03-e20-showstudio-25th-anniversary/id1704874688?i=1000805730862"
+        },
+        {
+          "label": "vimeo.com",
+          "url": "https://vimeo.com/30196967"
+        },
+        {
+          "label": "voguesg.oss-ap-southeast-1.aliyuncs.com",
+          "url": "https://voguesg.oss-ap-southeast-1.aliyuncs.com/microsite/next-in-vogue/Next-In-Vogue-Innovation-Report.pdf#page=8"
+        }
+      ],
+      "topics": []
+    },
+    "showstudio-jazzelle-disrupt-distort-disguise": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/showstudio-jazzelle-disrupt-distort-disguise/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "时尚影像",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "Jazzelle",
+        "造型",
+        "伦敦"
+      ],
+      "seoDescription": "Jazzelle 把头盔、网球和假虫带进十套伦敦街头造型。重看片子时，可以从熟悉的道具移开视线，去看同框的路人和单独切入的脸。剪辑也在引导你把哪一次注视读成对造型的回应。",
+      "seoTitle": "Jazzelle 把伦敦街头变成一场十套造型的实验 | 马天尼DAILY",
+      "slug": "showstudio-jazzelle-disrupt-distort-disguise",
+      "sourceLinks": [
+        {
+          "label": "SHOWstudio",
+          "url": "https://www.youtube.com/watch?v=ggRrCrlNSVk"
+        },
+        {
+          "label": "SHOWstudio 的 Jazzelle 档案",
+          "url": "https://www.showstudio.com/contributors/jazzelle"
+        },
+        {
+          "label": "zmj.unibo.it",
+          "url": "https://zmj.unibo.it/article/download/11087/11454/38727#page=2"
+        },
+        {
+          "label": "www.nickknight.com",
+          "url": "https://www.nickknight.com/press/dazedikon1interview"
+        }
+      ],
+      "topics": []
+    },
+    "soas-yoga-breath-kraler": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/soas-yoga-breath-kraler/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "身体觉察",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "瑜伽哲学",
+        "调息",
+        "呼吸史",
+        "开放获取"
+      ],
+      "seoDescription": "听见自己的吐气声、感到胸口松了一点、解释身体里发生了什么，是三个不同的判断。Kraler 的呼吸史让人回头听一句熟悉的瑜伽口令，看它正在说哪一件事。",
+      "seoTitle": "现代瑜伽怎样重新理解「气息」？ | 马天尼DAILY",
+      "slug": "soas-yoga-breath-kraler",
+      "sourceLinks": [
+        {
+          "label": "SOAS Centre of Yoga Studies",
+          "url": "https://www.soas.ac.uk/about/event/yoga-breath-open-access-book-launch"
+        },
+        {
+          "label": "www.degruyterbrill.com",
+          "url": "https://www.degruyterbrill.com/document/isbn/9783737017466/html"
+        }
+      ],
+      "topics": [
+        "body-awareness"
+      ]
+    },
+    "soas-yoga-sutra-authorship": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/soas-yoga-sutra-authorship/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "瑜伽哲学",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "帕坦伽利",
+        "瑜伽经",
+        "文本研究"
+      ],
+      "seoDescription": "SOAS 瑜伽研究中心邀请 Philipp André Maas 讨论《瑜伽经》与早期注释《瑜伽论》的作者问题。讲座对照单一作者的证据与反对意见，说明这场争论如何影响我们理解经典中的冥想与解脱观。",
+      "seoTitle": "《瑜伽经》与最早的注释出自同一作者吗？ | 马天尼DAILY",
+      "slug": "soas-yoga-sutra-authorship",
+      "sourceLinks": [
+        {
+          "label": "SOAS Centre of Yoga Studies",
+          "url": "https://www.soas.ac.uk/about/event/authorship-yoga-sutra-and-its-oldest-commentary"
+        },
+        {
+          "label": "讲座回放",
+          "url": "https://yso.soas.ac.uk/product/the-authorship-of-the-yoga-sutra-and-its-oldest-commentary-philipp-maas/"
+        }
+      ],
+      "topics": []
+    },
+    "sound-on-sound-wavetable-podcast": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/sound-on-sound-wavetable-podcast/",
+      "dateModified": "2026-12-08",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "波表合成",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "单周期波形",
+        "合成器",
+        "声音设计"
+      ],
+      "seoDescription": "合成器工程师 Bob Coover 和作曲人 Anthony Marinelli 解释音色如何在多个单周期波形之间渐变。可以从音频 11:08 听波形渐变，或跳到 30:05 听如何用实体控件做音色变化。",
+      "seoTitle": "波表合成怎么用单周期波形做出动态音色？ | 马天尼DAILY",
+      "slug": "sound-on-sound-wavetable-podcast",
+      "sourceLinks": [
+        {
+          "label": "Sound On Sound Electronic Music",
+          "url": "https://www.soundonsound.com/techniques/wavetable-synthesis-sos-podcast"
+        }
+      ],
+      "topics": []
+    },
+    "tape-notes-195-marc-kinchen": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/tape-notes-195-marc-kinchen/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "舞曲",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "音乐制作",
+        "混音"
+      ],
+      "seoDescription": "回听 MK 的《Dior》，把播放头拉到 drop 前两小节，留意底鼓进来前低频有没有变薄。做自己的循环时，只抽掉进鼓前一拍的低频，保持进鼓后的电平，听同一拍会不会更重。",
+      "seoTitle": "Tape Notes #195｜MK 拆解舞曲里的节奏与 Drop | 马天尼DAILY",
+      "slug": "tape-notes-195-marc-kinchen",
+      "sourceLinks": [
+        {
+          "label": "Tape Notes",
+          "url": "https://podcasts.apple.com/gb/podcast/tn-195-mk/id1249834293?i=1000805153816"
+        },
+        {
+          "label": "www.youtube.com",
+          "url": "https://www.youtube.com/watch?v=X58Sji1D7WU"
+        }
+      ],
+      "topics": []
+    },
+    "tonecraft-locus-wave-spatial-synth": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/tonecraft-locus-wave-spatial-synth/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "波表合成",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "空间音频",
+        "音序器",
+        "插件"
+      ],
+      "seoDescription": "在 LOCUS WAVE 免费版里，用同一个短音做八步循环，只把最后一步放远。先戴耳机听这一下能不能标出句尾，再切到单声道，听这个转折还剩多少。",
+      "seoTitle": "LOCUS WAVE 让琶音的每一步都能换位置 | 马天尼DAILY",
+      "slug": "tonecraft-locus-wave-spatial-synth",
+      "sourceLinks": [
+        {
+          "label": "Synthtopia",
+          "url": "https://www.synthtopia.com/content/2026/12/08/tonecraft-tokyo-locus-wave-is-a-free-spatial-wavetable-synth-for-mac-windows/"
+        },
+        {
+          "label": "开发者的免费版说明",
+          "url": "https://tonecraft02.gumroad.com/l/locus-wave"
+        }
+      ],
+      "topics": []
+    },
+    "uk-ai-chip-advanced-market-commitment": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/uk-ai-chip-advanced-market-commitment/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "AI硬件创新",
+      "searchIntent": "commercial",
+      "secondaryKeywords": [
+        "AI 芯片",
+        "智能硬件",
+        "公共采购"
+      ],
+      "seoDescription": "英国政府解决的是第一批客户从哪来的问题。判断这笔采购有没有带出市场，可以继续看第二个买家是否愿意迁移软件、接受切换成本，并再次下单。",
+      "seoTitle": "英国政府用 1.468 亿英镑采购承诺扶持三家 AI 芯片公司 | 马天尼DAILY",
+      "slug": "uk-ai-chip-advanced-market-commitment",
+      "sourceLinks": [
+        {
+          "label": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future"
+        }
+      ],
+      "topics": [
+        "ai-hardware"
+      ]
+    },
+    "ultrasound-wristband": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/ultrasound-wristband/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-07",
+      "language": "zh-CN",
+      "primaryKeyword": "可穿戴",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "超声",
+        "机器人手",
+        "人机交互"
+      ],
+      "seoDescription": "超声腕带把手腕里的动作变成机器手的指令。离日常可用还有一个很普通的测试：摘下来、重新戴上，同一个动作还能不能让机器做出同样的回应？",
+      "seoTitle": "超声腕带把手部肌腱运动实时翻译成机器人动作 | 马天尼DAILY",
+      "slug": "ultrasound-wristband",
+      "sourceLinks": [
+        {
+          "label": "MIT News",
+          "url": "https://news.mit.edu/2026/wristband-enables-wearers-control-robotic-hand-with-own-movements-0325"
+        }
+      ],
+      "topics": []
+    },
+    "vernissagetv-art-basel-zero-10-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/vernissagetv-art-basel-zero-10-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "巴塞尔艺术展",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "数字艺术",
+        "生成艺术",
+        "纺织"
+      ],
+      "seoDescription": "Zero 10 里，DRIFT 的 30 台机器人会回应访客的移动。Emily Xie 则让同一套生成系统分别落到手绣和机绣上。沿着方块的路径和布面的一段针脚看，人的动作可以当场改写作品，也可以留在材料里。",
+      "seoTitle": "在巴塞尔 Zero 10 展区，看算法怎样走出屏幕 | 马天尼DAILY",
+      "slug": "vernissagetv-art-basel-zero-10-2026",
+      "sourceLinks": [
+        {
+          "label": "VernissageTV",
+          "url": "https://vernissage.tv/2026/12/06/art-basel-miami-beach-2026-zero-10-sector/"
+        },
+        {
+          "label": "巴塞尔艺术展官方报道",
+          "url": "https://www.artbasel.com/stories/art-basel-miami-beach-concludes-its-24th-edition-with-strong-sales-and-widespread-acclaim-for-its-reimagined-showfloor?lang=en"
+        },
+        {
+          "label": "www.artbasel.com",
+          "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1?lang=en"
+        },
+        {
+          "label": "www.artblocks.io",
+          "url": "https://www.artblocks.io/collection/tensile-constructs-by-emily-xie"
+        }
+      ],
+      "topics": []
+    },
+    "yc-paper-club-robotics-dec-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/yc-paper-club-robotics-dec-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "AI硬件创新",
+      "searchIntent": "informational",
+      "secondaryKeywords": [
+        "机器人",
+        "具身智能",
+        "仿真",
+        "公开讲座"
+      ],
+      "seoDescription": "看机器人移动之前，先问方向是谁给的。Joga 的足球演示由人用摇杆指定球的方向，控制策略负责动作执行。这两层如果混着看，很容易把演示里的能力算多了。",
+      "seoTitle": "YC Paper Club 的四个案例，把机器人的部署难点摆到台面上 | 马天尼DAILY",
+      "slug": "yc-paper-club-robotics-dec-2026",
+      "sourceLinks": [
+        {
+          "label": "Y Combinator · YC Paper Club",
+          "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"
+        },
+        {
+          "label": "joga.csail.mit.edu",
+          "url": "https://joga.csail.mit.edu/"
+        }
+      ],
+      "topics": [
+        "ai-hardware"
+      ]
+    },
+    "yoga-access-participation-qualitative-review": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/yoga-access-participation-qualitative-review/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "瑜伽科学",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "参与障碍",
+        "课程设计",
+        "质性研究"
+      ],
+      "seoDescription": "综述纳入 17 项定性研究，15 项进入综合。课程是否容易参与、社群支持和教师能力是常见的促进因素；时间冲突、污名、课程适配不足和培训缺口是常见障碍。",
+      "seoTitle": "什么让人坚持练瑜伽？一份关于参与门槛的研究 | 马天尼DAILY",
+      "slug": "yoga-access-participation-qualitative-review",
+      "sourceLinks": [
+        {
+          "label": "Frontiers in Endocrinology",
+          "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1970494/full"
+        }
+      ],
+      "topics": []
+    },
+    "yoga-anxiety-rct": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/yoga-anxiety-rct/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-07",
+      "language": "zh-CN",
+      "primaryKeyword": "身体觉察",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "调息",
+        "焦虑",
+        "RCT",
+        "BDNF"
+      ],
+      "seoDescription": "随机试验有 150 人入组，112 人完成。作者报告干预组焦虑量表与部分生活质量领域有所改善，血清皮质醇下降、BDNF 上升。炎症和代谢指标经过多重比较校正后未见统计显著变化。",
+      "seoTitle": "慢速调息与挺尸式作为焦虑常规治疗的辅助方案 | 马天尼DAILY",
+      "slug": "yoga-anxiety-rct",
+      "sourceLinks": [
+        {
+          "label": "International Journal of Yoga Therapy / PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42526897/"
+        }
+      ],
+      "topics": [
+        "body-awareness"
+      ]
+    },
+    "yoga-cardiometabolic-meta": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/yoga-cardiometabolic-meta/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-06",
+      "language": "zh-CN",
+      "primaryKeyword": "瑜伽",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "血压",
+        "代谢",
+        "Meta 分析"
+      ],
+      "seoDescription": "30 项随机试验符合纳入条件，23 项、共 2,313 人进入荟萃分析。中等确定性的证据支持收缩压和舒张压小幅下降；血脂变化低于最小临床重要差异，血糖、氧化还原和炎症指标仍不确定。",
+      "seoTitle": "瑜伽与心代谢健康：血压证据较稳，其他指标仍有不确定性 | 马天尼DAILY",
+      "slug": "yoga-cardiometabolic-meta",
+      "sourceLinks": [
+        {
+          "label": "PLOS Global Public Health / PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42018531/"
+        }
+      ],
+      "topics": []
+    },
+    "yoga-emotional-wellbeing-review": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/yoga-emotional-wellbeing-review/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "瑜伽",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "情绪福祉",
+        "系统综述",
+        "证据质量"
+      ],
+      "seoDescription": "综述纳入 17 项随机研究。与等待名单或常规照护相比，7 项中有 4 项报告瑜伽组在情绪结局上的显著优势；与主动对照相比，10 项中仅有 1 项报告显著优势。",
+      "seoTitle": "瑜伽对躯体疾病患者情绪福祉的证据仍然不一致 | 马天尼DAILY",
+      "slug": "yoga-emotional-wellbeing-review",
+      "sourceLinks": [
+        {
+          "label": "Journal of Health Psychology / PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43055196/"
+        }
+      ],
+      "topics": []
+    },
+    "yoga-health-economic-systematic-review-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/yoga-health-economic-systematic-review-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "zh-CN",
+      "primaryKeyword": "瑜伽科学",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "健康经济学",
+        "系统综述",
+        "下背痛"
+      ],
+      "seoDescription": "综述纳入 7 项研究，共 1,515 人。在医疗系统或雇主视角下，部分研究中瑜伽比常规照护带来更多质量调整生命年，同时成本更高；按作者采用的阈值，成本效益仍在可接受范围内。",
+      "seoTitle": "瑜伽的成本效益，要看它和什么相比 | 马天尼DAILY",
+      "slug": "yoga-health-economic-systematic-review-2026",
+      "sourceLinks": [
+        {
+          "label": "Systematic Reviews",
+          "url": "https://link.springer.com/article/10.1186/s13643-026-03401-9"
+        }
+      ],
+      "topics": []
+    },
+    "yogic-studies-yoga-machine-podcast": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/articles/yogic-studies-yoga-machine-podcast/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-08",
+      "language": "zh-CN",
+      "primaryKeyword": "身体觉察",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "瑜伽哲学",
+        "瑜伽史",
+        "智能设备",
+        "身体训练"
+      ],
+      "seoDescription": "听到设备提醒后才知道该调整，和下次关掉设备也能察觉，是两种收获。Singleton 谈智能瑜伽工具时，可以顺着这个区别去想，什么反馈值得留在练习里。",
+      "seoTitle": "瑜伽也可以是一种技术吗？从古典练习到智能设备 | 马天尼DAILY",
+      "slug": "yogic-studies-yoga-machine-podcast",
+      "sourceLinks": [
+        {
+          "label": "The Yogic Studies Podcast #56",
+          "url": "https://www.yogicstudies.com/blog/56-mark-singleton-yoga-machine-technology-transhumanism-and-transcendence"
+        }
+      ],
+      "topics": [
+        "body-awareness",
+        "human-enhancement"
+      ]
+    }
+  },
+  "topics": [
+    "ai-hardware",
+    "brain-computer-interface",
+    "cognitive-enhancement",
+    "ai-instruments",
+    "body-awareness",
+    "human-enhancement"
+  ],
+  "translations": {
+    "auditory-scenes-acoustic-regularity-plos-2026": {
+      "author": "Montane",
+      "canonicalUrl": "https://montaneh.github.io/daily/en/articles/auditory-scenes-acoustic-regularity-plos-2026/",
+      "dateModified": "2026-12-09",
+      "datePublished": "2026-12-09",
+      "language": "en",
+      "primaryKeyword": "auditory perception",
+      "searchIntent": "research",
+      "secondaryKeywords": [
+        "acoustic regularity",
+        "auditory cortex"
+      ],
+      "seoDescription": "In controlled experiments, trained mice detected calls more successfully when they had heard the background for longer or when sound levels changed together across frequency bands.",
+      "seoTitle": "How regular background sounds help mice detect calls | MontaneDAILY",
+      "slug": "auditory-scenes-acoustic-regularity-plos-2026",
+      "sourceLinks": [
+        {
+          "label": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004082"
+        },
+        {
+          "label": "doi.org",
+          "url": "https://doi.org/10.1371/journal.pbio.3004082.g004"
+        },
+        {
+          "label": "journals.plos.org",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004082#pbio.3004082.g005"
+        }
+      ],
+      "topics": [
+        "human-enhancement"
+      ]
+    }
+  }
+}
