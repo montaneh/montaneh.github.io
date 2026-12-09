@@ -1,0 +1,2 @@
+// Generated from the archive SQLite database. Rebuild with scripts/archive_store.py export.
+window.MARTINI_ARCHIVE_RECENT = [{"date":"2026-12-09","number":"004","note":"今日策展","count":18,"previousDate":"2026-12-08","nextDate":null},{"date":"2026-12-08","number":"001","note":"今日策展","count":18,"previousDate":"2026-12-07","nextDate":"2026-12-09"},{"date":"2026-12-07","number":"002","note":"前沿交叉","count":5,"previousDate":"2026-12-06","nextDate":"2026-12-08"},{"date":"2026-12-06","number":"003","note":"研究档案","count":5,"previousDate":null,"nextDate":"2026-12-07"}];

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xml:lang="zh-CN" xmlns="http://www.w3.org/2005/Atom">
+  <title>马天尼DAILY</title>
+  <subtitle>Montane 策展的中文日报，涵盖新兴科技、脑认知科学、瑜伽、音乐科技与乐器、时尚与艺术品。</subtitle>
+  <id>https://montaneh.github.io/daily/</id>
+  <updated>2026-12-08T16:00:00Z</updated>
+  <link href="https://montaneh.github.io/daily/" rel="alternate" type="text/html" />
+  <link href="https://montaneh.github.io/daily/atom.xml" rel="self" type="application/atom+xml" />
+  <author>
+    <name>Montane</name>
+  </author>
+  <entry>
+    <id>https://montaneh.github.io/daily/issues/2026-12-09/</id>
+    <title type="text">2026年12月9日日报 | 马天尼DAILY</title>
+    <link href="https://montaneh.github.io/daily/issues/2026-12-09/" rel="alternate" type="text/html" />
+    <published>2026-12-08T16:00:00Z</published>
+    <updated>2026-12-08T16:00:00Z</updated>
+    <summary type="text">2026年12月9日的马天尼DAILY，由 Montane 策展整理 18 条推荐。包括英国政府用 1.468 亿英镑采购承诺扶持三家 AI 芯片公司、瑜伽的成本效益，要看它和什么相比、Bitwig Studio 6.2 测试版，让单个音符也能做调制。</summary>
+  </entry>
+  <entry>
+    <id>https://montaneh.github.io/daily/issues/2026-12-08/</id>
+    <title type="text">2026年12月8日日报 | 马天尼DAILY</title>
+    <link href="https://montaneh.github.io/daily/issues/2026-12-08/" rel="alternate" type="text/html" />
+    <published>2026-12-07T16:00:00Z</published>
+    <updated>2026-12-07T16:00:00Z</updated>
+    <summary type="text">2026年12月8日的马天尼DAILY，由 Montane 策展整理 18 条推荐。包括Gemini Robotics-ER 1.6：让机器人读懂仪表与多视角现场、不同脑区可能以不同“格式”编码同一类信息、GUM 用 128 件虚拟乐器重新想象 General MIDI。</summary>
+  </entry>
+  <entry>
+    <id>https://montaneh.github.io/daily/issues/2026-12-07/</id>
+    <title type="text">2026年12月7日日报 | 马天尼DAILY</title>
+    <link href="https://montaneh.github.io/daily/issues/2026-12-07/" rel="alternate" type="text/html" />
+    <published>2026-12-06T16:00:00Z</published>
+    <updated>2026-12-06T16:00:00Z</updated>
+    <summary type="text">2026年12月7日的马天尼DAILY，由 Montane 策展整理 5 条推荐。包括超声腕带把手部肌腱运动实时翻译成机器人动作、单次快速学习如何重塑人类视觉识别、从现场鼓击到左场 Techno：把制作变成一次演奏。</summary>
+  </entry>
+  <entry>
+    <id>https://montaneh.github.io/daily/issues/2026-12-06/</id>
+    <title type="text">2026年12月6日日报 | 马天尼DAILY</title>
+    <link href="https://montaneh.github.io/daily/issues/2026-12-06/" rel="alternate" type="text/html" />
+    <published>2026-12-05T16:00:00Z</published>
+    <updated>2026-12-05T16:00:00Z</updated>
+    <summary type="text">2026年12月6日的马天尼DAILY，由 Montane 策展整理 5 条推荐。包括同一套皮层植入信号可同时解码语言与手势、生成式 AI 能否把认知神经科学从相关图谱推向机制解释？、AI 正在改变电子乐器固件与社区开发的边界。</summary>
+  </entry>
+</feed>
