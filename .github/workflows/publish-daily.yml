@@ -23,6 +23,7 @@ jobs:
       deploy: ${{ steps.compare.outputs.deploy }}
       issue: ${{ steps.compare.outputs.issue }}
       manifest: ${{ steps.compare.outputs.manifest }}
+      artifact: ${{ steps.compare.outputs.artifact }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,7 +46,7 @@ jobs:
         run: |
           issue="$(python3 -c 'import sqlite3; db=sqlite3.connect("source/storage/archive.sqlite3"); print(db.execute("SELECT MAX(issue_date) FROM articles").fetchone()[0])')"
           manifest="$(sha256sum generated/daily/build-manifest.json | cut -d' ' -f1)"
-          printf 'issue=%s\nmanifest=%s\n' "$issue" "$manifest" >> "$GITHUB_OUTPUT"
+          printf 'issue=%s\nmanifest=%s\nartifact=github-pages-%s\n' "$issue" "$manifest" "$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
           cache_url="https://montaneh.github.io/daily/build-manifest.json?run=${GITHUB_RUN_ID}"
           if [ "$EVENT_NAME" = schedule ] \
             && curl --fail --silent --show-error --max-time 12 "$cache_url" --output "$RUNNER_TEMP/live-manifest" \
@@ -70,6 +71,7 @@ jobs:
         if: steps.compare.outputs.deploy == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ steps.compare.outputs.artifact }}
           path: release
 
   deploy:
@@ -87,6 +89,8 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact }}
       - name: Verify the live edition and feeds
         env:
           ISSUE: ${{ needs.build.outputs.issue }}
