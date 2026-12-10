@@ -1,0 +1,107 @@
+name: Publish Martini Daily to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17,47 0-4 * * *'
+    - cron: '17 6,10,14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      deploy: ${{ steps.compare.outputs.deploy }}
+      issue: ${{ steps.compare.outputs.issue }}
+      manifest: ${{ steps.compare.outputs.manifest }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: publisher
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: montaneh/martini-daily
+          ref: main
+          path: source
+          persist-credentials: false
+      - name: Build and verify the Daily snapshot
+        run: |
+          python3 -B source/scripts/build_public_site.py --source source --output generated
+          python3 -B source/scripts/check_public_site.py --source source --output generated
+      - name: Compare with production
+        id: compare
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          issue="$(python3 -c 'import sqlite3; db=sqlite3.connect("source/storage/archive.sqlite3"); print(db.execute("SELECT MAX(issue_date) FROM articles").fetchone()[0])')"
+          manifest="$(sha256sum generated/daily/build-manifest.json | cut -d' ' -f1)"
+          printf 'issue=%s\nmanifest=%s\n' "$issue" "$manifest" >> "$GITHUB_OUTPUT"
+          cache_url="https://montaneh.github.io/daily/build-manifest.json?run=${GITHUB_RUN_ID}"
+          if [ "$EVENT_NAME" = schedule ] \
+            && curl --fail --silent --show-error --max-time 12 "$cache_url" --output "$RUNNER_TEMP/live-manifest" \
+            && cmp -s "$RUNNER_TEMP/live-manifest" generated/daily/build-manifest.json; then
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+            echo "Edition $issue already matches production." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build the existing Pages root
+        if: steps.compare.outputs.deploy == 'true'
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./publisher
+          destination: ./_site
+      - name: Preserve existing Pages files and replace the Daily snapshot
+        if: steps.compare.outputs.deploy == 'true'
+        run: python3 -B publisher/.github/scripts/stage_daily.py publisher generated _site
+      - name: Upload the verified site
+        if: steps.compare.outputs.deploy == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    if: needs.build.outputs.deploy == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Verify the live edition and feeds
+        env:
+          ISSUE: ${{ needs.build.outputs.issue }}
+          EXPECTED: ${{ needs.build.outputs.manifest }}
+        run: |
+          root="https://montaneh.github.io"
+          manifest_url="$root/daily/build-manifest.json?run=${GITHUB_RUN_ID}"
+          for attempt in {1..12}; do
+            if curl --fail --silent --show-error --max-time 12 "$manifest_url" --output "$RUNNER_TEMP/manifest" \
+              && [ "$(sha256sum "$RUNNER_TEMP/manifest" | cut -d' ' -f1)" = "$EXPECTED" ]; then
+              for route in / /robots.txt /daily/ "/daily/issues/$ISSUE/" /daily/archive/ /daily/rss.xml /daily/atom.xml /daily/sitemap.xml /daily/google240cbe3e1e189475.html; do
+                curl --fail --silent --show-error --retry 2 --max-time 15 --output /dev/null "$root$route"
+              done
+              echo "Verified [edition $ISSUE]($root/daily/issues/$ISSUE/) in production." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::The deployed Daily manifest did not reach production."
+          exit 1
