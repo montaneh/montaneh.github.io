@@ -994,7 +994,7 @@
     "p300-bci-model-vehicle-closed-loop": {
       "author": "Montane",
       "canonicalUrl": "https://montaneh.github.io/daily/articles/p300-bci-model-vehicle-closed-loop/",
-      "dateModified": "2026-12-09",
+      "dateModified": "2026-12-10",
       "datePublished": "2026-12-09",
       "language": "zh-CN",
       "primaryKeyword": "脑机接口",
@@ -1005,7 +1005,7 @@
         "实时控制"
       ],
       "seoDescription": "部署用的卷积网络在离线测试的单次闪烁识别率为 84.1%。闭环试验中，参与者正确选定 21/40 条指令，准确率 52.5%（95% 置信区间 37.5% 至 67.1%），高于五种等概率指令的 20% 随机水平。",
-      "seoTitle": "脑控模型车的成绩，为何从离线测到现场就掉了一截？ | 马天尼DAILY",
+      "seoTitle": "脑控模型车做对了 21 条指令，离线识别率能说明什么？ | 马天尼DAILY",
       "slug": "p300-bci-model-vehicle-closed-loop",
       "sourceLinks": [
         {
