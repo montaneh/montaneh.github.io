@@ -63,12 +63,14 @@ jobs:
           destination: ./_site
       - name: Preserve existing Pages files and replace the Daily snapshot
         if: steps.compare.outputs.deploy == 'true'
-        run: python3 -B publisher/.github/scripts/stage_daily.py publisher generated _site
+        run: |
+          cp -R _site release
+          python3 -B publisher/.github/scripts/stage_daily.py publisher generated release
       - name: Upload the verified site
         if: steps.compare.outputs.deploy == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
-          path: _site
+          path: release
 
   deploy:
     if: needs.build.outputs.deploy == 'true'
