@@ -5,6 +5,8 @@ on:
     branches: [main]
   schedule:
     - cron: '17,47 0-4 * * *'
+    - cron: '55 1 * * *'
+    - cron: '5 2 * * *'
     - cron: '17 6,10,14 * * *'
   workflow_dispatch:
 
