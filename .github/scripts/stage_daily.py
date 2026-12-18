@@ -37,6 +37,17 @@ def git_blob(path):
 def overlay(current, generated, output):
     previous = read_manifest(current)
     incoming = read_manifest(generated)
+    # The browser reads these files from the same snapshot as the issue HTML.
+    required = {
+        "daily/language.js", "daily/language.css", "daily/app.js", "daily/archive.js",
+        "daily/data/en/common.json", "daily/data/en/topics.json",
+    }
+    issues = {PurePosixPath(name).stem for name in incoming
+              if re.fullmatch(r"daily/data/issues/\d{4}-\d{2}-\d{2}\.js", name)}
+    required.update(f"daily/data/en/{day}.json" for day in issues)
+    if not issues or not required.issubset(incoming):
+        raise ValueError(f"Incomplete bilingual Daily snapshot: {sorted(required - incoming.keys())}")
+
     for name, expected in incoming.items():
         if git_blob(generated / name) != expected:
             raise ValueError(f"Generated file does not match its manifest: {name}")
