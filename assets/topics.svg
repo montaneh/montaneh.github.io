@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+ <defs>
+  <linearGradient id="board" x2=".32" y2="1">
+   <stop stop-color="#f1c786"/><stop offset=".38" stop-color="#ddb074"/><stop offset="1" stop-color="#b67c4e"/>
+  </linearGradient>
+  <linearGradient id="paper" x2=".2" y2="1">
+   <stop stop-color="#fff6de"/><stop offset="1" stop-color="#a5916e"/>
+  </linearGradient>
+  <filter id="tooth" color-interpolation-filters="sRGB">
+   <feTurbulence baseFrequency=".43" numOctaves="3" result="grain"/>
+   <feDisplacementMap in="SourceGraphic" in2="grain" scale="1.7" result="edges"/>
+   <feComposite in="grain" in2="edges" operator="in"/>
+   <feBlend in2="edges" mode="soft-light"/>
+  </filter>
+ </defs>
+ <g transform="rotate(-10 60 60)" stroke="#684734" stroke-linejoin="round" filter="url(#tooth)">
+  <path fill="#97714c" d="M13 93 8 24q0-4 5-4h31l10 7h47l5 70z"/>
+  <path fill="url(#board)" d="M13 94 5 25q0-4 5-4h30q4 0 10 8h49l6 68Z"/>
+  <path fill="#ac5742" d="M14 40V30h28l4 6 49 1v33H13Z"/>
+  <path fill="url(#paper)" d="M9 39 96 34l2 38H12Z"/>
+  <path fill="#5e7f78" d="M15 45V39h30l3-7h23l4 6h24l1 27H15Z"/>
+  <path fill="url(#paper)" d="m13 42 91-2-2 31H16Z"/>
+  <path fill="#355268" d="M18 49V43h57l3-7h24l2 7v31H15Z"/>
+  <path fill="url(#paper)" d="M18 47 103 45l1 35H20Z"/>
+  <path fill="#76573d" d="m13 96 10-43 88-3-7 46q-1 5-6 5l-78-1Z"/>
+  <path fill="url(#board)" d="m13 94 6-39q1-5 6-5l84-1q5 0 4 6l-9 39q-1 5-7 5l-79-1Z"/>
+  <path fill="none" stroke="#ffe8b6" d="m16 92 6-37q0-3 4-3l82-1q4 0 3 3M21 95l77 1"/>
+  <path fill="none" opacity=".45" d="M8 26 13 66M26 92h74M70 94h27m7-13 5-21"/>
+  <g transform="translate(47 60) skewX(-9)">
+   <rect width="35" height="16" rx="2" fill="#88613f"/>
+   <rect x="3" y="2" width="29" height="11" fill="#fff5d7"/>
+   <path d="M7 6h19M7 9h12m2 0h4" opacity=".72"/>
+  </g>
+ </g>
+</svg>
