@@ -18,7 +18,7 @@ LIMIT = 24 * 1024 * 1024
 ENTRIES = ("index.html", "create/index.html", "create/en/index.html", "Montane-portrait.png")
 ITEM_FIELDS = set("""
     id type category title titleEn summary summaryEn body bodyEn stage stageEn status date
-    source demo cover attachment projectKind interactiveBook art order parent related history links
+    source demo cover attachment projectKind alsoVenture interactiveBook art order parent related history links
     author authorEn readingStatus writingSeries
 """.split())
 TYPES = {"venture", "research", "book", "article", "reading", "world", "update", "chapter"}
@@ -121,7 +121,7 @@ def validate(raw):
     for item in items:
         require(isinstance(item, dict) and item.keys() <= ITEM_FIELDS and item.get("status") == "published")
         for field, value in item.items():
-            if field == "interactiveBook":
+            if field in ("interactiveBook", "alsoVenture"):
                 require(type(value) is bool)
             elif field == "order":
                 require(type(value) is int)
