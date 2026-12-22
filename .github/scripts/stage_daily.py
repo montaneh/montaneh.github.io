@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Overlay the verified Daily snapshot on the existing Pages site."""
+"""Stage the verified Daily snapshot and the compiled homepage for Pages."""
 
 import argparse
 import hashlib
@@ -7,6 +7,8 @@ import json
 import re
 from pathlib import Path, PurePosixPath
 from shutil import copyfile
+
+from stage_home import stage_home
 
 
 MANIFEST = "daily/build-manifest.json"
@@ -74,6 +76,7 @@ def main():
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
     overlay(args.current, args.generated, args.output)
+    stage_home(args.current, args.output)
 
 
 if __name__ == "__main__":

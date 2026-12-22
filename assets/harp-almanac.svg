@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 100" fill="none" stroke="#f0c98f" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <g id="spoke">
+      <path d="M-3-25Q-2-32 0-48Q1-34 3-25L0-29Z" fill="#edc388"/>
+      <path d="M5-24Q5-28 8-32T9-42Q13-38 11-32T10-23L8-26Q8-31 10-34" fill="#bd8652" stroke-width="1.3"/>
+      <path d="M-4-28L-6-36M4-29L5-34"/>
+    </g>
+    <g id="quarter">
+      <use href="#spoke"/><use href="#spoke" transform="rotate(30)"/><use href="#spoke" transform="rotate(60)"/>
+    </g>
+    <path id="star" d="M0-14Q.4-2 9 0Q1 1 0 13Q-.9 1-9 0Q-.8-1 0-14Z" fill="#ffe3ac"/>
+    <g id="rule">
+      <path d="M4 51Q60 49 119 50L7 52M30 47Q67 46 94 47M78 55L112 54"/>
+      <circle cx="121" cy="50" r="3" fill="#ffc57d"/>
+      <use href="#star" transform="translate(139 49) scale(1.1)"/>
+      <use href="#star" transform="translate(102 31) scale(.54) rotate(7)"/>
+      <use href="#star" transform="translate(64 66) scale(.4)"/>
+      <path d="M116 66h1m20-41h1M87 39h1m-40 5h1" stroke-width="2.5"/>
+    </g>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+      <path d="M.2 0L.5 4" stroke="#543d24" stroke-width="1.7"/>
+    </pattern>
+  </defs>
+  <use href="#rule"/>
+  <use href="#rule" transform="translate(520) scale(-1 1)"/>
+  <g transform="translate(204 50)">
+    <use href="#quarter"/><use href="#quarter" transform="rotate(90)"/>
+    <use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+    <circle r="25" fill="#302d27" stroke-width="1.4"/>
+    <path d="M-22-3C-20-29 20-30 22-2C25 28-26 31-22-3" fill="#edc88f"/>
+    <path d="M-18-13Q-17 16-7 10Q0 19 16 13C2 33-34 15-18-13Z" fill="url(#hatch)" stroke="none"/>
+    <g stroke="#3a2a22" stroke-width="2.2">
+      <path d="M-17-5Q-10-14-3-6M5-6Q11-13 17-6M-16-3Q-10 2-5-3M6-3Q12 2 16-4"/>
+      <path d="M2-5Q-1-4 0 2L-3 4L1 5M-6 10Q2 13 7 9M-3 14L2 14"/>
+      <path d="M-13 0L-15 2M-10 1L-11 3M10 1L11 3M14 0L15 2" stroke-width="1.3"/>
+    </g>
+  </g>
+  <g transform="translate(312 50)">
+    <path d="M-18-36C37-48 62 28 0 41Q-12 43-27 34Q-8 33-6 24L-7 19L-2 15L-8 11L-1 7L-10 2L-1-8Q5-22-18-36Z" fill="#e9c896" stroke-width="1.8"/>
+    <path d="M-6-37C39-24 31 29-10 40Q41 38 35-6Q29-35-6-37Z" fill="url(#hatch)" stroke="none"/>
+    <path d="M-2-36Q25-23 21 4Q17 29-13 37M-6-36Q11-31 14-19M21 20Q15 31 4 34" stroke="#61462c" stroke-width="1.2"/>
+    <path d="M0-7Q6-13 14-7M1-4Q6 1 13-5M5-1L4 3M9-1L10 3M12-3L15 0M-6 11Q-1 13 4 10" stroke="#35281f" stroke-width="2.4"/>
+    <path d="M-16-45C37-53 58 18 10 44" stroke-dasharray="1 5" stroke-width="1.8"/>
+    <use href="#star" transform="translate(-24 -8) scale(1.3)"/>
+    <use href="#star" transform="translate(-37 12) scale(.63)"/>
+    <circle r="2" cx="-24" cy="18" fill="#f8dfac"/>
+  </g>
+</svg>

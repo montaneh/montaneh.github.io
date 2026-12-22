@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" data-theme="cosmic">
+<head>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://montaneh.github.io/create/">
+  <meta name="montane-service" content="https://montane-library.flashylily3.chatgpt.site">
+  <link rel="alternate" hreflang="zh-Hans" href="https://montaneh.github.io/create/">
+  <link rel="alternate" hreflang="en" href="https://montaneh.github.io/create/en/">
+  <script>
+    // Keep document-relative assets at the root and give this chapter a clean URL.
+    const url = new URL(location.href);
+    url.pathname = '/create';
+
+    history.replaceState(history.state, '', url);
+  </script>
+  <link rel="stylesheet" href="/montane-df011767f5f7.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Montane · Expand Our Possibilities">
+  <meta name="theme-color" content="#f6f9fd">
+  <title>Montane · Create · 创造</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/SpecialElite.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="https://montane-library.flashylily3.chatgpt.site/content.json" as="fetch" crossorigin>
+</head>
+<body class="is-cover">
+  <a class="skip" href="#about" data-i18n="skip">Skip to content</a>
+  <header class="topbar">
+    <div class="brand-links">
+      <a class="wordmark back-cover" href="#home" data-i18n-label="cover">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M20 0C22 15 23 18 39 20C23 22 22 24 20 40C18 24 17 22 1 20C17 18 18 15 20 0Z"/><ellipse cx="20" cy="20" rx="21" ry="7.5" fill="none" stroke="currentColor" stroke-width="1.5" transform="rotate(-31 20 20)"/></svg>
+        <span>Montane</span>
+      </a>
+      <button type="button" data-open-workspace aria-controls="workspace-index" aria-expanded="false" data-i18n-label="workspace">
+        <span data-i18n="workspaceShort">Workspace</span>
+        <svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+      </button>
+    </div>
+    <div class="top-actions">
+      <div class="view-modes" role="group">
+        <button type="button" data-mode="3d">3D</button>
+        <button type="button" data-mode="lite">Lite</button>
+      </div>
+      <button class="lang-control" id="language" type="button" aria-label="切换到中文" lang="zh-CN">中文</button>
+      <button class="icon-control" id="theme-button" type="button" aria-expanded="false" aria-controls="themes" data-i18n-label="chooseTheme" aria-label="Choose theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.3a8.7 8.7 0 1 0 0 17.4c1.5 0 2.5-.9 2.2-2.2-.3-1.4.3-2.6 1.9-2.6h1.5c2 0 3.1-1.7 3.1-3.7A8.7 8.7 0 0 0 12 3.3Z"/><circle cx="7.5" cy="11.4" r=".7"/><circle cx="10.3" cy="7.8" r=".7"/><circle cx="14.8" cy="7.9" r=".7"/><circle cx="17" cy="11.3" r=".7"/></svg>
+      </button>
+      <button class="edge" type="button" aria-controls="chapters" aria-expanded="false" aria-keyshortcuts="I /" data-i18n-label="indexSearch">
+        <i aria-hidden="true"></i>
+      </button>
+      <div class="theme-menu" id="themes" hidden>
+        <button type="button" data-theme-choice="cosmic" style="--swatch:linear-gradient(135deg,var(--sky-paper),rgb(var(--sky-blue)))" data-i18n="cosmic">Chapter skies</button>
+        <button type="button" data-theme-choice="air" style="--swatch:#a3d9ff" data-i18n="air">Sky glass</button>
+        <button type="button" data-theme-choice="orchid" style="--swatch:#c091ec" data-i18n="orchid">Orchid</button>
+        <button type="button" data-theme-choice="tidal" style="--swatch:#5ccfba" data-i18n="tidal">Tidal green</button>
+        <button type="button" data-theme-choice="ink" style="--swatch:#202c53" data-i18n="ink">Midnight ink</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" hidden data-page="home" aria-labelledby="mission">
+      <div class="sky-window" aria-hidden="true"><div class="cosmos"><div id="sky"></div></div></div>
+      <svg class="field-map" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="none" fill="none">
+        <defs>
+          <linearGradient id="trace" x2="1" y2=".25">
+            <stop stop-color="#365472" stop-opacity=".48"/>
+            <stop offset=".42" stop-color="#466889" stop-opacity=".18"/>
+            <stop offset=".8" stop-color="#66819d" stop-opacity=".4"/>
+            <stop offset="1" stop-color="#66819d" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g stroke="url(#trace)" stroke-width=".8" transform="rotate(-19 720 488)">
+          <ellipse cx="720" cy="488" rx="826" ry="243"/>
+          <ellipse cx="720" cy="488" rx="839" ry="255" stroke-dasharray="1 5"/>
+          <ellipse cx="720" cy="488" rx="910" ry="310" stroke-width=".5"/>
+        </g>
+      </svg>
+      <div class="field-light" aria-hidden="true"></div>
+      <div class="orbit-line" role="img" data-i18n-label="orbitText">
+        <svg aria-hidden="true" focusable="false">
+          <clipPath id="back-arc"><rect x="-65%" y="-65%" width="130%" height="65%"/></clipPath>
+          <path id="orbit-path" fill="none" stroke="none"/>
+          <text dy=".4em" clip-path="url(#back-arc)"><textPath href="#orbit-path"></textPath></text>
+        </svg>
+      </div>
+      <div id="top">
+        <template id="portrait-versions">
+          <div id="portrait-switch" role="group" data-i18n-label="comparePortraits">
+            <button type="button" data-version="original" data-i18n="originalPortrait">Original</button>
+            <button type="button" data-version="blue" data-i18n="blueFilm">Blue</button>
+            <button type="button" data-version="film" data-i18n="yellowFilm">Yellow</button>
+          </div>
+        </template>
+        <button class="space-only sky-pause" type="button" aria-label="Pause motion">
+          <svg viewBox="0 0 32 16" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6v4M6 3v10M11 5v6M16 0v16M21 4v8M26 2v12M31 6v4"/></svg>
+        </button>
+        <svg class="space-only globe" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.25" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg>
+        <button type="button" class="cover-room" data-mode="3d" hidden>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10"/></svg>3D
+        </button>
+        <button id="lang" lang="zh-CN">中文</button>
+      </div>
+      <div class="home">
+        <div class="space-only instrument" aria-hidden="true">
+          <svg viewBox="0 0 1000 600" preserveAspectRatio="none">
+            <g fill="none" stroke="currentColor" stroke-width=".5">
+              <ellipse cx="504" cy="344" rx="534" ry="162" transform="rotate(-19 504 344)"/>
+              <ellipse class="transit" cx="504" cy="344" rx="534" ry="162" transform="rotate(-19 504 344)" stroke="#e2f3ff" stroke-width="2.6" stroke-linecap="round" stroke-dasharray=".5 889" pathLength="2668.5"/>
+              <ellipse cx="504" cy="344" rx="543" ry="171" stroke-dasharray="1 5" transform="rotate(-19 504 344)"/>
+              <path d="M-40 218Q620 -30 1070 552" opacity=".38"/>
+            </g>
+          </svg>
+        </div>
+        <h1 class="masthead" id="mission" lang="en" tabindex="-1">Montane</h1>
+        <div class="cat-orbit">
+          <button id="now-cat" type="button" aria-expanded="false" aria-controls="now-detail" data-i18n-label="nowCat" aria-label="Now · Black cat">
+            <img data-src="assets/kitten.webp" width="500" height="500" alt="" draggable="false">
+            <span class="paper-slip now-label" data-i18n="now">Now</span>
+          </button>
+          <a id="now-detail" class="paper-slip" href="#now" hidden>
+            <span class="slip-title" data-i18n="now">Now</span>
+            <i id="hero-now"></i>
+            <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M3 15 15 3M4 3h11v11"/></svg>
+          </a>
+        </div>
+        <button type="button" class="portrait" data-version="film" data-i18n-label="playFilm" aria-label="Play with Montane’s film portrait">
+          <span class="portrait-art">
+            <img data-film="assets/montane-cover.webp" data-original="assets/huang.webp" data-blue="assets/film-blue.webp"
+              alt="Montane" width="1122" height="1402" fetchpriority="high" draggable="false">
+            <canvas hidden aria-hidden="true"></canvas>
+          </span>
+        </button>
+        <button type="button" class="space-only agent-toggle" aria-controls="agent-panel" aria-expanded="false">
+          <span class="live-dot"></span>Montane <span class="agent-id">Agent</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M19 4H5Q2 4 2 7v8q0 3 3 3h2v4l5-4h7q3 0 3-3V7q0-3-3-3Z"/><path d="M7 11h2m2 0h2m2 0h2"/></svg>
+        </button>
+        <aside class="agent-panel" id="agent-panel" aria-label="Montane Agent" hidden>
+          <button type="button" data-i18n-label="close" class="agent-close">×</button>
+          <strong><span class="live-dot"></span> Montane</strong>
+          <p aria-live="polite"></p>
+          <nav></nav>
+        </aside>
+        <div class="book-zone">
+          <a class="cover" id="open-book" href="#about" data-i18n-label="openBook" aria-label="Open the book">
+            <img data-src="assets/orbiter.webp" alt="Expand OUR Possibilities" data-i18n-alt="orbiterBook" width="1086" height="1448" fetchpriority="high">
+          </a>
+          <nav class="space-only bookmarks" data-i18n-label="navigation">
+            <a href="#about"><small>01</small><span data-i18n="prologue">Prologue</span></a>
+            <a href="#now"><small>02</small><span data-i18n="now">Now</span></a>
+            <a href="#create"><small>03</small><span data-i18n="create">Create</span></a>
+          </nav>
+          <button class="space-only read-volume" type="button"><span data-i18n="openBook">Open the book</span><svg viewBox="0 0 32 16" stroke="currentColor" fill="none" stroke-width="1.25" aria-hidden="true"><path d="M0 8h30M23 1l7 7-7 7"/></svg></button>
+          <span class="open-label" aria-hidden="true">
+            <span data-i18n="openBook">Open the book</span>
+            <svg viewBox="0 0 32 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 12H30 M22 5L30 12 22 19"/></svg>
+          </span>
+        </div>
+        <div class="orbit-line orbit-front" aria-hidden="true">
+          <svg focusable="false">
+            <path class="orbit-glow" id="front-path" fill="none"/>
+            <text dy=".4em"><textPath href="#front-path"></textPath></text>
+          </svg>
+        </div>
+        <nav id="satellites" hidden data-i18n-label="discover">
+          <a class="orb o1" href="#research"><span class="bob"><span class="thing t1"></span></span><small class="paper-slip" data-i18n="brain"></small></a>
+          <a class="orb o2" href="#practice"><span class="bob"><span class="thing t2"></span></span><small class="paper-slip" data-i18n="practice"></small></a>
+          <a class="orb o6" href="#music"><span class="bob"><span class="thing t6"></span></span><small class="paper-slip" data-i18n="music"></small></a>
+          <a class="orb o8" href="#explore"><span class="bob"><span class="thing t8"></span></span><small class="paper-slip" data-i18n="explore"></small></a>
+        </nav>
+      </div>
+    </section>
+    <section class="book" id="book" hidden aria-labelledby="chapter-title">
+      <aside class="drawer" id="chapters" aria-labelledby="drawer-title" inert>
+        <div class="drawer-head">
+          <h2 id="drawer-title" data-i18n="index">Index</h2>
+          <button type="button" class="workspace-back">← <span data-i18n="index">Index</span></button>
+          <button data-close data-i18n-label="close">×</button>
+        </div>
+        <label class="index-query">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.2"/><path d="m15.6 15.6 4.3 4.3"/></svg>
+          <span class="sr-only" data-i18n="searchLabel">Search the site</span>
+          <input id="query" type="search" autocomplete="off" data-i18n-placeholder="searchLabel" placeholder="Search the site" aria-controls="search-results">
+        </label>
+        <div id="search-results" aria-live="polite" hidden></div>
+        <nav id="primary-nav" data-i18n-label="navigation"></nav>
+        <div class="drawer-end">
+          <button type="button" data-motion-control>Pause motion</button>
+
+        </div>
+        <div class="display-tools">
+          <button id="illustrations" aria-pressed="false" aria-controls="satellites"><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" d="M18 0C19.7 14 21.6 16.3 34 18C21.6 19.7 19.7 22 18 36C16.3 22 14.4 19.7 2 18C14.4 16.3 16.3 14 18 0Z"/><ellipse cx="18" cy="18" rx="19" ry="7.4" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(-31 18 18)"/></svg><span data-i18n="showObjects"></span></button>
+          <select id="palette" data-i18n-label="chooseTheme">
+            <option value="cosmic" data-i18n="cosmic"></option>
+            <option value="air" data-i18n="air"></option>
+            <option value="orchid" data-i18n="orchid"></option>
+            <option value="tidal" data-i18n="tidal"></option>
+            <option value="ink" data-i18n="ink"></option>
+          </select>
+          <button id="motion-toggle" class="motion-icon" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path class="pause" d="M6 4h4v16H6zm8 0h4v16h-4Z"/><path class="resume" d="M6 4l14 8-14 8Z"/></svg>
+          </button>
+        </div>
+      </aside>
+      <div id="chapter" class="chapter"></div>
+      <nav class="page-controls" data-i18n-label="navigation">
+        <a class="previous" id="previous-page" href="#home"></a>
+        <button class="folio" type="button" data-open-chapters aria-controls="chapters"></button>
+        <a class="next" id="next-page" href="#now"></a>
+      </nav>
+    </section>
+  </main>
+  <noscript><p>Enable JavaScript to open the chapters and try the rhythm experiment.</p></noscript>
+  <script type="module" src="/montane-BMO436QT.js"></script>
+</body>
+</html>

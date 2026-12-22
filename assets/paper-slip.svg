@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 110" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="paper" x1="0" x2=".85" y1=".2" y2=".7">
+      <stop stop-color="#f2e4c8"/>
+      <stop offset=".2" stop-color="#fff6e5"/>
+      <stop offset=".74" stop-color="#fbf3e3"/>
+      <stop offset="1" stop-color="#eee2ca"/>
+    </linearGradient>
+    <filter id="deckle" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".32 .48" numOctaves="3" seed="6" result="fibers"/>
+      <feDisplacementMap in="SourceGraphic" in2="fibers" xChannelSelector="R" yChannelSelector="B" scale="5" result="rag"/>
+      <feColorMatrix in="fibers" values="0 0 0 0 .32  0 0 0 0 .18  0 0 0 0 .06  0 0 0 .28 -.13"/>
+      <feComposite in2="rag" operator="atop"/>
+    </filter>
+  </defs>
+  <g filter="url(#deckle)">
+    <path fill="url(#paper)" d="M9 5 52 4 60 5 137 3 172 5 224 3 235 4 232 13 235 18 230 31 233 36 232 43 236 45 233 49 235 65 231 73 234 85 231 89 233 105 193 104 171 106 149 104 92 106 58 104 40 106 7 105 9 95 5 90 9 78 5 75 9 65 5 61 7 43 4 42 7 29 5 26 9 21 7 17Z"/>
+    <path fill="#fffdf5" d="M12 5 8 20 12 22 8 26 10 30 7 41 10 42 8 60 11 66 8 74 12 78 8 90 12 95 9 105 5 105 8 94 4 90 8 79 4 75 8 65 4 61 6 43 3 42 6 29 4 26 8 20 6 17 8 5ZM8 102 60 103 144 102 175 104 205 102 232 103 233 105 193 104 171 106 149 104 92 106 58 104 40 106 7 105Z"/>
+  </g>
+</svg>
