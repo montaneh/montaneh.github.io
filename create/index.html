@@ -13,7 +13,7 @@
 
     history.replaceState(history.state, '', url);
   </script>
-  <link rel="stylesheet" href="/montane-f82467e37b54.css">
+  <link rel="stylesheet" href="/montane-cd5b9cbb79ed.css">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Montane · Expand Our Possibilities">
   <meta name="theme-color" content="#f6f9fd">
@@ -41,19 +41,9 @@
         <button type="button" data-mode="lite">Lite</button>
       </div>
       <button class="lang-control" id="language" type="button" aria-label="切换到中文" lang="zh-CN">中文</button>
-      <button class="icon-control" id="theme-button" type="button" aria-expanded="false" aria-controls="themes" data-i18n-label="chooseTheme" aria-label="Choose theme">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.3a8.7 8.7 0 1 0 0 17.4c1.5 0 2.5-.9 2.2-2.2-.3-1.4.3-2.6 1.9-2.6h1.5c2 0 3.1-1.7 3.1-3.7A8.7 8.7 0 0 0 12 3.3Z"/><circle cx="7.5" cy="11.4" r=".7"/><circle cx="10.3" cy="7.8" r=".7"/><circle cx="14.8" cy="7.9" r=".7"/><circle cx="17" cy="11.3" r=".7"/></svg>
-      </button>
       <button class="edge" type="button" aria-controls="chapters" aria-expanded="false" aria-keyshortcuts="I /" data-i18n-label="indexSearch">
         <i aria-hidden="true"></i>
       </button>
-      <div class="theme-menu" id="themes" hidden>
-        <button type="button" data-theme-choice="cosmic" style="--swatch:linear-gradient(135deg,var(--sky-paper),rgb(var(--sky-blue)))" data-i18n="cosmic">Chapter skies</button>
-        <button type="button" data-theme-choice="air" style="--swatch:#a3d9ff" data-i18n="air">Sky glass</button>
-        <button type="button" data-theme-choice="orchid" style="--swatch:#c091ec" data-i18n="orchid">Orchid</button>
-        <button type="button" data-theme-choice="tidal" style="--swatch:#5ccfba" data-i18n="tidal">Tidal green</button>
-        <button type="button" data-theme-choice="ink" style="--swatch:#202c53" data-i18n="ink">Midnight ink</button>
-      </div>
     </div>
   </header>
   <main id="main">
@@ -83,6 +73,15 @@
         </svg>
       </div>
       <div id="top">
+        <div class="daylight" role="group" data-i18n-label="daylight" data-page-interactive>
+          <button type="button" data-daylight="auto" data-i18n="automatic" data-i18n-label="localTime">Auto</button>
+          <button type="button" data-daylight="day" data-i18n-label="day">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
+          </button>
+          <button type="button" data-daylight="night" data-i18n-label="night">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/><path d="M17 3v5M14.5 5.5h5"/></svg>
+          </button>
+        </div>
         <template id="portrait-versions">
           <div id="portrait-switch" role="group" data-i18n-label="comparePortraits">
             <button type="button" data-version="original" data-i18n="originalPortrait">Original</button>
@@ -193,6 +192,6 @@
   </main>
   <noscript><p>Enable JavaScript to open the chapters and try the rhythm experiment.</p></noscript>
   <script defer src="/assets/willow-xiii.js?v=5f9a319cc4"></script>
-  <script type="module" src="/montane-KU6XDVI5.js"></script>
+  <script type="module" src="/montane-JKAYYZYY.js"></script>
 </body>
 </html>
