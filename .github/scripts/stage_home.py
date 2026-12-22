@@ -19,9 +19,10 @@ ENTRIES = ("index.html", "create/index.html", "create/en/index.html", "Montane-p
 ITEM_FIELDS = set("""
     id type category title titleEn summary summaryEn body bodyEn stage stageEn status date
     source demo cover attachment projectKind interactiveBook art order parent related history links
+    author authorEn readingStatus writingSeries
 """.split())
 TYPES = {"venture", "research", "book", "article", "reading", "world", "update", "chapter"}
-CHAPTERS = set("about now create write research practice bookshelf art music life changelog archive explore connect".split())
+CHAPTERS = set("about now create write research practice bookshelf betweenLines art music life changelog archive explore connect".split())
 
 
 class StageError(Exception):
