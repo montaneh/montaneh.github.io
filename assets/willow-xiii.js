@@ -54,10 +54,15 @@
 
   function label() {
     const zh = document.documentElement.lang.startsWith('zh');
-    const on = !muted && (pending || !song.paused);
+    // The switch controls the visitor's preference, even before autoplay is allowed.
+    const on = !muted;
+    const waiting = on && (song.paused || (context && context.state !== 'running'));
     button.setAttribute('aria-pressed', String(on));
     button.setAttribute('aria-label', zh ? '背景音乐' : 'Background music');
-    button.title = zh ? (on ? '关闭背景音乐' : '播放背景音乐') : (on ? 'Mute background music' : 'Play background music');
+    const action = zh ? (on ? '关闭背景音乐' : '开启背景音乐') : (on ? 'Mute background music' : 'Enable background music');
+    const hint = zh ? '声音已开启，轻触页面开始播放' : 'Sound is on. Tap the page to start playback.';
+    button.title = waiting ? hint + ' · ' + action : action;
+    button.setAttribute('aria-description', waiting ? hint : action);
   }
   let soft = false;
   function volume() {
@@ -67,11 +72,12 @@
   }
   function play() {
     if (muted || document.hidden || pending || !song.paused) return;
-    // On iOS the media element ignores volume. Use a gain node within the gesture.
+    // On iOS the media element ignores volume. Use a gain node to keep the same level.
     if (!gain && song.volume === 1) {
       const AudioCtx = window.AudioContext || window.webkitAudioContext;
       if (AudioCtx) {
         context = new AudioCtx();
+        context.addEventListener('statechange', label);
         gain = context.createGain();
         gain.gain.value = soft ? .045 : .22;
         context.createMediaElementSource(song).connect(gain).connect(context.destination);
@@ -96,10 +102,13 @@
       pending = false;
       song.pause();
       label();
-    } else play();
+    } else {
+      label();
+      play();
+    }
   }
   button.addEventListener('click', () => {
-    setMuted(!muted && (pending || !song.paused));
+    setMuted(!muted);
     try { localStorage.setItem(key, muted ? '1' : '0'); } catch {}
   });
   song.addEventListener('pause', label);
@@ -109,10 +118,11 @@
   function unlock(e) {
     if (!e.isTrusted || button.contains(e.target) || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.type === 'keydown' && (e.repeat || ['Tab','Shift','Control','Alt','Meta','Escape'].includes(e.key))) return;
-    if (context?.state === 'suspended' && !muted) context.resume().catch(()=>{});
+    if (e.type === 'pointerdown' && e.pointerType !== 'mouse') return;
+    if (context && context.state !== 'running' && !muted) context.resume().catch(()=>{});
     play();
   }
-  for (const event of ['click','keydown','pointerup']) document.addEventListener(event, unlock, true);
+  for (const event of ['click','keydown','pointerdown','pointerup','touchend']) document.addEventListener(event, unlock, true);
   // Keep the current playhead through tab switches and the back-forward cache.
   function visibility() {
     if (document.hidden) { request++; pending = false; song.pause(); label(); }
@@ -192,5 +202,5 @@
   document.fonts.ready.then(schedule);
   label();
   schedule();
-  if (song.volume !== 1) play();
+  play();
 })();
