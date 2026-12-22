@@ -13,6 +13,7 @@ API = "https://montane-api.sedanhmt.workers.dev"
 PRIMARY = API + "/content.json"
 STUDIO = "https://montane-studio.sedanhmt.workers.dev"
 BACKUP = "https://montaneh.github.io/published.json"
+CLIENT = "MontanePages/1.0 (+https://montaneh.github.io/)"
 LIMIT = 24 * 1024 * 1024
 ENTRIES = ("index.html", "create/index.html", "create/en/index.html", "Montane-portrait.png")
 ITEM_FIELDS = set("""
@@ -40,7 +41,7 @@ def check_access():
     # Check anonymous responses without following sign-in redirects or reading any body.
     for name, url in [("API", API + "/api/content"), ("STUDIO", STUDIO + "/editor.html")]:
         try:
-            with build_opener(NoRedirect()).open(Request(url), timeout=12):
+            with build_opener(NoRedirect()).open(Request(url, headers={"User-Agent": CLIENT}), timeout=12):
                 raise StageError(f"HOME_{name}_UNPROTECTED")
         except HTTPError as error:
             if name == "STUDIO" and error.code in (302, 303, 307):
@@ -57,7 +58,7 @@ def check_access():
 
 
 def download(url):
-    request = Request(url, headers={"Accept": "application/json", "Origin": "https://montaneh.github.io"}, method="GET")
+    request = Request(url, headers={"User-Agent": CLIENT, "Accept": "application/json", "Origin": "https://montaneh.github.io"}, method="GET")
     try:
         with build_opener(NoRedirect()).open(request, timeout=15) as response:
             if response.status != 200 or response.headers.get_content_type() != "application/json":
@@ -71,6 +72,11 @@ def download(url):
                 raise StageError("HOME_SIZE")
             return raw
     except HTTPError as error:
+        if error.code == 403:
+            body = error.read(8192)
+            reason = re.search(rb"(?:error code: |error-code[^>]*>|Error )(\d{4})", body, re.I)
+            detail = reason[1].decode() if reason else "DENIED"
+            print(f"HOME_ORIGIN_{detail}", "HOME_CORS_OK" if error.headers.get("Access-Control-Allow-Origin") else "HOME_NO_CORS")
         if error.code in (403, 408, 429) or 500 <= error.code < 600:
             raise Unavailable(f"HOME_UNAVAILABLE_{error.code}") from None
         raise StageError(f"HOME_HTTP_{error.code}") from None
