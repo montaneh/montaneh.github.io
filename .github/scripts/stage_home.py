@@ -5,10 +5,13 @@ import re
 from http.client import HTTPException
 from shutil import copyfile
 from urllib.error import HTTPError
+from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
-PRIMARY = "https://montane-library.flashylily3.chatgpt.site/content.json"
+API = "https://montane-api.sedanhmt.workers.dev"
+PRIMARY = API + "/content.json"
+STUDIO = "https://montane-studio.sedanhmt.workers.dev"
 BACKUP = "https://montaneh.github.io/published.json"
 LIMIT = 24 * 1024 * 1024
 ENTRIES = ("index.html", "create/index.html", "create/en/index.html", "Montane-portrait.png")
@@ -33,12 +36,36 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def check_access():
+    # Check anonymous responses without following sign-in redirects or reading any body.
+    for name, url in [("API", API + "/api/content"), ("STUDIO", STUDIO + "/editor.html")]:
+        try:
+            with build_opener(NoRedirect()).open(Request(url), timeout=12):
+                raise StageError(f"HOME_{name}_UNPROTECTED")
+        except HTTPError as error:
+            if name == "STUDIO" and error.code in (302, 303, 307):
+                target = urlsplit(error.headers.get("Location", ""))
+                if target.scheme == "https" and (target.hostname or "").endswith(".cloudflareaccess.com"):
+                    print("HOME_STUDIO_LOGIN")
+                    continue
+            if error.code in (401, 403, 404):
+                print(f"HOME_{name}_DENIED_{error.code}")
+            else:
+                print(f"::warning::HOME_{name}_CHECK_{error.code}")
+        except (OSError, HTTPException):
+            print(f"::warning::HOME_{name}_CHECK_UNAVAILABLE")
+
+
 def download(url):
     request = Request(url, headers={"Accept": "application/json", "Origin": "https://montaneh.github.io"}, method="GET")
     try:
         with build_opener(NoRedirect()).open(request, timeout=15) as response:
             if response.status != 200 or response.headers.get_content_type() != "application/json":
                 raise StageError("HOME_RESPONSE")
+            if url == PRIMARY:
+                if response.headers.get("Access-Control-Allow-Origin") != "https://montaneh.github.io":
+                    raise StageError("HOME_CORS")
+                print("HOME_LIVE_API")
             raw = response.read(LIMIT + 1)
             if len(raw) > LIMIT:
                 raise StageError("HOME_SIZE")
@@ -142,6 +169,7 @@ def stage_home(current, output):
             print(f"{error} HOME_FALLBACK")
             raw = download(BACKUP)
         revision, count = validate(raw)
+        check_access()
         copy_home(current, output)
         destination = output / "published.json"
         destination.unlink(missing_ok=True)
