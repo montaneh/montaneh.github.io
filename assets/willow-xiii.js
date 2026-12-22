@@ -13,32 +13,35 @@
   button.type = 'button';
   button.id = 'willow-sound';
   button.setAttribute('data-page-interactive', '');
-  button.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  button.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M3 9h4l5-4v14l-5-4H3z"/>
     <path class="waves" d="M15.5 9a4.5 4.5 0 0 1 0 6M18.4 6.1a8.4 8.4 0 0 1 0 11.8"/>
     <path class="quiet" d="m16 10 5 5m0-5-5 5"/>
   </svg>`;
   const style = document.createElement('style');
   style.textContent = `
-    #willow-sound {
-      position:fixed; z-index:10001; top:max(8px,env(safe-area-inset-top)); right:max(10px,env(safe-area-inset-right));
-      display:grid; place-items:center; width:40px; height:40px; padding:0; cursor:pointer;
-      border:1px solid #23364b24; border-radius:50%; background:#f9fcffe6; color:#203349;
-      box-shadow:0 1px 4px #2033490b; touch-action:manipulation;
-    }
-    #willow-sound[data-room] { color:#40362a; background:#fcf6ebed; border-color:#594a322b }
-    #willow-sound:hover { border-color:currentColor }
-    #willow-sound:focus-visible { outline:2px solid #3371b0; outline-offset:2px }
+    #willow-sound { flex:none; cursor:pointer }
     #willow-sound[aria-pressed=true] .quiet,#willow-sound[aria-pressed=false] .waves {display:none}
-    i.willow-seat { display:block; width:44px; height:1px; flex:none; pointer-events:none }
-    @media(min-width:760px) {
-      .top-actions .willow-seat { order:10; margin-left:5px }
+    #willow-sound svg {display:block; pointer-events:none}
+    #top #willow-sound {width:40px; height:40px; color:inherit}
+    .os-top #willow-sound {min-width:2.35em}
+    .os-top #willow-sound:focus-visible {color:var(--paper); background:var(--text)}
+    .drawer-head #willow-sound,.dw-head #willow-sound {margin-left:auto; font-size:16px}
+    #willow-sound[data-corner] {
+      position:fixed; z-index:10001; top:max(8px,env(safe-area-inset-top)); right:max(10px,env(safe-area-inset-right));
+      color:#302a26; background:#fcf6ebed; border-radius:5px;
+    }
+    @media(hover:hover) and (pointer:fine) {
+      #top:not(:hover):not(:focus-within) #willow-sound,
+      #willow-sound[data-corner]:not(:hover):not(:focus-visible) {opacity:0}
+    }
+    @media(prefers-reduced-motion:no-preference) {
+      #top #willow-sound,#willow-sound[data-corner] {transition:opacity .2s ease}
     }
     @media(max-width:460px) {
-      i.willow-seat { width:37px }
-      #willow-sound { width:35px; height:35px }
-      #willow-sound svg {width:18px}
-      .topbar .wordmark svg { display:none }
+      .topbar #willow-sound {width:34px}
+      .topbar #willow-sound svg {width:18px}
+      .topbar .wordmark svg {display:none}
     }
     @media(max-width:368px) {
       .topbar .wordmark span {display:none}
@@ -50,7 +53,7 @@
     }
   `;
   document.head.append(style);
-  document.body.prepend(button);
+
 
   function label() {
     const zh = document.documentElement.lang.startsWith('zh');
@@ -131,11 +134,8 @@
   document.addEventListener('visibilitychange', visibility);
   window.addEventListener('pageshow', e => { if (e.persisted) visibility(); });
 
-  // Headers are replaced or faded while reading. Reserve a slot, keeping the
-  // actual control outside the fading, transformed and inert containers.
-  const seat = document.createElement('i');
-  seat.className = 'willow-seat';
-  seat.setAttribute('aria-hidden','true');
+  // Move the same button into the active toolbar. Its parent owns hover,
+  // keyboard focus, sizing and contrast. Playback lives outside those views.
   const find = s => document.querySelector(s);
   const rhythmChanges = new MutationObserver(schedule);
   let rhythm;
@@ -167,40 +167,32 @@
     for (const el of foreground) if (!el.isConnected) foreground.delete(el);
     const quiet = studio || mode === 'instrument' || mode === 'hearth' ||
       !!desk?.querySelector('[data-lite-panel="studio"]') || !!rhythm?.querySelector('.is-playing') || foreground.size > 0;
-    // Native modal dialogs make all siblings inert. Keep the same button in the top layer.
-    const modal = find('dialog[open]');
-    const host = modal || document.body;
-    if (button.parentNode !== host) host.append(button);
     if (soft !== quiet) { soft = quiet; volume(); }
-    button.toggleAttribute('data-room', !!desk);
+    const modal = find('dialog[open]');
     const cover = document.body.classList.contains('is-cover');
-    const language = cover ? find('#top #lang') : mode === 'computer' ? desk.querySelector('.os-top [data-lang]') : find('#language');
-    if (language && seat.nextElementSibling !== language) language.before(seat);
-    const box = seat.getBoundingClientRect();
-    const w = button.offsetWidth;
-    let x = box.width ? box.left+(box.width-w)/2 : innerWidth-w-14;
-    let y = box.width ? box.top-w/2 : 12;
-    if (find('#chapters:not([inert])')) { x = 10; y = 10; }
-    if (mode === 'notes' || mode === 'wall' || mode === 'chapter') { x = 10; y = 10; }
-    if (modal) {
-      const close = modal.querySelector('.dw-close')?.getBoundingClientRect();
-      x = close ? close.left - w - 8 : innerWidth - w - 12;
-      y = close ? close.top + (close.height-w)/2 : 10;
+    const drawer = find('#chapters:not([inert]) .drawer-head [data-close]');
+    let before;
+    if (modal) before = modal.querySelector('.dw-head .dw-close');
+    else if (drawer) before = drawer;
+    else if (cover) before = find('#top #lang');
+    else if (mode === 'computer') before = desk.querySelector('.os-top [data-lang]');
+    else if (!mode || mode === 'desk') before = find('.top-actions #language');
+
+    // An OS menu item inherits the same full-height hover treatment as Language.
+    button.classList.toggle('icon-control', !before?.matches('.os-top [data-lang]'));
+    button.toggleAttribute('data-corner', !before);
+    if (before) {
+      if (button.nextElementSibling !== before) before.before(button);
+    } else {
+      const host = modal || document.body;
+      if (button.parentNode !== host) host.append(button);
     }
-    button.style.right = 'auto';
-    button.style.left = Math.round(Math.max(3,Math.min(x,innerWidth-w-3)))+'px';
-    button.style.top = 'max(env(safe-area-inset-top),'+Math.round(Math.max(2,y))+'px)';
     label();
   }
   const observer = new MutationObserver(schedule);
   observer.observe(document.body,{attributes:true,childList:true,attributeFilter:['class']});
   observer.observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-workspace','data-section']});
   observer.observe(find('#book'),{subtree:true,childList:true,attributes:true,attributeFilter:['open','inert','data-viewing','data-front','hidden']});
-  const size = new ResizeObserver(schedule);
-  for (const el of [find('#top'),find('.top-actions'),find('.topbar'),seat]) if (el) size.observe(el);
-  window.addEventListener('resize',schedule);
-  document.fonts.ready.then(schedule);
-  label();
-  schedule();
+  layout();
   play();
 })();
