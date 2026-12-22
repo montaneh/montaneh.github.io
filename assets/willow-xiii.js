@@ -27,6 +27,7 @@
     .os-top #willow-sound {min-width:2.35em}
     .os-top #willow-sound:focus-visible {color:var(--paper); background:var(--text)}
     .drawer-head #willow-sound,.dw-head #willow-sound {margin-left:auto; font-size:16px}
+    .life-drawer #willow-sound {margin-left:auto; margin-right:8px}
     #willow-sound[data-corner] {
       position:fixed; z-index:10001; top:max(8px,env(safe-area-inset-top)); right:max(10px,env(safe-area-inset-right));
       color:#302a26; background:#fcf6ebed; border-radius:5px;
@@ -165,7 +166,7 @@
       if (rhythm) rhythmChanges.observe(rhythm,{attributes:true,subtree:true,attributeFilter:['class']});
     }
     for (const el of foreground) if (!el.isConnected) foreground.delete(el);
-    const quiet = studio || mode === 'instrument' || mode === 'hearth' ||
+    const quiet = studio || !!desk?.hasAttribute('data-tape') || mode === 'instrument' || mode === 'hearth' ||
       !!desk?.querySelector('[data-lite-panel="studio"]') || !!rhythm?.querySelector('.is-playing') || foreground.size > 0;
     if (soft !== quiet) { soft = quiet; volume(); }
     const modal = find('dialog[open]');
@@ -175,6 +176,7 @@
     if (modal) before = modal.querySelector('.dw-head .dw-close');
     else if (drawer) before = drawer;
     else if (cover) before = find('#top #lang');
+    else if (mode === 'life') before = desk.querySelector('.life-drawer [data-dismiss]');
     else if (mode === 'computer') before = desk.querySelector('.os-top [data-lang]');
     else if (!mode || mode === 'desk') before = find('.top-actions #language');
 
@@ -192,7 +194,7 @@
   const observer = new MutationObserver(schedule);
   observer.observe(document.body,{attributes:true,childList:true,attributeFilter:['class']});
   observer.observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-workspace','data-section']});
-  observer.observe(find('#book'),{subtree:true,childList:true,attributes:true,attributeFilter:['open','inert','data-viewing','data-front','hidden']});
+  observer.observe(find('#book'),{subtree:true,childList:true,attributes:true,attributeFilter:['open','inert','data-viewing','data-tape','data-front','hidden']});
   layout();
   play();
 })();
