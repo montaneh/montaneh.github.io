@@ -23,6 +23,10 @@ ITEM_FIELDS = set("""
 """.split())
 TYPES = {"venture", "research", "book", "article", "reading", "world", "update", "chapter"}
 CHAPTERS = set("about now create write research practice bookshelf betweenLines art music life changelog archive explore connect".split())
+COVER_LIMITS = {
+    "masthead": 18, "orbitText": 4000, "catLabel": 12, "workspaceLink": 60,
+    "nowLink": 60, "openBook": 32, "buildFelt": 48, "feelBuilt": 48,
+}
 
 
 class StageError(Exception):
@@ -107,9 +111,14 @@ def validate(raw):
 
     settings = data["settings"]
     require(isinstance(settings, dict) and settings.keys() <= {
-        "email", "linkedin", "xhs", "instagram", "x", "sea", "chapters"
+        "email", "linkedin", "xhs", "instagram", "x", "sea", "chapters", "cover"
     })
-    require(all(isinstance(v, str) for k, v in settings.items() if k != "chapters"))
+    require(all(isinstance(v, str) for k, v in settings.items() if k not in ("chapters", "cover")))
+    cover = settings.get("cover", {})
+    require(isinstance(cover, dict) and cover.keys() <= COVER_LIMITS.keys())
+    for name, pair in cover.items():
+        require(isinstance(pair, list) and len(pair) == 2)
+        require(all(isinstance(s, str) and len(s) <= COVER_LIMITS[name] for s in pair))
     chapters = settings.get("chapters", {})
     require(isinstance(chapters, dict) and chapters.keys() <= CHAPTERS)
     for text in chapters.values():
