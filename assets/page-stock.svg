@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 432 432">
+  <defs>
+    <filter id="stock" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".024 .032" numOctaves="4" seed="12" stitchTiles="stitch" result="pulp"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".16 .38" numOctaves="3" seed="19" stitchTiles="stitch" result="fibres"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" seed="7" stitchTiles="stitch" result="grain"/>
+      <feComposite in="pulp" in2="fibres" operator="arithmetic" k2=".4" k3=".6"/>
+      <feComposite in2="grain" operator="arithmetic" k2=".5" k3=".5"/>
+      <feColorMatrix values="4 0 0 0 -1.5
+                             4 0 0 0 -1.52
+                             4 0 0 0 -1.56
+                             0 0 0 0 1"/>
+    </filter>
+  </defs>
+  <rect width="432" height="432" filter="url(#stock)"/>
+</svg>
