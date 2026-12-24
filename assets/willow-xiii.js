@@ -1,8 +1,8 @@
 // One soundtrack for the cover, reader and studio. Independent of the chapter lifecycle.
 (() => {
   if (document.getElementById('willow-sound')) return;
-  const track = new URL('willow-xiii.mp3', document.currentScript.src);
-  const key = 'montane.willow.muted';
+  const track = new URL(document.currentScript.dataset.track, document.baseURI);
+  const key = document.currentScript.dataset.preference;
   const song = new Audio();
   song.loop = true;
   song.preload = 'none';
@@ -12,6 +12,7 @@
   const button = document.createElement('button');
   button.type = 'button';
   button.id = 'willow-sound';
+  button.dataset.siteSound = '';
   button.setAttribute('data-page-interactive', '');
   button.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M3 9h4l5-4v14l-5-4H3z"/>
