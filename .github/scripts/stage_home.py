@@ -19,8 +19,10 @@ ENTRIES = ("index.html", "create/index.html", "create/en/index.html", "Montane-p
 ITEM_FIELDS = set("""
     id type category title titleEn summary summaryEn body bodyEn stage stageEn status date
     source demo cover attachment projectKind alsoVenture interactiveBook art order parent related history links
-    author authorEn readingStatus writingSeries
+    author authorEn readingStatus writingSeries aboutModules
 """.split())
+ABOUT_MODULES = {"venture", "development", "writing", "interests"}
+ABOUT_MODULE_LIMITS = {"title": 200, "titleEn": 200, "body": 12000, "bodyEn": 12000}
 TYPES = {"venture", "research", "book", "article", "reading", "world", "update", "chapter"}
 CHAPTERS = set("about now create write research practice bookshelf betweenLines art music life changelog archive explore connect".split())
 COVER_LIMITS = {
@@ -130,7 +132,13 @@ def validate(raw):
     for item in items:
         require(isinstance(item, dict) and item.keys() <= ITEM_FIELDS and item.get("status") == "published")
         for field, value in item.items():
-            if field in ("interactiveBook", "alsoVenture"):
+            if field == "aboutModules":
+                require(item.get("id") == "now" and isinstance(value, dict) and value.keys() == ABOUT_MODULES)
+                for module in value.values():
+                    require(isinstance(module, dict) and module.keys() == ABOUT_MODULE_LIMITS.keys())
+                    require(all(isinstance(text, str) and len(text) <= ABOUT_MODULE_LIMITS[key]
+                                for key, text in module.items()))
+            elif field in ("interactiveBook", "alsoVenture"):
                 require(type(value) is bool)
             elif field == "order":
                 require(type(value) is int)
