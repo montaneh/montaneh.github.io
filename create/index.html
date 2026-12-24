@@ -13,7 +13,7 @@
 
     history.replaceState(history.state, '', url);
   </script>
-  <link rel="stylesheet" href="/montane-9224a60c9225.css">
+  <link rel="stylesheet" href="/montane-2eafd44130ff.css">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="">
   <meta name="theme-color" content="#f6f9fd">
@@ -176,11 +176,26 @@
       <nav class="page-controls" data-i18n-label="navigation">
         <a class="previous" id="previous-page" href="#home"></a>
         <button class="folio" type="button" data-open-chapters aria-controls="chapters"></button>
+        <div class="lite-dock" id="lite-dock" role="group" data-i18n-label="index">
+          <div class="lite-dock-items" id="lite-dock-items"></div>
+          <button class="lite-dock-search-btn" type="button" data-dock-search aria-expanded="false" aria-controls="lite-dock-search-panel" data-i18n-label="searchLabel">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.2"/><path d="m15.6 15.6 4.3 4.3"/></svg>
+          </button>
+          <div class="lite-dock-panel lite-dock-workspace" id="lite-dock-workspace" hidden></div>
+          <div class="lite-dock-panel lite-dock-search" id="lite-dock-search-panel" hidden>
+            <label class="lite-dock-query">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.2"/><path d="m15.6 15.6 4.3 4.3"/></svg>
+              <span class="sr-only" data-i18n="searchLabel">Search the site</span>
+              <input id="lite-query" type="search" autocomplete="off" data-i18n-placeholder="searchLabel" placeholder="Search the site" aria-controls="lite-search-results">
+            </label>
+            <div id="lite-search-results" class="lite-search-results" aria-live="polite" hidden></div>
+          </div>
+        </div>
         <a class="next" id="next-page" href="#now"></a>
       </nav>
     </section>
   </main>
   <noscript><p>Enable JavaScript to open the chapters and try the rhythm experiment.</p></noscript>
-  <script type="module" src="/montane-THJOG47M.js"></script>
+  <script type="module" src="/montane-CWFSIVNO.js"></script>
 </body>
 </html>
