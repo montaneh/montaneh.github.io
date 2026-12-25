@@ -19,6 +19,7 @@
   button.setAttribute('data-page-interactive', '');
   button.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M3 9h4l5-4v14l-5-4H3z"/>
+    <path class="interrupted" d="M16 7v10m4-10v10"/>
     <path class="waves" d="M15.5 9a4.5 4.5 0 0 1 0 6M18.4 6.1a8.4 8.4 0 0 1 0 11.8"/>
     <path class="quiet" d="m16 10 5 5m0-5-5 5"/>
   </svg>`;
@@ -26,6 +27,7 @@
   style.textContent = `
     #willow-sound { flex:none; cursor:pointer }
     #willow-sound[aria-pressed=true] .quiet,#willow-sound[aria-pressed=false] .waves {display:none}
+    #willow-sound[data-interrupted] .waves,#willow-sound:not([data-interrupted]) .interrupted {display:none}
     #willow-sound svg {display:block; pointer-events:none}
     #top #willow-sound {width:40px; height:40px; color:inherit}
     .os-top #willow-sound {min-width:2.35em}
