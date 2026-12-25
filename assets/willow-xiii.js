@@ -3,6 +3,9 @@
   if (document.getElementById('willow-sound')) return;
   const track = new URL(document.currentScript.dataset.track, document.baseURI);
   const key = document.currentScript.dataset.preference;
+  const focus = document.currentScript.audioFocus;
+  const media = new Set();
+  let interrupted = false, resumeTimer;
   const song = new Audio();
   song.loop = true;
   song.preload = 'none';
@@ -65,18 +68,21 @@
     button.setAttribute('aria-pressed', String(on));
     button.setAttribute('aria-label', zh ? '背景音乐' : 'Background music');
     const action = zh ? (on ? '关闭背景音乐' : '开启背景音乐') : (on ? 'Mute background music' : 'Enable background music');
-    const hint = zh ? '声音已开启，轻触页面开始播放' : 'Sound is on. Tap the page to start playback.';
+    button.toggleAttribute('data-interrupted', on && interrupted);
+    const hint = interrupted
+      ? (zh ? '其他音视频播放期间，背景音乐已暂停' : 'Background music is paused during other playback.')
+      : zh ? '声音已开启，轻触页面开始播放' : 'Sound is on. Tap the page to start playback.';
     button.title = waiting ? hint + ' · ' + action : action;
     button.setAttribute('aria-description', waiting ? hint : action);
   }
-  let soft = false;
-  function volume() {
-    const value = soft ? .045 : .22;
-    if (gain) gain.gain.setTargetAtTime(value, context.currentTime, .08);
-    else song.volume = value;
+  function pause() {
+    request++;
+    pending = false;
+    song.pause();
+    label();
   }
   function play() {
-    if (muted || document.hidden || pending || !song.paused) return;
+    if (muted || interrupted || document.hidden || pending || !song.paused) return;
     // On iOS the media element ignores volume. Use a gain node to keep the same level.
     if (!gain && song.volume === 1) {
       const AudioCtx = window.AudioContext || window.webkitAudioContext;
@@ -84,7 +90,7 @@
         context = new AudioCtx();
         context.addEventListener('statechange', label);
         gain = context.createGain();
-        gain.gain.value = soft ? .045 : .22;
+        gain.gain.value = .22;
         context.createMediaElementSource(song).connect(gain).connect(context.destination);
       }
     }
@@ -103,10 +109,7 @@
   function setMuted(value) {
     muted = value;
     if (muted) {
-      request++;
-      pending = false;
-      song.pause();
-      label();
+      pause();
     } else {
       label();
       play();
@@ -130,7 +133,7 @@
   for (const event of ['click','keydown','pointerdown','pointerup','touchend']) document.addEventListener(event, unlock, true);
   // Keep the current playhead through tab switches and the back-forward cache.
   function visibility() {
-    if (document.hidden) { request++; pending = false; song.pause(); label(); }
+    if (document.hidden) pause();
     else play();
   }
   document.addEventListener('visibilitychange', visibility);
@@ -139,18 +142,35 @@
   // Move the same button into the active toolbar. Its parent owns hover,
   // keyboard focus, sizing and contrast. Playback lives outside those views.
   const find = s => document.querySelector(s);
-  const rhythmChanges = new MutationObserver(schedule);
-  let rhythm;
-  const foreground = new Set();
-  for (const type of ['playing','ended','pause','emptied']) {
-    document.addEventListener(type, event => {
-      const media = event.target;
-      if (!(media instanceof HTMLMediaElement)) return;
-      if (type === 'playing' && !media.muted) foreground.add(media);
-      else foreground.delete(media);
-      schedule();
-    }, true);
+  function syncPlayback() {
+    if (focus?.active || media.size) {
+      clearTimeout(resumeTimer);
+      resumeTimer = undefined;
+      if (interrupted) return;
+      interrupted = true;
+      pause();
+    } else if (interrupted && !resumeTimer) {
+      // Bridge short rests and player handoffs without restarting the track.
+      resumeTimer = setTimeout(() => {
+        resumeTimer = undefined;
+        interrupted = false;
+        label();
+        play();
+      }, 500);
+    }
   }
+  function updateMedia(element) {
+    if (!(element instanceof HTMLMediaElement) || element === song) return;
+    if (element.isConnected && !element.paused && !element.ended && !element.error) media.add(element);
+    else media.delete(element);
+    syncPlayback();
+  }
+  focus?.changed.addEventListener('change', syncPlayback);
+  for (const type of ['play','playing','ended','pause','emptied','error']) {
+    document.addEventListener(type, event => updateMedia(event.target), true);
+  }
+  document.querySelectorAll('audio,video').forEach(updateMedia);
+  syncPlayback();
   let frame;
   function schedule() {
     if (!frame) frame = requestAnimationFrame(layout);
@@ -159,17 +179,7 @@
     frame = 0;
     const desk = find('#book:not([hidden]) .desk');
     const mode = desk?.dataset.viewing;
-    const studio = mode === 'computer' && !!desk.querySelector('[data-app="studio"][data-front]');
-    const next = find('#book:not([hidden]) #rhythm');
-    if (next !== rhythm) {
-      rhythmChanges.disconnect();
-      rhythm = next;
-      if (rhythm) rhythmChanges.observe(rhythm,{attributes:true,subtree:true,attributeFilter:['class']});
-    }
-    for (const el of foreground) if (!el.isConnected) foreground.delete(el);
-    const quiet = studio || !!desk?.hasAttribute('data-tape') || mode === 'instrument' || mode === 'hearth' ||
-      !!desk?.querySelector('[data-lite-panel="studio"]') || !!rhythm?.querySelector('.is-playing') || foreground.size > 0;
-    if (soft !== quiet) { soft = quiet; volume(); }
+    for (const element of media) if (!element.isConnected) updateMedia(element);
     const modal = find('dialog[open]');
     const cover = document.body.classList.contains('is-cover');
     const drawer = find('#chapters:not([inert]) .drawer-head [data-close]');
@@ -195,7 +205,7 @@
   const observer = new MutationObserver(schedule);
   observer.observe(document.body,{attributes:true,childList:true,attributeFilter:['class']});
   observer.observe(document.documentElement,{attributes:true,attributeFilter:['lang','data-workspace','data-section']});
-  observer.observe(find('#book'),{subtree:true,childList:true,attributes:true,attributeFilter:['open','inert','data-viewing','data-tape','data-front','hidden']});
+  observer.observe(find('#book'),{subtree:true,childList:true,attributes:true,attributeFilter:['open','inert','data-viewing','hidden']});
   layout();
   play();
 })();
