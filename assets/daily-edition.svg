@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" fill="#223d34">
+<defs><pattern id="news" width="158" height="10" patternUnits="userSpaceOnUse"><path d="M0 3h144" stroke="#766f5c" stroke-width="3"/></pattern></defs>
+<rect width="660" height="400" fill="#b8ceca"/>
+<g transform="rotate(-7 330 200)">
+<rect x="78" y="49" width="532" height="490" fill="#203d35" opacity=".24"/>
+<rect x="65" y="36" width="532" height="490" fill="#faf3df"/>
+<path stroke="#223d34" stroke-width="3" d="M90 67H572M90 168H572M90 211H572"/>
+<text x="331" y="143" font-size="59" textLength="462" lengthAdjust="spacingAndGlyphs" font-weight="bold" text-anchor="middle" font-family="Georgia,serif" letter-spacing="-3">Montane DAILY</text>
+<text x="331" y="196" font-size="15" letter-spacing="4" text-anchor="middle" font-family="monospace">SCIENCE · SOUND · ART · BOOKS</text>
+<path fill="url(#news)" d="M92 315h296v164H92zM418 233h150v246H418z"/>
+<path d="M92 231h295v153H92z"/>
+<g transform="translate(236 307)" fill="none" stroke="#f9d58d" stroke-width="2">
+<ellipse rx="119" ry="29"/><ellipse rx="119" ry="29" transform="rotate(29)"/><ellipse rx="119" ry="29" transform="rotate(-29)"/><circle r="22" fill="#f9d58d"/></g>
+</g></svg>
