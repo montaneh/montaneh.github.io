@@ -3,3 +3,4 @@ Sitemap: https://montaneh.github.io/daily/sitemap.xml
 Sitemap: https://montaneh.github.io/metube-chrome/sitemap.txt
 Sitemap: https://montaneh.github.io/curiosity-press/sitemap.xml
 Sitemap: https://montaneh.github.io/create/sitemap.xml
+Sitemap: https://montaneh.github.io/chrome-bookmark-exporter/sitemap.xml
