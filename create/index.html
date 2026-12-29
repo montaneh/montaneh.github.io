@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="cosmic">
+<html lang="zh-CN" data-theme="cosmic">
 <head>
   <meta charset="UTF-8">
   <link rel="canonical" href="https://montaneh.github.io/create/">
@@ -10,6 +10,7 @@
     // Keep document-relative assets at the root and give this chapter a clean URL.
     const url = new URL(location.href);
     url.pathname = '/create';
+    if (!url.searchParams.has('lang')) url.searchParams.set('lang', 'zh');
 
     history.replaceState(history.state, '', url);
   </script>
@@ -195,7 +196,12 @@
       </nav>
     </section>
   </main>
-  <noscript><p>Enable JavaScript to open the chapters and try the rhythm experiment.</p></noscript>
+  <noscript>
+    <section style="position:relative;z-index:10;margin:12vh auto;width:min(88%,40rem);padding:2rem;border-radius:1.5rem;background:#fafaf6;color:#172d28;line-height:1.65">
+      <h2><a href="https://montaneh.github.io/lidbrew-site/zh/">LidBrew</a></h2>
+      <p>开源 Mac 菜单栏工具。合上 MacBook，让 AI 继续工作。最后一项跟踪任务结束一分钟后，仍合盖就请求睡眠，开盖只恢复原有设置。</p><p>开启 JavaScript 可以浏览全部作品。</p>
+    </section>
+  </noscript>
   <script type="module" src="/montane-EX7LURCH.js"></script>
 </body>
 </html>
