@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breakage · A Design Interactions project</title><meta name="description" content="Give a thought a fragile shape. Try eight objects, throw one or sweep a shelf clean. Play Breakage on desktop and mobile.">
+<link rel="icon" href="breakage.svg"><link rel="stylesheet" href="breakage.css">
+<script defer src="breakage.js"></script></head><body><main>
+  <section class="poster" id="demo">
+    <header>
+      <a class="brand" href="../?lang=en#create"><img src="breakage.svg" alt="">Design Interactions</a>
+      <nav><a href="https://montaneh.github.io/vasebreaker/?view=guide&amp;lang=en">Guide ↗</a><a href="https://github.com/montaneh/vasebreaker">GitHub ↗</a><a lang="zh" href="breakage.html">中文</a><a class="cta" href="https://montaneh.github.io/vasebreaker/?lang=en">Open Breakage ↗</a></nav>
+    </header>
+    <div class="stage">
+      <h1><svg role="img" aria-label="Breakage" viewBox="0 0 1200 236"><text x="-3" y="224" textLength="1196" lengthAdjust="spacingAndGlyphs">BREAKAGE</text></svg></h1>
+      <div class="bench">
+        <form autocomplete="off">
+          <h2>Break what<br>you can’t say.</h2>
+          <label for="thought">Hang a thought on a fragile object.</label>
+          <div class="line"><input id="thought" maxlength="28" placeholder="One more revision"><button type="submit" data-break="Smash" data-reset="Reset">Smash</button></div>
+          <small>This preview never saves or sends your words.</small>
+        </form>
+        <div class="test">
+          <button id="target" aria-label="Click to smash the selected object">
+            <img id="vessel" src="jade-vase.webp" alt="" draggable="false">
+            <span class="tag"><b>One more revision</b><i></i></span>
+          </button>
+          <button id="again" hidden>↻ Next object</button>
+          <div class="shadow"></div>
+        </div>
+        <div class="tray">
+          <div class="counter"><span>Choose an object</span><span><b>01</b> / 08</span></div>
+          <div role="group" aria-label="Choose an object">
+            <button aria-pressed="true" title="Jade Yuhuchun Vase"><img src="jade-vase.webp" alt="Jade Yuhuchun Vase"></button><button aria-pressed="false" title="Kintsugi Amphora"><img src="obsidian-amphora.webp" alt="Kintsugi Amphora"></button><button aria-pressed="false" title="Fluted Coral Vase"><img src="coral-fluted.webp" alt="Fluted Coral Vase"></button><button aria-pressed="false" title="Crystal Wine Goblet"><img src="wine-goblet.webp" alt="Crystal Wine Goblet"></button><button aria-pressed="false" title="Murano Perfume Flacon"><img src="murano-perfume.webp" alt="Murano Perfume Flacon"></button><button aria-pressed="false" title="Glass Snowglobe"><img src="snowglobe.webp" alt="Glass Snowglobe"></button><button aria-pressed="false" title="Faceted Crystal Gem"><img src="crystal-diamond.webp" alt="Faceted Crystal Gem"></button><button aria-pressed="false" title="Glossy Red Balloon"><img src="crimson-balloon.webp" alt="Glossy Red Balloon"></button>
+          </div>
+          <div class="selection"><p aria-live="polite">Jade Yuhuchun Vase</p>
+            <button id="sound" type="button" aria-pressed="true" aria-label="Impact sounds" title="Impact sounds">
+              <svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="on" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path class="off" d="m16 10 5 5m0-5-5 5"/></svg>
+            </button></div>
+        </div>
+      </div>
+      <canvas id="shards" aria-hidden="true"></canvas>
+    </div>
+    <div class="ruler"><a href="#gestures">Full experience ↓</a><i></i><span>Ceramic / Glass / Balloon</span></div>
+  </section>
+  <section id="gestures">
+    <div class="caption"><span>01 / Gestures</span><a href="https://montaneh.github.io/vasebreaker/?view=guide&amp;lang=en">Read the guide ↗</a></div>
+    <h2>How would you break it?</h2>
+    <div class="moves"><div><svg viewBox="0 0 200 118" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M37 82Q80 -4 157 82M136 78l21 4-1-21"/><circle cx="37" cy="82" r="8"/></svg><h3>Throw</h3><p>Grab the vase and fling it at the wall. Your release sets the speed.</p></div><div><svg viewBox="0 0 200 118" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 59h159m-13-13 14 13-14 13"/><path stroke-dasharray="5 4" d="M47 40v38m40-38v38m40-38v38"/></svg><h3>Sweep</h3><p>Fill a row, then sweep across it. Listen as the glass and ceramic hit in succession.</p></div><div><svg viewBox="0 0 200 118" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="100" cy="59" r="23"/><circle cx="100" cy="59" r="35" stroke-dasharray="2 5"/><circle cx="100" cy="59" r="5"/></svg><h3>Hold</h3><p>Keep a finger on one object. Stay there until it bursts beneath your touch.</p></div></div>
+  </section>
+  <section class="trace">
+    <div class="caption"><span>02 / Trace</span><a href="https://github.com/montaneh/DI-Project">Original prototype ↗</a></div>
+    <div class="echo"><h2>A rush?<br>A little lighter?<br>One more?</h2>
+      <div><p>After a smash in the full app, check in with how you feel. Open Trace to see which words keep returning in your word cloud.</p>
+      <p>Guests only see the latest release. Sign in with a local alias to keep masked keywords and mood history in this browser. The original sentence disappears with the object.</p>
+      <a class="cta" href="https://montaneh.github.io/vasebreaker/?lang=en">Play Breakage ↗</a></div>
+    </div>
+  </section>
+</main><footer><a href="#demo">BREAKAGE ↑</a><nav><a href="https://github.com/montaneh/vasebreaker">GitHub ↗</a><a href="mailto:sedanhmt@gmail.com?subject=Breakage">Contact Montane ↗</a></nav></footer></body></html>

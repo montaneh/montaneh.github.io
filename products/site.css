@@ -1,0 +1,58 @@
+* {box-sizing:border-box}
+body {
+  --bg:#f8f5ed;--ink:#242233;--accent:#294c91;--on:#fff;
+  margin:auto;width:min(90%,1140px);font:17px/1.8 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+  background:var(--bg);color:var(--ink);--rule:1px solid color-mix(in srgb,currentColor 20%,transparent);
+}
+.mx-hackers {--bg:#06021c;--ink:#faf9ff;--accent:#00f283;--on:#06021c}
+.montane-yoga {--bg:#faf5ed;--ink:#342722;--accent:#7e4323}
+a {color:inherit;text-decoration:none}
+a:hover {text-decoration:underline;text-underline-offset:5px}
+header,footer,nav,.actions,header>a {display:flex;align-items:center;gap:clamp(12px,2vw,28px);flex-wrap:wrap}
+header,footer {justify-content:space-between;font-size:.9rem;font-weight:600;padding:22px 0}
+header {border-bottom:var(--rule)}
+header>a {gap:9px;font:700 23px Georgia,serif}
+header img {width:36px;height:36px}
+.hero,section {display:grid;align-items:center;grid-template-columns:43fr 57fr;gap:6%;padding:clamp(42px,6vw,90px) 0}
+.hero {min-height:min(610px,75vh)}
+h1,h2,h3,p,figure,blockquote {margin:0}
+h1 {font-size:clamp(40px,6vw,84px);line-height:1.08;letter-spacing:-.05em;text-wrap:balance;margin:22px 0}
+.hero p {font-size:clamp(18px,1.6vw,23px);line-height:1.65;text-wrap:pretty}
+small {font:600 14px ui-monospace,monospace;letter-spacing:.08em;color:var(--accent);text-transform:uppercase}
+small:before {content:"";display:inline-block;width:.65em;height:.65em;background:currentColor;border-radius:50%;margin-right:10px}
+.actions {margin-top:32px;font-weight:600;font-size:16px}
+.primary {background:var(--accent);color:var(--on);padding:11px 23px;border-radius:30px}
+.art img {display:block;width:100%;border-radius:14px}
+.mx-hackers .art img {max-width:440px;margin:auto}
+.mx-hackers .hero {grid-template-columns:1.1fr 1fr;background:radial-gradient(closest-side at 75% 55%,#3c2a7866,transparent)}
+section,footer {border-top:var(--rule);align-items:start}
+section {grid-template-columns:28fr 66fr}
+section>div {max-width:68ch}
+h2 {font-size:clamp(25px,2.5vw,36px);line-height:1.3;letter-spacing:-.03em;text-wrap:balance}
+h3 {font-size:1.22em;line-height:1.6}
+section a,h3,blockquote {color:var(--accent)}
+section p+p,section h3+p {margin-top:1em}
+section *+h3 {margin-top:2em}
+.channels {display:flex;gap:5%;margin-bottom:20px;text-align:center}
+figure {width:min(46%,220px)}
+figure img {width:100%}
+ul {padding-left:1.2em}
+li+li {margin-top:.6em}
+li::marker {color:var(--accent)}
+blockquote {font-size:1.15em;margin-bottom:24px;font-weight:bold}
+blockquote p+p {margin-top:5px}
+details {margin-block:20px;border-top:var(--rule);padding-top:16px}
+summary {cursor:pointer;font-weight:600}
+summary::marker {color:var(--accent)}
+@media(max-width:760px){
+  body {font-size:16px}
+  header,footer {font-size:13px;padding:15px 0}
+  header>a {font-size:18px;gap:5px}
+  header img {width:27px;height:27px}
+  .hero,.mx-hackers .hero,section {grid-template-columns:1fr;gap:24px}
+  .hero {min-height:0}
+  .actions {font-size:14px}
+  .primary {padding:10px 16px}
+  section {padding:30px 0}
+  .mx-hackers .art img {width:80%}
+}

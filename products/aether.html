@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aether · 双语个人网站模板</title><meta name="description" content="在 3D 工作室里逛书架、看作品，或切换到 Lite 逐章阅读。用 Aether 搭建自己的双语个人网站。">
+<link rel="icon" href="aether.svg"><link rel="stylesheet" href="aether.css">
+<script defer src="aether.js"></script></head><body><main>
+  <section class="cover" id="studio">
+    <header>
+      <a href="../?lang=zh#create" class="imprint"><img src="aether.svg" alt="">Montane</a>
+      <nav><a href="#editions">两种视图</a><a href="#start">使用模板</a><a href="https://github.com/montaneh/personalpage-template">GitHub ↗</a><a lang="en" href="aether.en.html">EN</a></nav>
+    </header>
+    <div class="rooms">
+      <div class="scene" >
+        <img src="../cabin-stills/desk-night.webp" alt="" fetchpriority="high">
+        <a class="pin" href="https://montaneh.github.io/personalpage-template/?lang=zh&amp;view=3d#create"><em>Studio OS</em><span>浏览作品 ↗</span></a>
+      </div><div class="scene" inert>
+        <img src="../cabin-stills/library.webp" alt="" fetchpriority="low">
+        <a class="pin" href="https://montaneh.github.io/personalpage-template/?lang=zh&amp;view=3d#bookshelf"><i></i><span>翻一翻书架 ↗</span></a>
+      </div><div class="scene" inert>
+        <img src="../cabin-stills/music.webp" alt="" fetchpriority="low">
+        <a class="pin" href="https://montaneh.github.io/personalpage-template/?lang=zh&amp;view=3d#music"><i></i><span>走进声音实验室 ↗</span></a>
+      </div>
+    </div>
+    <div class="title">
+      <small>双语个人网站模板</small>
+      <h1>Aether</h1>
+      <p>把你的个人网站，<br>布置成一间可以走进去的工作室。</p>
+      <a class="enter" href="https://montaneh.github.io/personalpage-template/?lang=zh&amp;view=3d#now">走进工作室 <span>↗</span></a>
+    </div>
+    <div class="tour">
+      <div role="group" aria-label="房间预览">
+        <button type="button" aria-pressed="true"><img src="../cabin-stills/desk-night.webp" alt="">书桌</button><button type="button" aria-pressed="false"><img src="../cabin-stills/library.webp" alt="">壁炉旁</button><button type="button" aria-pressed="false"><img src="../cabin-stills/music.webp" alt="">声音角</button>
+      </div>
+      <a class="more" href="#editions">往下翻阅 <span>↓</span></a>
+    </div>
+  </section>
+  <section id="editions" class="spread">
+    <div>
+      <small>视图对照</small>
+      <h2>同一座书架，<br>两种读法。</h2>
+      <p>作品、藏书和旅行日记只需整理一次，两种视图共用同一份内容。试着切换，找找《潮线图集》。</p>
+      <div class="switch" role="group" aria-label="选择视图"><button aria-pressed="true">3D 工作室</button><button aria-pressed="false">Lite 阅读</button></div>
+    </div>
+    <div aria-live="polite"><figure >
+      <a href="https://montaneh.github.io/personalpage-template/?lang=zh&amp;view=3d#bookshelf"><img src="shelf-zh-3d.webp" width="1200" height="740" alt="3D 工作室 · 打开书架"></a>
+      <figcaption>在工作室的电脑里打开「书架」，像翻找文件一样浏览藏书。 <a href="https://montaneh.github.io/personalpage-template/?lang=zh&amp;view=3d#bookshelf">打开书架 ↗</a></figcaption>
+    </figure><figure hidden>
+      <a href="https://montaneh.github.io/personalpage-template/?lang=zh&amp;view=lite#bookshelf"><img src="shelf-zh-lite.webp" width="1200" height="740" alt="Lite 阅读 · 打开书架"></a>
+      <figcaption>同一份书单，换成一页安静的目录。手机上可以直接从这里读起。 <a href="https://montaneh.github.io/personalpage-template/?lang=zh&amp;view=lite#bookshelf">打开书架 ↗</a></figcaption>
+    </figure></div>
+  </section>
+  <section id="start" class="spread">
+    <div><small>模板使用指南</small>
+      <h2>换上你的故事。</h2>
+      <p>演示里的人物、项目和书目均为虚构。准备好 Node.js 22.16 或更新版本，就可以在本地搭建你的工作室。</p>
+      <a href="https://github.com/montaneh/personalpage-template#readme">阅读搭建指南 ↗</a>
+    </div>
+    <div class="guide">
+      <div class="terminal"><button data-done="已复制">复制</button><pre>git clone https://github.com/montaneh/personalpage-template.git
+cd personalpage-template
+npm run dev</pre></div>
+      <p>从终端显示的地址进入预览，访问 <code>/editor.html</code> 编辑本地内容。</p>
+      <details><summary>替换示例与构建静态站点</summary>
+        <p>在 <code>examples/demo-profile/</code> 中，修改 <code>site-config.js</code> 里的站名与双语文案，替换 <code>assets/</code> 下的图片。编辑器的更改保存在本地数据库。发布静态版时，请更新 <code>content.json</code> 并运行 <code>npm run build</code>。</p>
+      </details>
+    </div>
+  </section>
+</main>
+<footer><a class="imprint" href="#studio"><img src="aether.svg" alt=""> Aether</a><nav><a href="https://github.com/montaneh/personalpage-template">GitHub ↗</a><a href="mailto:sedanhmt@gmail.com?subject=Aether">联系作者 ↗</a></nav></footer></body></html>

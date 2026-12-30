@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ripple Lab · Sound interaction lab</title><meta name="description" content="Two touches, three sounds. Play the ripple instrument, build your own from a gesture or invite a friend to play.">
+<link rel="icon" href="ripple-lab.svg"><link rel="stylesheet" href="ripple-lab.css">
+<script defer src="ripple-lab.js"></script></head><body><main>
+  <section class="instrument" id="water">
+    <canvas id="pool" aria-hidden="true"></canvas>
+    <canvas id="light" aria-hidden="true"></canvas>
+    <header>
+      <a class="mark" href="../?lang=en#create"><img src="ripple-lab.svg" alt="">Sound Interaction Lab</a>
+      <nav><a href="#lab">Experiments</a><a lang="zh" href="ripple-lab.html">中文</a><a class="live" href="https://montaneh.github.io/ripple-lab/">Open the lab <span>↗</span></a></nav>
+    </header>
+    <div class="intro">
+      <h1>Ripple Lab</h1>
+      <p>Tap the water twice. Hear a third sound when the ripples meet.</p>
+    </div>
+    <button type="button" id="playfield" aria-label="Drop a ripple. Press twice to hear the waves meet."></button>
+    <div class="transport">
+      <div role="status" id="readout"
+        data-start="Ripple · Tap to play"
+        data-next="Tap another spot"
+        data-pair="Waves approaching"
+        data-meet="Third sound"
+        data-silent="Visual preview only">
+        Ripple · Tap to play
+      </div>
+      <div class="controls">
+        <button id="pair"><span class="triangle"></span>Play a pair</button>
+        <label for="speed">Speed</label>
+        <input id="speed" type="range" min="0.5" max="2" step=".1" value="1">
+        <output for="speed">1.0×</output>
+        <button id="mute" aria-label="Mute" aria-pressed="false"><svg viewBox="0 0 24 24" width="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="on" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path class="off" d="m16 10 5 5m0-5-5 5"/></svg></button>
+      </div>
+    </div>
+    <a class="down" href="#lab" aria-label="See the four experiments">↓</a>
+  </section>
+  <section id="lab">
+    <div class="lead"><h2>What instrument<br>could a gesture invent?</h2>
+      <p>Start with a movement, decide how it sounds, then play with another voice. Keep a take by recording it in the Instrument Lab and exporting it as a WAV.</p>
+    </div>
+    <div class="directory"><a href="https://montaneh.github.io/ripple-lab/"><small>01</small><svg viewBox="0 0 120 64" fill="none" stroke="currentColor" aria-hidden="true"><ellipse cx="61" cy="32" rx="9" ry="3" transform="rotate(-11 61 32)"/><ellipse cx="61" cy="32" rx="15.5" ry="6" transform="rotate(-11 61 32)"/><ellipse cx="61" cy="32" rx="22" ry="9" transform="rotate(-11 61 32)"/><ellipse cx="61" cy="32" rx="28.5" ry="12" transform="rotate(-11 61 32)"/><ellipse cx="61" cy="32" rx="35" ry="15" transform="rotate(-11 61 32)"/><ellipse cx="61" cy="32" rx="41.5" ry="18" transform="rotate(-11 61 32)"/><ellipse cx="61" cy="32" rx="48" ry="21" transform="rotate(-11 61 32)"/><ellipse cx="61" cy="32" rx="54.5" ry="24" transform="rotate(-11 61 32)"/></svg><h3>Instrument Lab</h3><p>Record a gesture. Replay it across water, light strings and orbits. Switch pitch from position to speed and hear the same stroke change.</p><span>↗</span></a><a href="https://montaneh.github.io/ripple-lab/next/"><small>02</small><svg viewBox="0 0 120 64" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="3" d="M8 50 v-536.00"/><path stroke-width="3" d="M13 50 v-516.67"/><path stroke-width="3" d="M18 50 v-51.17"/><path stroke-width="3" d="M23 50 v-514.98"/><path stroke-width="3" d="M28 50 v-535.81"/><path stroke-width="3" d="M33 50 v-518.19"/><path stroke-width="3" d="M38 50 v-53.49"/><path stroke-width="3" d="M43 50 v-513.13"/><path stroke-width="3" d="M48 50 v-535.26"/><path stroke-width="3" d="M53 50 v-519.53"/><path stroke-width="3" d="M58 50 v-55.78"/><path stroke-width="3" d="M63 50 v-511.15"/><path stroke-width="3" d="M68 50 v-534.34"/><path stroke-width="3" d="M73 50 v-520.66"/><path stroke-width="3" d="M78 50 v-58.01"/><path stroke-width="3" d="M83 50 v-59.05"/><path stroke-width="3" d="M88 50 v-533.07"/><path stroke-width="3" d="M93 50 v-521.58"/><path stroke-width="3" d="M98 50 v-510.15"/><path stroke-width="3" d="M103 50 v-56.86"/><path stroke-width="3" d="M108 50 v-531.45"/><path stroke-width="3" d="M113 50 v-522.27"/></svg><h3>Next Beat</h3><p>Tap a rhythm on A, S, K and L. Leave a little space and listen to how it answers.</p><span>↗</span></a><a href="https://montaneh.github.io/ripple-lab/agent/"><small>03</small><svg viewBox="0 0 120 64" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 30 Q34 0 60 32 T119 14"/><path d="M1 30 Q34 4 60 32 T119 19"/><path d="M1 30 Q34 8 60 32 T119 24"/><path d="M1 30 Q34 12 60 32 T119 29"/><path d="M1 30 Q34 16 60 32 T119 34"/><path d="M1 30 Q34 20 60 32 T119 39"/><path d="M1 30 Q34 24 60 32 T119 44"/><path d="M1 30 Q34 28 60 32 T119 49"/><path d="M1 30 Q34 32 60 32 T119 54"/></svg><h3>Tide</h3><p>Tide turns measurements like ocean tides and wind speeds into sound letters. Draw across the light to send a reply.</p><span>↗</span></a><a href="https://montaneh.github.io/ripple-lab/sea/"><small>04</small><svg viewBox="0 0 120 64" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 16 q15 -16 30 0 t30 0 t30 0 t30 0"/><path d="M0 21 q15 -16 30 0 t30 0 t30 0 t30 0"/><path d="M0 26 q15 -16 30 0 t30 0 t30 0 t30 0"/><path d="M0 31 q15 -16 30 0 t30 0 t30 0 t30 0"/><path d="M0 36 q15 -16 30 0 t30 0 t30 0 t30 0"/><path d="M0 41 q15 -16 30 0 t30 0 t30 0 t30 0"/><path d="M0 46 q15 -16 30 0 t30 0 t30 0 t30 0"/></svg><h3>Sea of Sound</h3><p>Tap a beat into the sea, then draw an arc to meet it. Share an invite link to play with a friend anywhere.</p><span>↗</span></a></div>
+  </section>
+</main>
+<footer><a href="#water">Ripple Lab ↑</a><nav><a href="https://github.com/montaneh/ripple-lab">GitHub ↗</a><a href="mailto:sedanhmt@gmail.com?subject=Ripple%20Lab">Contact Montane ↗</a></nav></footer></body></html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aether · A bilingual personal website template</title><meta name="description" content="Explore a 3D studio or read chapter by chapter in Lite. Make a bilingual personal site of your own with Aether.">
+<link rel="icon" href="aether.svg"><link rel="stylesheet" href="aether.css">
+<script defer src="aether.js"></script></head><body><main>
+  <section class="cover" id="studio">
+    <header>
+      <a href="../?lang=en#create" class="imprint"><img src="aether.svg" alt="">Montane</a>
+      <nav><a href="#editions">Two views</a><a href="#start">Get started</a><a href="https://github.com/montaneh/personalpage-template">GitHub ↗</a><a lang="zh" href="aether.html">中文</a></nav>
+    </header>
+    <div class="rooms">
+      <div class="scene" >
+        <img src="../cabin-stills/desk-night.webp" alt="" fetchpriority="high">
+        <a class="pin" href="https://montaneh.github.io/personalpage-template/?lang=en&amp;view=3d#create"><em>Studio OS</em><span>See projects ↗</span></a>
+      </div><div class="scene" inert>
+        <img src="../cabin-stills/library.webp" alt="" fetchpriority="low">
+        <a class="pin" href="https://montaneh.github.io/personalpage-template/?lang=en&amp;view=3d#bookshelf"><i></i><span>Browse the bookshelf ↗</span></a>
+      </div><div class="scene" inert>
+        <img src="../cabin-stills/music.webp" alt="" fetchpriority="low">
+        <a class="pin" href="https://montaneh.github.io/personalpage-template/?lang=en&amp;view=3d#music"><i></i><span>Visit the sound lab ↗</span></a>
+      </div>
+    </div>
+    <div class="title">
+      <small>Bilingual website template</small>
+      <h1>Aether</h1>
+      <p>A personal website<br>you can walk into.</p>
+      <a class="enter" href="https://montaneh.github.io/personalpage-template/?lang=en&amp;view=3d#now">Enter the studio <span>↗</span></a>
+    </div>
+    <div class="tour">
+      <div role="group" aria-label="Room previews">
+        <button type="button" aria-pressed="true"><img src="../cabin-stills/desk-night.webp" alt="">Desk</button><button type="button" aria-pressed="false"><img src="../cabin-stills/library.webp" alt="">Library</button><button type="button" aria-pressed="false"><img src="../cabin-stills/music.webp" alt="">Music room</button>
+      </div>
+      <a class="more" href="#editions">Turn the page <span>↓</span></a>
+    </div>
+  </section>
+  <section id="editions" class="spread">
+    <div>
+      <small>View comparison</small>
+      <h2>One shelf,<br>two ways in.</h2>
+      <p>Publish projects, books and travel notes once for both views. Switch between them and look for <em>Atlas of Tides</em>.</p>
+      <div class="switch" role="group" aria-label="Select view"><button aria-pressed="true">3D Studio</button><button aria-pressed="false">Lite Reader</button></div>
+    </div>
+    <div aria-live="polite"><figure >
+      <a href="https://montaneh.github.io/personalpage-template/?lang=en&amp;view=3d#bookshelf"><img src="shelf-en-3d.webp" width="1200" height="740" alt="3D Studio · Open the bookshelf"></a>
+      <figcaption>Open Bookshelf on the studio computer and browse the collection as files on a desktop. <a href="https://montaneh.github.io/personalpage-template/?lang=en&amp;view=3d#bookshelf">Open shelf ↗</a></figcaption>
+    </figure><figure hidden>
+      <a href="https://montaneh.github.io/personalpage-template/?lang=en&amp;view=lite#bookshelf"><img src="shelf-en-lite.webp" width="1200" height="740" alt="Lite Reader · Open the bookshelf"></a>
+      <figcaption>The same books in a quiet, chapter-by-chapter layout. Start here on a phone. <a href="https://montaneh.github.io/personalpage-template/?lang=en&amp;view=lite#bookshelf">Open shelf ↗</a></figcaption>
+    </figure></div>
+  </section>
+  <section id="start" class="spread">
+    <div><small>Template guide</small>
+      <h2>Make it yours.</h2>
+      <p>The people, projects and books in the demo are fictional. Use Node.js 22.16 or later to set up your own studio locally.</p>
+      <a href="https://github.com/montaneh/personalpage-template#readme">Read the setup guide ↗</a>
+    </div>
+    <div class="guide">
+      <div class="terminal"><button data-done="Copied">Copy</button><pre>git clone https://github.com/montaneh/personalpage-template.git
+cd personalpage-template
+npm run dev</pre></div>
+      <p>Open the preview address in your terminal. Visit <code>/editor.html</code> to edit the local version.</p>
+      <details><summary>Replace the sample content and build</summary>
+        <p>In <code>examples/demo-profile/</code>, update names and translations in <code>site-config.js</code> and artwork in <code>assets/</code>. Editor changes stay in a local database. To publish the static edition, update <code>content.json</code> and run <code>npm run build</code>.</p>
+      </details>
+    </div>
+  </section>
+</main>
+<footer><a class="imprint" href="#studio"><img src="aether.svg" alt=""> Aether</a><nav><a href="https://github.com/montaneh/personalpage-template">GitHub ↗</a><a href="mailto:sedanhmt@gmail.com?subject=Aether">Contact Montane ↗</a></nav></footer></body></html>
