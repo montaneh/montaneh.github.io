@@ -1,16 +1,89 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Montane Yoga · Montane</title><meta name="description" content="Embodied yoga practice and reflections from a 10-year yoga practitioner and independent researcher. Scan to follow on WeChat Channels and RedNote.">
-<link rel="icon" href="../assets/montane-sticker.png"><link rel="stylesheet" href="site.css"></head>
-<body class="montane-yoga"><header><a href="../?lang=en#create"><img src="../assets/montane-sticker.png" alt="">Montane</a>
-<nav><a href="mailto:sedanhmt@gmail.com?subject=Montane%20Yoga">Contact Montane ↗</a>
-<a lang="zh" href="montane-yoga.html">中文</a></nav></header>
-<main><div class="hero"><div><small>Movement & awareness</small><h1>Montane Yoga</h1>
-<p>Embodied yoga practice and reflections from a 10-year yoga practitioner and independent researcher. Scan to follow on WeChat Channels and RedNote.</p>
-<div class="actions"><a class="primary" href="#follow">Follow ↓</a>
-</div></div>
-<div class="art"><img src="../assets/stream-practice.webp" alt="Montane Yoga"></div></div>
-<section><h2>Daily practice</h2><div><p>For me, yoga goes beyond postures on a mat — it is a decade-long practice of self-observation and mind–body inquiry.</p><p>Through Montane Yoga, I share everyday movement sequences, breath and nervous-system regulation, and reflections bridging yoga science with SomiFlow embodied awareness. Scan either QR code below to follow along on WeChat Channels or RedNote.</p></div></section><section id="follow"><h2>Follow the show</h2><div><div class="channels"><figure><img src="../assets/qr-yoga-channels.webp" alt="Open WeChat and scan the QR code to follow the channel"><figcaption>WeChat Channels</figcaption></figure><figure><img src="../assets/qr-yoga-xhs.webp" alt="Scan in RedNote app or open the profile link directly"><figcaption>RedNote · Xiaohongshu</figcaption></figure></div>
-      <a href="https://www.xiaohongshu.com/user/profile/577cb68950c4b460871ea647">Open RedNote ↗</a></div></section></main><footer><span>Montane Yoga</span><nav><a href="https://github.com/montaneh">Montane on GitHub ↗</a><a href="mailto:sedanhmt@gmail.com?subject=Montane%20Yoga">Contact Montane ↗</a></nav></footer>
-</body></html>
+<title>Montane Yoga · Daily practice and body awareness</title><meta name="description" content="Explore three illustrated yoga shorts on breath, movement and balance, and Montane’s personal practice journal.">
+<link rel="icon" href="montane-yoga.svg"><link rel="stylesheet" href="montane-yoga.css">
+<script defer src="montane-yoga.js"></script></head><body><header class="wrap" id="top">
+    <a class="brand" href="#top"><img width="45" height="39" alt="" src="montane-yoga.svg">Montane Yoga</a>
+    <nav><a href="#films">Films</a><a href="#diary">Journal</a>
+      <a href="#follow">Follow</a><a lang="zh" href="montane-yoga.html">中文</a></nav>
+  </header>
+  <main>
+    <section id="films" class="wrap">
+      <div class="feature">
+        <div class="intro">
+          <h1><em>Montane</em> Yoga</h1>
+          <p>Ten years on the mat. A journal of postures, breathing and the subtle changes I notice in my body.</p>
+          <a href="https://www.xiaohongshu.com/user/profile/60fcabbb0000000001000e3c" target="_blank" rel="noopener noreferrer" class="out">See my practice on RedNote ↗</a>
+        </div>
+        <div class="stage" id="player">
+          <video playsinline controls preload="none" aria-label="Watching the breath"
+            src="yoga-tide.mp4" poster="yoga-tide.webp">
+            <track default kind="subtitles" src="yoga-tide.en.vtt" srclang="en" label="English">
+            <a href="yoga-tide.mp4">Watching the breath</a></video><video hidden playsinline controls preload="none" aria-label="An arc in the air"
+            src="yoga-arc.mp4" poster="yoga-arc.webp">
+            <track default kind="subtitles" src="yoga-arc.en.vtt" srclang="en" label="English">
+            <a href="yoga-arc.mp4">An arc in the air</a></video><video hidden playsinline controls preload="none" aria-label="Stillness in motion"
+            src="yoga-night.mp4" poster="yoga-night.webp">
+            <track default kind="subtitles" src="yoga-night.en.vtt" srclang="en" label="English">
+            <a href="yoga-night.mp4">Stillness in motion</a></video>
+          <button class="start" type="button" hidden><span><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M4 2q0-1.4 1.6-.6l10.8 6.5q1.6 1.1 0 2.2L5.6 16.6Q4 17.4 4 16Z"/></svg></span><strong>Play film</strong><small>00:32</small></button>
+          <p class="error" role="status" hidden>Unable to load the film. Select a film to retry.</p>
+        </div>
+      </div>
+      <div class="playlist">
+        <div class="heading"><h2>Practice films</h2>
+          <span>Silent animations · English subtitles</span></div>
+        <div class="choices">
+          <a class="choice" href="yoga-tide.mp4" aria-controls="player" aria-current="true">
+            <img src="yoga-tide.webp" loading="lazy" alt="" width="128" height="80">
+            <span class="name"><small>Breath &nbsp; / &nbsp; <time datetime="PT32S">00:32</time></small>
+            <strong>Watching the breath</strong></span><span class="icon"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M4 2q0-1.4 1.6-.6l10.8 6.5q1.6 1.1 0 2.2L5.6 16.6Q4 17.4 4 16Z"/></svg></span>
+          </a><a class="choice" href="yoga-arc.mp4" aria-controls="player" >
+            <img src="yoga-arc.webp" loading="lazy" alt="" width="128" height="80">
+            <span class="name"><small>Movement &nbsp; / &nbsp; <time datetime="PT36S">00:36</time></small>
+            <strong>An arc in the air</strong></span><span class="icon"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M4 2q0-1.4 1.6-.6l10.8 6.5q1.6 1.1 0 2.2L5.6 16.6Q4 17.4 4 16Z"/></svg></span>
+          </a><a class="choice" href="yoga-night.mp4" aria-controls="player" >
+            <img src="yoga-night.webp" loading="lazy" alt="" width="128" height="80">
+            <span class="name"><small>Balance &nbsp; / &nbsp; <time datetime="PT27S">00:27</time></small>
+            <strong>Stillness in motion</strong></span><span class="icon"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M4 2q0-1.4 1.6-.6l10.8 6.5q1.6 1.1 0 2.2L5.6 16.6Q4 17.4 4 16Z"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="diary">
+      <div class="wrap diary">
+        <div class="album">
+          <div class="prints">
+            <a href="yoga-crow.webp"><img width="640" height="853" loading="lazy" src="yoga-crow.webp" alt="Finding balance on my hands"></a><a href="yoga-pigeon.webp"><img width="640" height="853" loading="lazy" src="yoga-pigeon.webp" alt="A backbend and a passing robot vacuum"></a><a href="yoga-handstand.webp"><img width="640" height="853" loading="lazy" src="yoga-handstand.webp" alt="Fragments of handstand practice"></a>
+          </div>
+          <a class="source" href="https://www.xiaohongshu.com/user/profile/60fcabbb0000000001000e3c" target="_blank" rel="noopener noreferrer">RedNote · @Montane瑜伽行者 ↗</a>
+          <dialog aria-labelledby="caption">
+            <img alt="">
+            <form method="dialog"><button aria-label="Close photo">×</button></form>
+            <p id="caption"></p>
+          </dialog>
+        </div>
+        <div class="notes">
+          <small>Practice journal</small>
+          <h2>Life on the mat</h2>
+          <p>Sometimes I’m in a backbend in my living room when the robot vacuum rolls past. My camera catches yoga blocks, handstands by the wall and attempt after attempt to balance on my hands.</p>
+          <p>I’m also an independent researcher. What changes in my breathing when I return to the same pose the next day? I bring questions like this to SomiFlow and my research on brain–computer interaction.</p>
+          <a class="out" href="../?lang=en#practice">Explore SomiFlow ↗</a>
+        </div>
+      </div>
+    </section>
+    <section id="follow" class="wrap">
+      <div class="connect">
+        <h2>Keep in touch</h2>
+        <p>Find Montane瑜伽行者 on WeChat Channels and RedNote for more practice clips and reflections.</p>
+        <a href="https://www.xiaohongshu.com/user/profile/60fcabbb0000000001000e3c" target="_blank" rel="noopener noreferrer" class="out">See my practice on RedNote ↗</a>
+      </div>
+      <div class="channels">
+        <figure><a target="_blank" rel="noopener" href="../assets/qr-yoga-channels.webp" aria-label="Enlarge QR code · WeChat Video">
+            <img loading="lazy" alt="Open WeChat and scan the QR code to follow the channel" src="../assets/qr-yoga-channels.webp"></a><figcaption>WeChat Video</figcaption></figure><figure><a target="_blank" rel="noopener" href="../assets/qr-yoga-xhs.webp" aria-label="Enlarge QR code · RedNote">
+            <img loading="lazy" alt="Scan in RedNote app or open the profile link directly" src="../assets/qr-yoga-xhs.webp"></a><figcaption>RedNote</figcaption></figure>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="../?lang=en#create">← Back to Create</a><a href="https://github.com/montaneh">GitHub ↗</a><a href="mailto:sedanhmt@gmail.com?subject=Montane%20Yoga">Contact Montane ↗</a></footer></body></html>
