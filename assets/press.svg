@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs>
+    <linearGradient id="paper" x2=".98" y2=".14">
+      <stop stop-color="#cdb697"/><stop offset=".035" stop-color="#fbf2de"/>
+      <stop offset=".48" stop-color="#eaddc4"/><stop offset=".51" stop-color="#f9eed6"/>
+      <stop offset=".9" stop-color="#f6ecd9"/><stop offset="1" stop-color="#d8c8a9"/>
+    </linearGradient>
+    <linearGradient id="fold" x2="0" y2="1">
+      <stop stop-color="#816142" stop-opacity="0"/><stop offset=".45" stop-color="#6e5236" stop-opacity=".21"/>
+      <stop offset=".53" stop-color="#fffde0" stop-opacity=".76"/><stop offset="1" stop-color="#fffaeb" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".41" numOctaves="3" seed="8" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G" result="print"/>
+      <feColorMatrix in="noise" values="0 0 0 0 .24 0 0 0 0 .16 0 0 0 0 .08 0 0 0 .72 -.21"/>
+      <feComposite in2="print" operator="atop"/>
+    </filter>
+    <pattern id="type" width="76" height="38" patternUnits="userSpaceOnUse">
+      <path stroke="#48443b" stroke-width="3.4" stroke-dasharray="15 2 6 3 9 2 24 2 6 2" d="M0 3h76M0 11h76M0 19h76M0 27h76M0 35h47"/>
+    </pattern>
+    <pattern id="etch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+      <path d="M0 0h4" stroke="#f5ead1" stroke-width="1.4"/>
+    </pattern>
+    <path id="star" d="M0-18Q1-1 14 0 1 1 0 18-1 1-14 0-1-1 0-18"/>
+  </defs>
+  <g transform="rotate(-9 240 240)" filter="url(#grain)">
+    <g stroke="#846c51" stroke-width="1.5" stroke-linejoin="round">
+      <path fill="#cab597" d="M77 40l349 41-6 359-354-18z"/>
+      <path fill="#e2ccaa" d="M55 52l370 9-11 364-358 5z"/>
+      <path fill="#ad9877" d="M59 44l359 9-14 375-357-4z"/>
+      <path fill="url(#paper)" d="M52 40Q194 46 405 38L397 419Q215 411 50 422Q37 258 52 40Z"/>
+    </g>
+    <g fill="#223841">
+      <path d="M67 61h319v3H67zM67 145h316v5H67zM67 157h316v1H67z"/>
+      <text x="225" y="133" text-anchor="middle" font-family="Georgia,serif" font-size="81" font-weight="bold" letter-spacing="1">PRESS</text>
+      <path fill="url(#type)" d="M300 177h81v147h-81zM68 339h99v59H68zM176 339h104v59H176zM291 339h89v59h-89z"/>
+      <path d="M67 176h220v148H67z"/>
+      <path d="M68 177h218v147H68z" fill="url(#etch)" opacity=".47"/>
+    </g>
+    <g fill="#fbefce">
+      <use href="#star" transform="translate(95 202) scale(.85)"/>
+      <use href="#star" transform="translate(258 292) scale(1.1)"/>
+      <use href="#star" transform="translate(114 220) scale(.4)"/>
+      <use href="#star" transform="translate(229 271) scale(.52)"/>
+      <g transform="rotate(-24 177 250)">
+        <circle cx="177" cy="250" r="56"/>
+        <path fill="#b75235" d="M121 249a56 56 0 0 1 111-8q-45 17-111 8Z"/>
+        <path fill="url(#etch)" d="M121 249a56 56 0 0 1 111-8q-45 17-111 8Z"/>
+        <path stroke="#293d43" fill="none" stroke-width="3" d="M125 267q68 12 104-2m-99 13q47 10 95-2m-85 13q44 6 75-2"/>
+        <ellipse cx="177" cy="250" rx="105" ry="13" fill="none" stroke="#f7e9c7" stroke-width="5"/>
+        <ellipse cx="177" cy="250" rx="109" ry="18" fill="none" stroke="#ebd3a1" stroke-width="1.5"/>
+        <path stroke="#283b45" stroke-width="3" fill="none" d="M75 254Q110 276 263 265"/>
+      </g>
+    </g>
+    <path d="M45 211l357-1-2 45H45z" fill="url(#fold)"/>
+    <path d="M292 177v145M66 331h315m-211 6v60m115-60v60" stroke="#7c6653" stroke-width="1.3"/>
+  </g>
+</svg>
